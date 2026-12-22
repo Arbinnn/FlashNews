@@ -1,0 +1,45 @@
+# --- secrets ------------------------------------------------------------------
+.env
+*.env
+!.env.example
+
+# --- Python / tooling -------------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- editors / OS -------------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+
+# --- news_intelligence runtime ------------------------------------------------------
+# Chrome profile with site cookies: never commit
+news_intelligence/.cache/
+news_intelligence/logs/
+*.part
+
+# Raw downloads (PDFs, images, Excel, OCR output) are large and can be re-scraped.
+# Keep only each section's items.json (the scrape record).
+news_intelligence/data/raw/**
+!news_intelligence/data/raw/**/
+!news_intelligence/data/raw/**/items.json
+
+# Regenerable intermediate state
+news_intelligence/data/documents/
+news_intelligence/data/llm_queue/
+news_intelligence/data/llm_usage.jsonl
+news_intelligence/data/failures/
+
+# Kept: data/reference/ (listed securities), data/relevant/ and data/rejected/ (results)
+
+# --- nepali-pdf-converter -------------------------------------------------------------
+nepali-pdf-converter/input/*
+nepali-pdf-converter/output/*
+!nepali-pdf-converter/input/.gitkeep
+!nepali-pdf-converter/output/.gitkeep

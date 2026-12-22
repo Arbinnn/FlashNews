@@ -1,0 +1,1380 @@
+[
+  {
+    "id": "5e168636bb236bc2",
+    "title": "वार्षिक आर्थिक गतिविधि अध्ययन प्रतिवेदन २०८२–०८३ (सुदूरपश्चिम प्रदेश)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95-%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%95-%E0%A4%97%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF-%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AF%E0%A4%A8-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8-%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A8%E2%80%93%E0%A5%AE%E0%A5%A9-%E0%A4%B8%E0%A5%81%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%AA%E0%A4%B6%E0%A5%8D%E0%A4%9A%E0%A4%BF%E0%A4%AE-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6-6.pdf",
+      "page_url": "https://www.nrb.org.np/dhn/%e0%a4%b5%e0%a4%be%e0%a4%b0%e0%a5%8d%e0%a4%b7%e0%a4%bf%e0%a4%95-%e0%a4%86%e0%a4%b0%e0%a5%8d%e0%a4%a5%e0%a4%bf%e0%a4%95-%e0%a4%97%e0%a4%a4%e0%a4%bf%e0%a4%b5%e0%a4%bf%e0%a4%a7%e0%a4%bf-%e0%a4%85-3/",
+      "published_at": "2026-10-30T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/व_र_ष_क-आर_थ_क-गत_व_ध_-अध_ययन-प_रत_व_दन-२०८२_८३-स_द_रपश_च_म-प_रद_श-6.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB provincial economic activity study for FY 2082/83 (वार्षिक आर्थिक गतिविधि अध्ययन प्रतिवेदन २०८२–०८३ (सुदूरपश्चि); regional statistics with only a weak, slow-moving link to listed securities.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/5e168636bb236bc2.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "9665bc44b87b6b2c",
+    "title": "आर्थिक गतिविधि अध्ययन २०८२-८३ वार्षिक प्रतिवेदन (कर्णाली प्रदेश)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%95-%E0%A4%97%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF-%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AF%E0%A4%A8-%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A8-%E0%A5%AE%E0%A5%A9-%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8-%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A4%BE%E0%A4%B2%E0%A5%80-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6-3.pdf",
+      "page_url": "https://www.nrb.org.np/skt/%e0%a4%86%e0%a4%b0%e0%a5%8d%e0%a4%a5%e0%a4%bf%e0%a4%95-%e0%a4%97%e0%a4%a4%e0%a4%bf%e0%a4%b5%e0%a4%bf%e0%a4%a7%e0%a4%bf-%e0%a4%85%e0%a4%a7%e0%a5%8d%e0%a4%af%e0%a4%af%e0%a4%a8-%e0%a5%a8%e0%a5%a6-5/",
+      "published_at": "2026-10-30T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/आर_थ_क-गत_व_ध_-अध_ययन-२०८२-८३-व_र_ष_क-प_रत_व_दन-कर_ण_ल_-प_रद_श-3.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB provincial economic activity study for FY 2082/83 (आर्थिक गतिविधि अध्ययन २०८२-८३ वार्षिक प्रतिवेदन (कर्णाली प्र); regional statistics with only a weak, slow-moving link to listed securities.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/9665bc44b87b6b2c.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "f9cfb1e2207cecbf",
+    "title": "Invitation for Bids for the Procurement of The Supply, Delivery and Installation of Microsoft Office Standard – 100 Units",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/Notice-on-website.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/invitation-for-bids-for-the-procurement-of-the-supply-delivery-and-installation-of-microsoft-office-standard-100-units/",
+      "published_at": "2026-10-29T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/Notice-on-website.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (Invitation for Bids for the Procurement of The Supply, Delivery and Installation of Micros); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/f9cfb1e2207cecbf.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "0c71e7218d5a4071",
+    "title": "Invitation of Bids for The Procurement of Supply and Delivery of High Spec Computer – 7 sets (NRB/KHARID/GOODS/NCB/05/083/84)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/14.-Notice-for-Website-2.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/invitation-of-bids-for-the-procurement-of-supply-and-delivery-of-high-spec-computer-7-sets-at-nepal-rastra-bank-baluwatar-40-sets-nrb-kharid-goods-ncb-04-083-84/",
+      "published_at": "2026-10-28T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/14.-Notice-for-Website-2.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (Invitation of Bids for The Procurement of Supply and Delivery of High Spec Computer – 7 se); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/0c71e7218d5a4071.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "3bf1a8ed7127ffc3",
+    "title": "Invitation for Bids : The Supply and Delivery of Printers and Electronic Goods.",
+    "source": {
+      "name": "SEBON",
+      "section": "notices",
+      "url": "https://www.sebon.gov.np/uploads/2026/10/28/Tb57d4zh3p969ToIEon7gDZclsOkgfsalFVhK8Ja.pdf",
+      "page_url": "https://www.sebon.gov.np/notices",
+      "published_at": "2026-10-28T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/Tb57d4zh3p969ToIEon7gDZclsOkgfsalFVhK8Ja.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "SEBON's own tender for printers and electronic goods; no market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/sebon/3bf1a8ed7127ffc3.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "ea63c1d9b93dbbf9",
+    "title": "BIDDING DOCUMENT For The Procurement Of The Supply and Delivery of Printers and Electronic Goods",
+    "source": {
+      "name": "SEBON",
+      "section": "notices",
+      "url": "https://www.sebon.gov.np/uploads/2026/10/28/0U3YPkfzmrvWuRtK8O4eGbjc5UmQTqwzNgwetR6W.pdf",
+      "page_url": "https://www.sebon.gov.np/notices",
+      "published_at": "2026-10-28T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/0U3YPkfzmrvWuRtK8O4eGbjc5UmQTqwzNgwetR6W.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "Bidding document for SEBON's printer purchase; no market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/sebon/ea63c1d9b93dbbf9.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "ed46b236cc1f92bf",
+    "title": "दरभाउपत्र स्वीकृत हुने आशयको सूचना (Sealed Quotation Number: NRB/KHARID/GOODS/SQ/01/83/84)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/22.-Swikritiko-Suchana.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/%e0%a4%a6%e0%a4%b0%e0%a4%ad%e0%a4%be%e0%a4%89%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%b9%e0%a5%81%e0%a4%a8%e0%a5%87-%e0%a4%86-2/",
+      "published_at": "2026-10-27T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/22.-Swikritiko-Suchana.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (दरभाउपत्र स्वीकृत हुने आशयको सूचना (Sealed Quotation Number: NRB/KHARID/GOODS/SQ/01/83/84)); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/ed46b236cc1f92bf.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "c459a45b33459f48",
+    "title": "गभर्नर पौडेल आईएमएफ–विश्व बैंक समूहको वार्षिक बैठकमा सहभागी ।",
+    "source": {
+      "name": "NRB",
+      "section": "media_releases",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/Press-Release-on-IMF-WBG-Annual-Meeting-2026.pdf",
+      "page_url": "https://www.nrb.org.np/ofg/%e0%a4%97%e0%a4%ad%e0%a4%b0%e0%a5%8d%e0%a4%a8%e0%a4%b0-%e0%a4%aa%e0%a5%8c%e0%a4%a1%e0%a5%87%e0%a4%b2-%e0%a4%86%e0%a4%88%e0%a4%8f%e0%a4%ae%e0%a4%8f%e0%a4%ab-%e0%a4%b5%e0%a4%bf%e0%a4%b6%e0%a5%8d-2/",
+      "published_at": "2026-10-26T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "press_release",
+      "files": [
+        "pdf/Press-Release-on-IMF-WBG-Annual-Meeting-2026.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB Governor attended IMF-World Bank meetings and discussed the Rapid Credit Facility; no policy decision announced.",
+      "impact_type": "indirect",
+      "confidence": 0.75
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/c459a45b33459f48.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "8fa60113b3c7f71e",
+    "title": "आर्थिक गतिविधि अध्ययन २०८२-८३ वार्षिक प्रतिवेदन (कोशी प्रदेश)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/Yearly-Economic-Activity-Study-Report-for-FY-82.83_Koshi-Province.pdf",
+      "page_url": "https://www.nrb.org.np/federal-offices/brt/%e0%a4%86%e0%a4%b0%e0%a5%8d%e0%a4%a5%e0%a4%bf%e0%a4%95-%e0%a4%97%e0%a4%a4%e0%a4%bf%e0%a4%b5%e0%a4%bf%e0%a4%a7%e0%a4%bf-%e0%a4%85%e0%a4%a7%e0%a5%8d%e0%a4%af%e0%a4%af%e0%a4%a8-%e0%a5%a8%e0%a5%a6-5/",
+      "published_at": "2026-10-16T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/Yearly-Economic-Activity-Study-Report-for-FY-82.83_Koshi-Province.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB provincial economic activity study for FY 2082/83 (आर्थिक गतिविधि अध्ययन २०८२-८३ वार्षिक प्रतिवेदन (कोशी प्रदेश); regional statistics with only a weak, slow-moving link to listed securities.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/8fa60113b3c7f71e.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "a0d99a4f6c888d2b",
+    "title": "अनलाइन ठगी (Online Scams/Fraud) सम्बन्धी विशेष सतर्कताको सूचना (Advisory)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/Online-Scam-Advisory-Notice.pdf",
+      "page_url": "https://www.nrb.org.np/fiu/%e0%a4%85%e0%a4%a8%e0%a4%b2%e0%a4%be%e0%a4%87%e0%a4%a8-%e0%a4%a0%e0%a4%97%e0%a5%80-online-scams-fraud-%e0%a4%b8%e0%a4%ae%e0%a5%8d%e0%a4%ac%e0%a4%a8%e0%a5%8d%e0%a4%a7%e0%a5%80-%e0%a4%b5%e0%a4%bf/",
+      "published_at": "2026-10-16T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/Online-Scam-Advisory-Notice.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB's Financial Intelligence Unit (FIU-Nepal) issued a special advisory on online scams, which its analysis shows are rising. It warns the public and. Operational/administrative notice with no meaningful effect on listed companies or market liquidity.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/a0d99a4f6c888d2b.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "a9a0ec5d60b63699",
+    "title": "वार्षिक आर्थिक गतिविधि अध्ययन प्रतिवेदन २०८२/८३ (मधेश प्रदेश)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/Economic-activity-Annual-082-83.pdf",
+      "page_url": "https://www.nrb.org.np/federal-offices/jnp/%e0%a4%b5%e0%a4%be%e0%a4%b0%e0%a5%8d%e0%a4%b7%e0%a4%bf%e0%a4%95-%e0%a4%86%e0%a4%b0%e0%a5%8d%e0%a4%a5%e0%a4%bf%e0%a4%95-%e0%a4%97%e0%a4%a4%e0%a4%bf%e0%a4%b5%e0%a4%bf%e0%a4%a7%e0%a4%bf-%e0%a4%85-3/",
+      "published_at": "2026-10-16T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/Economic-activity-Annual-082-83.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB provincial economic activity study for FY 2082/83 (वार्षिक आर्थिक गतिविधि अध्ययन प्रतिवेदन २०८२/८३ (मधेश प्रदेश); regional statistics with only a weak, slow-moving link to listed securities.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/a9a0ec5d60b63699.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "af18a62414900b92",
+    "title": "सहायक निर्देशक, (अधिकृत तृतीय) पदको खुला प्रतियोगितात्मक परीक्षाको पाठ्यक्रम",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/NRB-6-Assistant-Director-Adm-Open-2083-6-22-Final.pdf",
+      "page_url": "https://www.nrb.org.np/hrm/%e0%a4%b8%e0%a4%b9%e0%a4%be%e0%a4%af%e0%a4%95-%e0%a4%a8%e0%a4%bf%e0%a4%b0%e0%a5%8d%e0%a4%a6%e0%a5%87%e0%a4%b6%e0%a4%95-%e0%a4%85%e0%a4%a7%e0%a4%bf%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%a4%e0%a5%83-19/",
+      "published_at": "2026-10-16T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/NRB-6-Assistant-Director-Adm-Open-2083-6-22-Final.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB administrative notice (सहायक निर्देशक, (अधिकृत तृतीय) पदको खुला प्रतियोगितात्मक परीक्षाको पाठ): staffing, procurement, supplier or mint-sales matter with no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.9
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/af18a62414900b92.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "bdb587c0b0d43196",
+    "title": "आर्थिक गतिविधि अध्ययन २०८२-८३ वार्षिक प्रतिवेदन ( गण्डकी प्रदेश )",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%95-%E0%A4%97%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF-%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AF%E0%A4%A8-%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A8-%E0%A5%AE%E0%A5%A9-%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8-%E0%A4%97%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%95%E0%A5%80-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6-1-2.pdf",
+      "page_url": "https://www.nrb.org.np/federal-offices/pkr/%e0%a4%86%e0%a4%b0%e0%a5%8d%e0%a4%a5%e0%a4%bf%e0%a4%95-%e0%a4%97%e0%a4%a4%e0%a4%bf%e0%a4%b5%e0%a4%bf%e0%a4%a7%e0%a4%bf-%e0%a4%85%e0%a4%a7%e0%a5%8d%e0%a4%af%e0%a4%af%e0%a4%a8-%e0%a5%a8%e0%a5%a6-3/",
+      "published_at": "2026-10-16T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/आर_थ_क-गत_व_ध_-अध_ययन-२०८२-८३-व_र_ष_क-प_रत_व_दन-गण_डक_-प_रद_श-1-2.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB provincial economic activity study for FY 2082/83 (आर्थिक गतिविधि अध्ययन २०८२-८३ वार्षिक प्रतिवेदन ( गण्डकी प्र); regional statistics with only a weak, slow-moving link to listed securities.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/bdb587c0b0d43196.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "c9547e33e995bf99",
+    "title": "सम्बद्ध कसूरः जानकारी पुस्तिका (अद्यावधिक २०८३)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/FIU-Predicate-Offence-Booklet-for-Publication-Booklet.pdf",
+      "page_url": "https://www.nrb.org.np/fiu/predicateoffenseinformativebooklet/",
+      "published_at": "2026-10-16T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/FIU-Predicate-Offence-Booklet-for-Publication-Booklet.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB's Financial Intelligence Unit published an updated (2083) information booklet on predicate offences under Nepal's anti-money-laundering law. It ex. Operational/administrative notice with no meaningful effect on listed companies or market liquidity.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/c9547e33e995bf99.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "db400931683f1466",
+    "title": "आर्थिक गतिविधि अध्ययन २०८२/८३ वार्षिक प्रतिवेदन (लुम्बिनी प्रदेश)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/final-report-2082.83-_new.pdf",
+      "page_url": "https://www.nrb.org.np/federal-offices/sid/%e0%a4%86%e0%a4%b0%e0%a5%8d%e0%a4%a5%e0%a4%bf%e0%a4%95-%e0%a4%97%e0%a4%a4%e0%a4%bf%e0%a4%b5%e0%a4%bf%e0%a4%a7%e0%a4%bf-%e0%a4%85%e0%a4%a7%e0%a5%8d%e0%a4%af%e0%a4%af%e0%a4%a8-%e0%a5%a8%e0%a5%a6-3/",
+      "published_at": "2026-10-16T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/final-report-2082.83-_new.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB provincial economic activity study for FY 2082/83 (आर्थिक गतिविधि अध्ययन २०८२/८३ वार्षिक प्रतिवेदन (लुम्बिनी प्); regional statistics with only a weak, slow-moving link to listed securities.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/db400931683f1466.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "e7fc11316c5c510d",
+    "title": "सम्पत्ति शुद्धीकरण तथा आतङ्ककारी कार्यमा वित्तीय लगानी निवारण सम्बन्धी निर्देशन, २०८३ लागू गरिएको सम्बन्धमा ।",
+    "source": {
+      "name": "SEBON",
+      "section": "press_releases",
+      "url": "https://www.sebon.gov.np/uploads/2026/10/16/2zMyPv0GCOY1ik1vxhJRqc74V2nSM1m9tkYahEWq.jpg",
+      "page_url": "https://www.sebon.gov.np/press-releases",
+      "published_at": "2026-10-16T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "directive",
+      "files": [
+        "image/2zMyPv0GCOY1ik1vxhJRqc74V2nSM1m9tkYahEWq.jpg"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "SEBON put an AML/CFT directive, 2083 into effect for market intermediaries; compliance requirement with little direct effect on listed securities.",
+      "impact_type": "indirect",
+      "confidence": 0.75
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/sebon/e7fc11316c5c510d.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "d6daf3796304064d",
+    "title": "वालेटमा रकम जम्मा गर्ने सीमा (संख्या) वृद्धि गरिएको सम्बन्धमा ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/Notice_wallet_Limit.pdf",
+      "page_url": "https://www.nrb.org.np/psd/%e0%a4%b5%e0%a4%be%e0%a4%b2%e0%a5%87%e0%a4%9f%e0%a4%ae%e0%a4%be-%e0%a4%b0%e0%a4%95%e0%a4%ae-%e0%a4%9c%e0%a4%ae%e0%a5%8d%e0%a4%ae%e0%a4%be-%e0%a4%97%e0%a4%b0%e0%a5%8d%e0%a4%a8%e0%a5%87-%e0%a4%b8/",
+      "published_at": "2026-10-15T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/Notice_wallet_Limit.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB temporarily raised the number of wallet loads allowed; minor payment-sector change.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/d6daf3796304064d.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "5992b198e8c75d32",
+    "title": "बोलपत्र स्वीकृत गर्ने आशयको सूचना-नेपालगञ्ज कार्यालय ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/LOI.pdf",
+      "page_url": "https://www.nrb.org.np/federal-offices/nep/%e0%a4%ac%e0%a5%8b%e0%a4%b2%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%97%e0%a4%b0%e0%a5%8d%e0%a4%a8%e0%a5%87-%e0%a4%86%e0%a4%b6-7/",
+      "published_at": "2026-10-14T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/LOI.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (बोलपत्र स्वीकृत गर्ने आशयको सूचना-नेपालगञ्ज कार्यालय ।); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "mixed",
+      "document": "documents/nrb/5992b198e8c75d32.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "c46a93ca0d5d9286",
+    "title": "अनुसन्धान प्रक्रियामा सहजीकरण गर्ने सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%BE%E0%A4%A8-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%AE%E0%A4%BE-%E0%A4%B8%E0%A4%B9%E0%A4%9C%E0%A5%80%E0%A4%95%E0%A4%B0%E0%A4%A3-%E0%A4%97%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%87-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80-%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE-%E0%A5%A4.pdf",
+      "page_url": "https://www.nrb.org.np/psd/%e0%a4%85%e0%a4%a8%e0%a5%81%e0%a4%b8%e0%a4%a8%e0%a5%8d%e0%a4%a7%e0%a4%be%e0%a4%a8-%e0%a4%aa%e0%a5%8d%e0%a4%b0%e0%a4%95%e0%a5%8d%e0%a4%b0%e0%a4%bf%e0%a4%af%e0%a4%be%e0%a4%ae%e0%a4%be-%e0%a4%b8%e0%a4%b9/",
+      "published_at": "2026-10-14T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/अन_सन_ध_न-प_रक_र_य_म_-सहज_करण-गर_न_-सम_बन_ध_-स_चन_-_.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB's Payment Systems Department asked payment system operators and payment service providers to assist investigations of cyber fraud and scams during. Operational/administrative notice with no meaningful effect on listed companies or market liquidity.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/c46a93ca0d5d9286.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "33415a9632883fb4",
+    "title": "आर्थिक गतिविधि अध्ययन २०८२-८३ वार्षिक प्रतिवेदन (बागमती प्रदेश)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%95-%E0%A4%97%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF-%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AF%E0%A4%A8-%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A8-%E0%A5%AE%E0%A5%A9-%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8-%E0%A4%AC%E0%A4%BE%E0%A4%97%E0%A4%AE%E0%A4%A4%E0%A5%80-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6-2.pdf",
+      "page_url": "https://www.nrb.org.np/red/%e0%a4%86%e0%a4%b0%e0%a5%8d%e0%a4%a5%e0%a4%bf%e0%a4%95-%e0%a4%97%e0%a4%a4%e0%a4%bf%e0%a4%b5%e0%a4%bf%e0%a4%a7%e0%a4%bf-%e0%a4%85%e0%a4%a7%e0%a5%8d%e0%a4%af%e0%a4%af%e0%a4%a8-%e0%a5%a8%e0%a5%a6-24/",
+      "published_at": "2026-10-13T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/आर_थ_क-गत_व_ध_-अध_ययन-२०८२-८३-व_र_ष_क-प_रत_व_दन-ब_गमत_-प_रद_श-2.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB provincial economic activity study for FY 2082/83 (आर्थिक गतिविधि अध्ययन २०८२-८३ वार्षिक प्रतिवेदन (बागमती प्रद); regional statistics with only a weak, slow-moving link to listed securities.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/33415a9632883fb4.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "701d0dba6ccfd839",
+    "title": "परिपत्र नं. २ (पूर्वाधार ) २०८३/८४ : नेपाल राष्ट्र बैंकबाट इजाजतपत्रप्राप्त पूर्वाधार विकास बैंकलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप ।",
+    "source": {
+      "name": "NRB",
+      "section": "circulars",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/Circular_Rasuwa_flood_NIFRA.pdf",
+      "page_url": "https://www.nrb.org.np/bfr/%e0%a4%aa%e0%a4%b0%e0%a4%bf%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%a8%e0%a4%82-%e0%a5%a8-%e0%a4%aa%e0%a5%82%e0%a4%b0%e0%a5%8d%e0%a4%b5%e0%a4%be%e0%a4%a7%e0%a4%be%e0%a4%b0-%e0%a5%a8%e0%a5%a6/",
+      "published_at": "2026-10-13T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "directive",
+      "files": [
+        "pdf/Circular_Rasuwa_flood_NIFRA.pdf"
+      ],
+      "also_published": [
+        {
+          "doc_id": "7c356d6769331ed3",
+          "source": "nrb",
+          "section": "notices",
+          "url": "https://www.nrb.org.np/contents/uploads/2026/10/Circular_Rasuwa_flood_NIFRA.pdf",
+          "page_url": "https://www.nrb.org.np/bfr/%e0%a4%aa%e0%a4%b0%e0%a4%bf%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%a8%e0%a4%82-%e0%a5%a8-%e0%a4%aa%e0%a5%82%e0%a4%b0%e0%a5%8d%e0%a4%b5%e0%a4%be%e0%a4%a7%e0%a4%be%e0%a4%b0-%e0%a5%a8%e0%a5%a6/",
+          "published_at": "2026-10-13T00:00:00+05:45"
+        }
+      ]
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Flood-related repayment relief for borrowers of the infrastructure development bank; limited effect on a single listed institution.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/701d0dba6ccfd839.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "b7105c5d4963b1cf",
+    "title": "Digital Finance Innovation Hub (DiFI-Hub) Impact Report",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/Digital-Finance-Innovation-Hub-DiFI-Hub_-Impact-Report.pdf",
+      "page_url": "https://www.nrb.org.np/psd/digital-finance-innovation-hub-difi-hub-impact-report/",
+      "published_at": "2026-10-13T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/Digital-Finance-Innovation-Hub-DiFI-Hub_-Impact-Report.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Impact report of NRB's Digital Finance Innovation Hub; no direct market implication.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/b7105c5d4963b1cf.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "e8f66571a72f4754",
+    "title": "सूचना नं. ११/०८३ –८४ : सहजीकरण गर्ने सम्बन्धमा ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/Notice_cybersecurity.pdf",
+      "page_url": "https://www.nrb.org.np/bfr/%e0%a4%b8%e0%a5%82%e0%a4%9a%e0%a4%a8%e0%a4%be-%e0%a4%a8%e0%a4%82-%e0%a5%a7%e0%a5%a7-%e0%a5%a6%e0%a5%ae%e0%a5%a9-%e0%a5%ae%e0%a5%aa-%e0%a4%b8%e0%a4%b9%e0%a4%9c%e0%a5%80%e0%a4%95%e0%a4%b0/",
+      "published_at": "2026-10-13T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/Notice_cybersecurity.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB Notice 11/083-84 asked class A, B and C BFIs to stay alert to cyber fraud and scams during the Dashain, Tihar and Chhath 2083 holidays. BFIs must. Operational/administrative notice with no meaningful effect on listed companies or market liquidity.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/e8f66571a72f4754.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "c6908a5e1cae5980",
+    "title": "NRB Fintech Innovation Showcase Event 2026 सम्बन्धी जानकारी ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/Nepal-Rastra-Bank_Event-Flyer.pdf",
+      "page_url": "https://www.nrb.org.np/psd/nrb-fintech-innovation-showcase-event-2026-%e0%a4%b8%e0%a4%ae%e0%a5%8d%e0%a4%ac%e0%a4%a8%e0%a5%8d%e0%a4%a7%e0%a5%80-%e0%a4%9c%e0%a4%be%e0%a4%a8%e0%a4%95%e0%a4%be%e0%a4%b0%e0%a5%80-%e0%a5%a4/",
+      "published_at": "2026-10-12T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/Nepal-Rastra-Bank_Event-Flyer.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB's Payment Systems Department announced the 'NRB Fintech Innovation Showcase Event 2026' on November 2, 2026, 10 am-4 pm, at NRB Baluwatar. Fintech. Operational/administrative notice with no meaningful effect on listed companies or market liquidity.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/c6908a5e1cae5980.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "30e7e471707a10cf",
+    "title": "असोज २३ गते रु.७० अर्बको २ महिने निक्षेप संकलन बोलकबोल सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/25.-DC_Notice-2083.06.23-1.pdf",
+      "page_url": "https://www.nrb.org.np/pdm/%e0%a4%85%e0%a4%b8%e0%a5%8b%e0%a4%9c-%e0%a5%a8%e0%a5%a9-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%ad%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b-%e0%a5%a8-%e0%a4%ae/",
+      "published_at": "2026-10-09T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "liquidity_operation",
+      "files": [
+        "pdf/25.-DC_Notice-2083.06.23-1.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine NRB deposit collection auction of Rs 70 billion (असोज २३ गते रु.७० अर्बको २ महिने निक्षेप संकलन बोलकबोल सम्बन); a regular open-market operation whose individual effect on market liquidity and rates is small.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/30e7e471707a10cf.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "7141ba521801dc08",
+    "title": "Addendum to the Bidding Document for “The Procurement of Repair Works of Car Washing Area and Building at Nepal Rastra Bank, Baluwatar, Kathmandu (NRB/WORKS/NCB/05/083/84)”",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/17.-Bid-Document-Addendum-Notice.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/addendum-to-the-bidding-document-for-the-procurement-of-repair-works-of-car-washing-area-and-building-at-nepal-rastra-bank-baluwatar-kathmandu-nrb-works-ncb-05-083-84/",
+      "published_at": "2026-10-09T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/17.-Bid-Document-Addendum-Notice.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (Addendum to the Bidding Document for “The Procurement of Repair Works of Car Washing Area ); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/7141ba521801dc08.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "88b651949515d65b",
+    "title": "परिपत्र नं. ४ (क, ख, ग) २०८३/८४: नेपाल राष्ट्र बैंकबाट “क”, “ख” र “ग” वर्गका इजाजतपत्रप्राप्त संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप ।",
+    "source": {
+      "name": "NRB",
+      "section": "circulars",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/Circular-4-F.pdf",
+      "page_url": "https://www.nrb.org.np/bfr/%e0%a4%aa%e0%a4%b0%e0%a4%bf%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%a8%e0%a4%82-%e0%a5%aa-%e0%a4%95-%e0%a4%96-%e0%a4%97-%e0%a5%a8%e0%a5%a6%e0%a5%ae%e0%a5%a9-%e0%a5%ae%e0%a5%aa-%e0%a4%a8/",
+      "published_at": "2026-10-09T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "directive",
+      "files": [
+        "pdf/Circular-4-F.pdf"
+      ],
+      "also_published": [
+        {
+          "doc_id": "df1f0659bb457246",
+          "source": "nrb",
+          "section": "notices",
+          "url": "https://www.nrb.org.np/contents/uploads/2026/10/Circular-4-F.pdf",
+          "page_url": "https://www.nrb.org.np/bfr/%e0%a4%aa%e0%a4%b0%e0%a4%bf%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%a8%e0%a4%82-%e0%a5%aa-%e0%a4%95-%e0%a4%96-%e0%a4%97-%e0%a5%a8%e0%a5%a6%e0%a5%ae%e0%a5%a9-%e0%a5%ae%e0%a5%aa-%e0%a4%a8/",
+          "published_at": "2026-10-09T00:00:00+05:45"
+        }
+      ]
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB lets BFIs merge branches within the same metropolitan city without prior approval; minor operational cost saving.",
+      "impact_type": "indirect",
+      "confidence": 0.75
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/88b651949515d65b.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "667aaacb524d085a",
+    "title": "असोज २१ गते रु.३० अर्बको १ महिने निक्षेप संकलन बोलकबोल सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/24.-DC_Notice-2083.06.21.pdf",
+      "page_url": "https://www.nrb.org.np/pdm/%e0%a4%85%e0%a4%b8%e0%a5%8b%e0%a4%9c-%e0%a5%a8%e0%a5%a7-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a9%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b-%e0%a5%a7-%e0%a4%ae/",
+      "published_at": "2026-10-07T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "liquidity_operation",
+      "files": [
+        "pdf/24.-DC_Notice-2083.06.21.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine NRB deposit collection auction of Rs 30 billion (असोज २१ गते रु.३० अर्बको १ महिने निक्षेप संकलन बोलकबोल सम्बन); a regular open-market operation whose individual effect on market liquidity and rates is small.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/667aaacb524d085a.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "80fd71e8a05b59ef",
+    "title": "इजाजतपत्रप्राप्त विप्रेषण कम्पनीहरुको लागि Updated Reporting Format सम्बन्धी जारी गरिएको सूचना",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/%E0%A4%87%E0%A4%9C%E0%A4%BE%E0%A4%9C%E0%A4%A4%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AA%E0%A5%8D%E0%A4%A4-%E0%A4%B5%E0%A4%BF%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B7%E0%A4%A3-%E0%A4%95%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%A8%E0%A5%80%E0%A4%B9%E0%A4%B0%E0%A5%81%E0%A4%95%E0%A5%8B-%E0%A4%B2%E0%A4%BE%E0%A4%97%E0%A4%BF-Updated-Reporting-Format-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80-%E0%A4%9C%E0%A4%BE%E0%A4%B0%E0%A5%80-%E0%A4%97%E0%A4%B0%E0%A4%BF%E0%A4%8F%E0%A4%95%E0%A5%8B-%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE.pdf",
+      "page_url": "https://www.nrb.org.np/nbfisd/%e0%a4%87%e0%a4%9c%e0%a4%be%e0%a4%9c%e0%a4%a4%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0%e0%a4%aa%e0%a5%8d%e0%a4%b0%e0%a4%be%e0%a4%aa%e0%a5%8d%e0%a4%a4-%e0%a4%b5%e0%a4%bf%e0%a4%aa%e0%a5%8d%e0%a4%b0-2/",
+      "published_at": "2026-10-07T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/इज_जतपत_रप_र_प_त-व_प_र_षण-कम_पन_हर_क_-ल_ग_-Updated-Reporting-Format-सम_बन_ध_-ज_र_-गर_एक_-स_चन_.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Updated reporting formats for remittance companies; regulatory reporting with no market effect.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "mixed",
+      "document": "documents/nrb/80fd71e8a05b59ef.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "d9a078b2428303ec",
+    "title": "4th International Conference on Economics and Finance, Call for Papers",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/4th-International-Conference-on-Economics-and-Finance-Call-for-Papers.pdf",
+      "page_url": "https://www.nrb.org.np/red/4th-international-conference-on-economics-and-finance-call-for-papers/",
+      "published_at": "2026-10-06T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/4th-International-Conference-on-Economics-and-Finance-Call-for-Papers.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB administrative notice (4th International Conference on Economics and Finance, Call for Papers): staffing, procurement, supplier or mint-sales matter with no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.9
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/d9a078b2428303ec.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "7729ea75de751c5c",
+    "title": "Invitation of Bids for The Procurement of Supply, Delivery, Installation, Testing and Commissioning of Sewing Machine for Nepal Rastra Bank Press– 1 Set (NRB/PRESS/NCB/01/083/84)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/10.-Notice-for-Website-Sewing-Machine.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/invitation-of-bids-for-the-procurement-of-supply-delivery-installation-testing-and-commissioning-of-sewing-machine-for-nepal-rastra-bank-press-1-set-nrb-press-ncb-01-083-84/",
+      "published_at": "2026-10-05T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/10.-Notice-for-Website-Sewing-Machine.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (Invitation of Bids for The Procurement of Supply, Delivery, Installation, Testing and Comm); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/7729ea75de751c5c.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "b3f2018f9b420e30",
+    "title": "Invitation for Bids from Pre-qualified Security Minting Companies for the Procurement of Designing, Minting, Supply and Delivery of 300 Million Pieces of Nepalese Rupees 2 (Two) Denomination Circulation Coins and Related Services",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/Notice-Rs-2-FINAL-scaled.jpg",
+      "page_url": "https://www.nrb.org.np/cmd/invitation-for-bids-from-pre-qualified-security-minting-companies-for-the-procurement-of-designing-minting-supply-and-delivery-of-300-million-pieces-of-nepalese-rupees-2-two-denomination-circulati/",
+      "published_at": "2026-10-05T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "other/Notice-Rs-2-FINAL-scaled.jpg"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (Invitation for Bids from Pre-qualified Security Minting Companies for the Procurement of D); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/b3f2018f9b420e30.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "2e1ef86d4d1a8829",
+    "title": "Invitation for Bids from Pre-qualified Security Minting Companies for the Procurement of Designing, Minting, Supply and Delivery of 400 Million Pieces of Nepalese Rupee 1 (One) Denomination Circulation Coins and Related Services",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/Notice-Rs-1-FINAL.pdf",
+      "page_url": "https://www.nrb.org.np/cmd/invitation-for-bids-from-pre-qualified-security-minting-companies-for-the-procurement-of-designing-minting-supply-and-delivery-of-400-million-pieces-of-nepalese-rupee-1-one-denomination-circulatio/",
+      "published_at": "2026-10-04T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/Notice-Rs-1-FINAL.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (Invitation for Bids from Pre-qualified Security Minting Companies for the Procurement of D); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/2e1ef86d4d1a8829.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "32d4709e117a696c",
+    "title": "Invitation of Sealed Quotation for The Procurement of Supply and Delivery of Colour Multifunctional Photocopy Machine – 1 Set & Monochrome Multifunctional Photocopy Machine – 1 Set (NRB/KHARID/GOODS/SQ/01/083/84)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/13.-Notice-for-Website.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/invitation-of-sealed-quotation-for-the-procurement-of-supply-and-delivery-of-colour-multifunctional-photocopy-machine-1-set-monochrome-multifunctional-photocopy-machine-1-set/",
+      "published_at": "2026-10-02T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/13.-Notice-for-Website.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (Invitation of Sealed Quotation for The Procurement of Supply and Delivery of Colour Multif); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/32d4709e117a696c.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "670f53e6e7e2dac5",
+    "title": "प्रशासन सेवातर्फ खुला प्रतियोगिता अन्तर्गतको विज्ञापन नं. १८/२०८२, सहायक (सहायक द्वितीय) पदको अन्तिम नतिजा सम्बन्धमा । (मिति २०८३/०६/१६)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/final-result-to-upload.pdf",
+      "page_url": "https://www.nrb.org.np/hrm/%e0%a4%aa%e0%a5%8d%e0%a4%b0%e0%a4%b6%e0%a4%be%e0%a4%b8%e0%a4%a8-%e0%a4%b8%e0%a5%87%e0%a4%b5%e0%a4%be%e0%a4%a4%e0%a4%b0%e0%a5%8d%e0%a4%ab-%e0%a4%96%e0%a5%81%e0%a4%b2%e0%a4%be-%e0%a4%aa%e0%a5%8d-3/",
+      "published_at": "2026-10-02T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "personnel",
+      "files": [
+        "pdf/final-result-to-upload.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB administrative notice (प्रशासन सेवातर्फ खुला प्रतियोगिता अन्तर्गतको विज्ञापन नं. १८/२०८२, सहा): staffing, procurement, supplier or mint-sales matter with no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.9
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/670f53e6e7e2dac5.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "891e2cda22c41cae",
+    "title": "Invitation of Bids for The Procurement of Supply and Delivery of Laser Printer – 106 Sets (NRB/KHARID/GOODS/NCB/03/083/84)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/14.-Notice-for-Website.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/invitation-of-bids-for-the-procurement-of-supply-delivery-of-laser-printer-106-sets-nrb-kharid-goods-ncb-03-083-84/",
+      "published_at": "2026-10-02T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/14.-Notice-for-Website.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (Invitation of Bids for The Procurement of Supply and Delivery of Laser Printer – 106 Sets ); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/891e2cda22c41cae.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "be4eae6896779a73",
+    "title": "असोज १६ गते रु.१८ अर्बको १ महिने निक्षेप संकलन बोलकबोल सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/23.-DC_Notice-2083.06.16-1.pdf",
+      "page_url": "https://www.nrb.org.np/pdm/%e0%a4%85%e0%a4%b8%e0%a5%8b%e0%a4%9c-%e0%a5%a7%e0%a5%ac-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a7%e0%a5%ae-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b-%e0%a5%a7-%e0%a4%ae/",
+      "published_at": "2026-10-02T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "liquidity_operation",
+      "files": [
+        "pdf/23.-DC_Notice-2083.06.16-1.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine NRB deposit collection auction of Rs 18 billion (असोज १६ गते रु.१८ अर्बको १ महिने निक्षेप संकलन बोलकबोल सम्बन); a regular open-market operation whose individual effect on market liquidity and rates is small.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/be4eae6896779a73.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "cdd6eabb21f91c1b",
+    "title": "करार अन्तर्गतका विज्ञापन नं.१०१/२०८३ देखि विज्ञापन नं.१०६/२०८३ का विभिन्न पदहरूको स्वीकृत नामावली (मिति २०८३/०६/१६)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/Approved-Namelist_Contract_2083-1.pdf",
+      "page_url": "https://www.nrb.org.np/hrm/%e0%a4%95%e0%a4%b0%e0%a4%be%e0%a4%b0-%e0%a4%85%e0%a4%a8%e0%a5%8d%e0%a4%a4%e0%a4%b0%e0%a5%8d%e0%a4%97%e0%a4%a4%e0%a4%95%e0%a4%be-%e0%a4%b5%e0%a4%bf%e0%a4%9c%e0%a5%8d%e0%a4%9e%e0%a4%be%e0%a4%aa%e0%a4%a8/",
+      "published_at": "2026-10-02T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "personnel",
+      "files": [
+        "pdf/Approved-Namelist_Contract_2083-1.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB administrative notice (करार अन्तर्गतका विज्ञापन नं.१०१/२०८३ देखि विज्ञापन नं.१०६/२०८३ का विभि): staffing, procurement, supplier or mint-sales matter with no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.9
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/cdd6eabb21f91c1b.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "ce8ea01cbc6f7b9d",
+    "title": "Invitation of Bids for The Procurement of Supply, Delivery, Installation, Testing and Commissioning of 3 kVA UPS at Nepal Rastra Bank, Baluwatar – 40 Sets (NRB/KHARID/GOODS/NCB/04/083/84)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/14.-Notice-for-Website-1.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/invitation-of-bids-for-the-procurement-of-supply-delivery-installation-testing-and-commissioning-of-3-kva-ups-at-nepal-rastra-bank-baluwatar-40-sets-nrb-kharid-goods-ncb-04-083-84/",
+      "published_at": "2026-10-02T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/14.-Notice-for-Website-1.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (Invitation of Bids for The Procurement of Supply, Delivery, Installation, Testing and Comm); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/ce8ea01cbc6f7b9d.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "7455b029fb63b59a",
+    "title": "दरभाउपत्र स्वीकृत हुने आशयको सूचना (Sealed Quotation Number: NRB/ASMD/IT/GOODS/SQ/01/082/83)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/10/7.-LOI-1.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/%e0%a4%a6%e0%a4%b0%e0%a4%ad%e0%a4%be%e0%a4%89%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%b9%e0%a5%81%e0%a4%a8%e0%a5%87-%e0%a4%86/",
+      "published_at": "2026-10-01T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/7.-LOI-1.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (दरभाउपत्र स्वीकृत हुने आशयको सूचना (Sealed Quotation Number: NRB/ASMD/IT/GOODS/SQ/01/082/8); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "mixed",
+      "document": "documents/nrb/7455b029fb63b59a.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  }
+]

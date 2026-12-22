@@ -1,0 +1,16 @@
+# Runtime (system packages too: sudo apt install tesseract-ocr tesseract-ocr-nep tesseract-ocr-eng)
+pymupdf>=1.26
+pymupdf4llm>=0.2
+pytesseract>=0.3.10
+opencv-python-headless>=4.8
+numpy>=1.24
+pillow>=10
+typer>=0.12
+rich>=13
+pydantic>=2.5
+python-dotenv>=1.0
+# Optional LLM correction (--llm)
+# anthropic>=2.20
+# openai>=1.40
+# Tests
+pytest>=8

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "b2b4dfe545befeba",
+    "title": "धितोपत्र व्यवसायी गाभ्ने/गाभिने वा प्राप्ति गर्ने सम्बन्धी निर्देशिका, २०८१",
+    "source": {
+      "name": "SEBON",
+      "section": "activities_action",
+      "url": "https://www.sebon.gov.np/uploads/2025/03/28/IBSYcvTbZADRHNW9ZKHcdQJ62cjFy0L3oCDlWAQk.pdf",
+      "page_url": "https://www.sebon.gov.np/activities-action",
+      "published_at": "2025-03-28T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "merger_acquisition",
+      "files": [
+        "pdf/IBSYcvTbZADRHNW9ZKHcdQJ62cjFy0L3oCDlWAQk.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Directive (2081) on mergers and acquisitions between stockbrokers and dealers; brokers are not listed and the rule is long in force.",
+      "impact_type": "indirect",
+      "confidence": 0.75
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/sebon/b2b4dfe545befeba.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "7c8b49377f5fbb5a",
+    "title": "बोर्डद्वारा देशव्यापी रुपमा विभिन्न कार्यक्रमहरुको आयोजना गरी Global Money Week 2025 सम्पन्न ।",
+    "source": {
+      "name": "SEBON",
+      "section": "press_releases",
+      "url": "https://www.sebon.gov.np/uploads/2025/03/27/FrWfuJOYm9j6rVIp3zjQapdm2n5Sqy1UNb96qQ3X.pdf",
+      "page_url": "https://www.sebon.gov.np/press-releases",
+      "published_at": "2025-03-27T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "press_release",
+      "files": [
+        "pdf/FrWfuJOYm9j6rVIp3zjQapdm2n5Sqy1UNb96qQ3X.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Report on Global Money Week 2025 financial-literacy events; no market implication.",
+      "impact_type": "none",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/sebon/7c8b49377f5fbb5a.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  }
+]

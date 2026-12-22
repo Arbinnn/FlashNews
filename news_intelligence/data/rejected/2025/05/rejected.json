@@ -1,0 +1,36 @@
+[
+  {
+    "id": "fe7fbcaf66f1c628",
+    "title": "Press Release 2082-01-23",
+    "source": {
+      "name": "SEBON",
+      "section": "press_releases",
+      "url": "https://www.sebon.gov.np/uploads/2025/05/06/4oupfEWWqiKusIeLJ5ZbZDidqqdTEw9wM6TpGza3.jpg",
+      "page_url": "https://www.sebon.gov.np/press-releases",
+      "published_at": "2025-05-06T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "press_release",
+      "files": [
+        "image/4oupfEWWqiKusIeLJ5ZbZDidqqdTEw9wM6TpGza3.jpg"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "SEBON press release (Baisakh 2082) rejecting media allegations against its chairman; reputational statement without market-rule changes.",
+      "impact_type": "none",
+      "confidence": 0.8
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/sebon/fe7fbcaf66f1c628.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "bb2c7c65627a2a1f",
+    "title": "GMW 2026 कार्यक्रम तालिका ।",
+    "source": {
+      "name": "SEBON",
+      "section": "activities_action",
+      "url": "https://www.sebon.gov.np/uploads/2026/03/10/6ki5SJ1f0JdaiSH03GZj90fPRXkehsXPKIp1PztX.jpg",
+      "page_url": "https://www.sebon.gov.np/activities-action",
+      "published_at": "2026-02-27T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "regulatory_publication",
+      "files": [
+        "image/6ki5SJ1f0JdaiSH03GZj90fPRXkehsXPKIp1PztX.jpg"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Global Money Week 2026 programme schedule (awareness events); no market implication.",
+      "impact_type": "none",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/sebon/bb2c7c65627a2a1f.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  }
+]

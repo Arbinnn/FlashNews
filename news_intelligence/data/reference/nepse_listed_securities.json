@@ -1,0 +1,4143 @@
+{
+  "source": "https://nepsealpha.com/traded-stocks",
+  "tab": "Nepal Stock Exchange Data",
+  "filters": {
+    "sector": "All Sectors",
+    "status": "Active",
+    "instrument": "All Instruments"
+  },
+  "scraped_at": "2026-12-22T12:16:06",
+  "count": 412,
+  "columns": [
+    "S.n",
+    "Name",
+    "Symbol",
+    "Status",
+    "Sector",
+    "Instrument",
+    "Email",
+    "Website"
+  ],
+  "rows": [
+    {
+      "S.n": "1",
+      "Name": "Nabil Bank Limited",
+      "Symbol": "NABIL",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "company.affairs@nabilbank.com",
+      "Website": "www.nabilbank.com"
+    },
+    {
+      "S.n": "2",
+      "Name": "Nepal Investment Mega Bank Limited",
+      "Symbol": "NIMB",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "info@nimb.com.np",
+      "Website": "http://www.nimb.com.np"
+    },
+    {
+      "S.n": "3",
+      "Name": "Standard Chartered Bank Nepal Limited",
+      "Symbol": "SCB",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "Legal.Nepal@sc.com",
+      "Website": "www.sc.com/np"
+    },
+    {
+      "S.n": "4",
+      "Name": "Himalayan Bank Limited",
+      "Symbol": "HBL",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "legal@himalayanbank.com",
+      "Website": "https://www.himalayanbank.com"
+    },
+    {
+      "S.n": "5",
+      "Name": "Nepal SBI Bank Limited",
+      "Symbol": "SBI",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "cs@nsbl.com.np",
+      "Website": "https://nsbl.statebank"
+    },
+    {
+      "S.n": "6",
+      "Name": "Everest Bank Limited",
+      "Symbol": "EBL",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "sharedept@ebl.com.np",
+      "Website": "www.everestbankltd.com"
+    },
+    {
+      "S.n": "7",
+      "Name": "NIC Asia Bank Ltd.",
+      "Symbol": "NICA",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "nica.nots@nicasiabank.com",
+      "Website": "www.nicasiabank.com"
+    },
+    {
+      "S.n": "8",
+      "Name": "Machhapuchhre Bank Limited",
+      "Symbol": "MBL",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "machbank@mbl.com.np",
+      "Website": "http://www.machbank.com"
+    },
+    {
+      "S.n": "9",
+      "Name": "Laxmi Sunrise Bank Limited",
+      "Symbol": "LSL",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "piyush.aryal@laxmisunrise.com",
+      "Website": "www.laxmisunrise.com"
+    },
+    {
+      "S.n": "10",
+      "Name": "Kumari Bank Limited",
+      "Symbol": "KBL",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "info@kumaribank.com",
+      "Website": "http://www.kumaribank.com"
+    },
+    {
+      "S.n": "11",
+      "Name": "Siddhartha Bank Limited",
+      "Symbol": "SBL",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "laxman.ghimire@sbl.com.np",
+      "Website": "www.siddharthabank.com"
+    },
+    {
+      "S.n": "12",
+      "Name": "Soaltee Hotel Limited",
+      "Symbol": "SHL",
+      "Status": "Active",
+      "Sector": "Hotels And Tourism",
+      "Instrument": "Equity",
+      "Email": "lbkhatri@soaltee.com.np",
+      "Website": "http://www.soalteehotel.com"
+    },
+    {
+      "S.n": "13",
+      "Name": "Taragaon Regency Hotel Limited",
+      "Symbol": "TRH",
+      "Status": "Active",
+      "Sector": "Hotels And Tourism",
+      "Instrument": "Equity",
+      "Email": "info@taragaon.com",
+      "Website": ""
+    },
+    {
+      "S.n": "14",
+      "Name": "Oriental Hotels Limited",
+      "Symbol": "OHL",
+      "Status": "Active",
+      "Sector": "Hotels And Tourism",
+      "Instrument": "Equity",
+      "Email": "legal@radkat.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "15",
+      "Name": "National Hydro Power Company Limited",
+      "Symbol": "NHPC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@nhpcl.com",
+      "Website": ""
+    },
+    {
+      "S.n": "16",
+      "Name": "Butwal Power Company Limited",
+      "Symbol": "BPCL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "hari.budhathoki@bpc.com.np",
+      "Website": "http://www.bpc.com.np"
+    },
+    {
+      "S.n": "17",
+      "Name": "Chilime Hydropower Company Limited",
+      "Symbol": "CHCL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@chilime.com.np",
+      "Website": "www.chilime.com.np"
+    },
+    {
+      "S.n": "18",
+      "Name": "Salt Trading Corporation",
+      "Symbol": "STC",
+      "Status": "Active",
+      "Sector": "Tradings",
+      "Instrument": "Equity",
+      "Email": "legalstcnepal@gmail.com",
+      "Website": "www.stcnepal.com"
+    },
+    {
+      "S.n": "19",
+      "Name": "Bishal Bazar Company Limited",
+      "Symbol": "BBC",
+      "Status": "Active",
+      "Sector": "Tradings",
+      "Instrument": "Equity",
+      "Email": "info@bishalbazar.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "20",
+      "Name": "Nirdhan Utthan Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "NUBL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "jagya.panta@nirdhan.com.np",
+      "Website": "www.nirdhan.com.np"
+    },
+    {
+      "S.n": "21",
+      "Name": "Chhimek Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "CBBL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@chhimekbank.org.np",
+      "Website": "www.chhimekbank.org"
+    },
+    {
+      "S.n": "22",
+      "Name": "Deprosc Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "DDBL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@deproscbank.com.np",
+      "Website": "www.deproscbank.com.np"
+    },
+    {
+      "S.n": "23",
+      "Name": "Sanima Bank Limited",
+      "Symbol": "SANIMA",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "sanima@sanimabank.com",
+      "Website": "www.sanimabank.com"
+    },
+    {
+      "S.n": "24",
+      "Name": "Narayani Development Bank Limited",
+      "Symbol": "NABBC",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Equity",
+      "Email": "info@ndbl.com.np",
+      "Website": "www.ndbl.com.np"
+    },
+    {
+      "S.n": "25",
+      "Name": "Nepal Insurance Co. Ltd.",
+      "Symbol": "NICL",
+      "Status": "Active",
+      "Sector": "Non Life Insurance",
+      "Instrument": "Equity",
+      "Email": "nic@nepalinsurance.com.np",
+      "Website": "www.nepalinsurance.com.np"
+    },
+    {
+      "S.n": "26",
+      "Name": "Rastriya Beema Company Limited",
+      "Symbol": "RBCL",
+      "Status": "Active",
+      "Sector": "Non Life Insurance",
+      "Instrument": "Equity",
+      "Email": "info@rbcl.gov.np",
+      "Website": ""
+    },
+    {
+      "S.n": "27",
+      "Name": "National Life Insurance Co. Ltd.",
+      "Symbol": "NLICL",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Equity",
+      "Email": "info@nationallife.com.np",
+      "Website": "www.nationallife.com.np"
+    },
+    {
+      "S.n": "28",
+      "Name": "Himalayan Everest Insurance Limited",
+      "Symbol": "HEI",
+      "Status": "Active",
+      "Sector": "Non Life Insurance",
+      "Instrument": "Equity",
+      "Email": "subindra.shrestha@hei.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "29",
+      "Name": "United Ajod Insurance Limited",
+      "Symbol": "UAIL",
+      "Status": "Active",
+      "Sector": "Non Life Insurance",
+      "Instrument": "Equity",
+      "Email": "info@uail.com.np",
+      "Website": "www.unitedajodinsurance.com"
+    },
+    {
+      "S.n": "30",
+      "Name": "Siddhartha Premier Insurance Limited",
+      "Symbol": "SPIL",
+      "Status": "Active",
+      "Sector": "Non Life Insurance",
+      "Instrument": "Equity",
+      "Email": "premier@picl.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "31",
+      "Name": "Neco Insurance Limited",
+      "Symbol": "NIL",
+      "Status": "Active",
+      "Sector": "Non Life Insurance",
+      "Instrument": "Equity",
+      "Email": "info@neco.com.np",
+      "Website": "http://www.neco.com.np"
+    },
+    {
+      "S.n": "32",
+      "Name": "Prabhu Insurance Limited",
+      "Symbol": "PRIN",
+      "Status": "Active",
+      "Sector": "Non Life Insurance",
+      "Instrument": "Equity",
+      "Email": "info@prabhuinsurance.com",
+      "Website": "http://www.prabhuinsurance.com"
+    },
+    {
+      "S.n": "33",
+      "Name": "Sagarmatha Lumbini Insurance Co. Limited",
+      "Symbol": "SALICO",
+      "Status": "Active",
+      "Sector": "Non Life Insurance",
+      "Instrument": "Equity",
+      "Email": "bishow.ad@sagarmathainsurance.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "34",
+      "Name": "IGI Prudential Insurance Limited",
+      "Symbol": "IGI",
+      "Status": "Active",
+      "Sector": "Non Life Insurance",
+      "Instrument": "Equity",
+      "Email": "compliance@iginepal.com",
+      "Website": "http://www.igiprudential.com"
+    },
+    {
+      "S.n": "35",
+      "Name": "NEPAL LIFE INSURANCE COMPANY LIMITED",
+      "Symbol": "NLIC",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Equity",
+      "Email": "info@nepallife.com.np",
+      "Website": "www.nepallife.com.np"
+    },
+    {
+      "S.n": "36",
+      "Name": "Life Insurance Corporation (Nepal) Limited",
+      "Symbol": "LICN",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Equity",
+      "Email": "cs@licnepal.com.np",
+      "Website": "http://www.licnepal.com.np"
+    },
+    {
+      "S.n": "37",
+      "Name": "Shikhar Insurance Co. Ltd.",
+      "Symbol": "SICL",
+      "Status": "Active",
+      "Sector": "Non Life Insurance",
+      "Instrument": "Equity",
+      "Email": "info@shikharinsurance.com",
+      "Website": "http://www.shikharinsurance.com"
+    },
+    {
+      "S.n": "38",
+      "Name": "Nepal Finance Ltd.",
+      "Symbol": "NFS",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Equity",
+      "Email": "info@nepalfinance.com.np",
+      "Website": "www.nepalfinancelimited.com.np"
+    },
+    {
+      "S.n": "39",
+      "Name": "Bottlers Nepal (Balaju) Limited",
+      "Symbol": "BNL",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "prburma@coca-cola.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "40",
+      "Name": "Nepal Lube Oil Limited",
+      "Symbol": "NLO",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "subash.acharya@nepallubeoil.com",
+      "Website": "www.nepallubeoil.com"
+    },
+    {
+      "S.n": "41",
+      "Name": "Gurkhas Finance Ltd.",
+      "Symbol": "GUFL",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Equity",
+      "Email": "yan.rai@gurkhasfinance.com.np",
+      "Website": "www.gurkhasfinance.com.np"
+    },
+    {
+      "S.n": "42",
+      "Name": "Citizen Investment Trust",
+      "Symbol": "CIT",
+      "Status": "Active",
+      "Sector": "Investment",
+      "Instrument": "Equity",
+      "Email": "cit.cmkt@gmail.com",
+      "Website": "nlk.org.np"
+    },
+    {
+      "S.n": "43",
+      "Name": "Bottlers Nepal (Terai) Limited",
+      "Symbol": "BNT",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "investorrelations@coca-cola.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "44",
+      "Name": "Unilever Nepal Limited",
+      "Symbol": "UNL",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "unl.shareholdersconnect@unilever.com",
+      "Website": "https://www.unilevernepal.com/"
+    },
+    {
+      "S.n": "45",
+      "Name": "Best Finance Company Ltd.",
+      "Symbol": "BFC",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Equity",
+      "Email": "info@bestfinance.com.np",
+      "Website": "www.bestfinance.com.np"
+    },
+    {
+      "S.n": "46",
+      "Name": "Goodwill Finance Limited",
+      "Symbol": "GFCL",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Equity",
+      "Email": "info@goodwill.net.np",
+      "Website": "https://goodwillfinance.com.np/"
+    },
+    {
+      "S.n": "47",
+      "Name": "Himalayan Distillery Limited",
+      "Symbol": "HDL",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "info@himalayandistillery.com",
+      "Website": "https://himalayandistillery.com/"
+    },
+    {
+      "S.n": "48",
+      "Name": "Pokhara Finance Ltd.",
+      "Symbol": "PFL",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Equity",
+      "Email": "info@pokharafinance.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "49",
+      "Name": "NMB Bank Limited",
+      "Symbol": "NMB",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "pramod.dahal@nmb.com.np",
+      "Website": "http://www.nmb.com.np"
+    },
+    {
+      "S.n": "50",
+      "Name": "Shree Investment Finance Co. Ltd.",
+      "Symbol": "SIFC",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Equity",
+      "Email": "info@shreefinance.com.np",
+      "Website": "http://www.shreefinance.com.np"
+    },
+    {
+      "S.n": "51",
+      "Name": "Central Finance Co. Ltd.",
+      "Symbol": "CFCL",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Equity",
+      "Email": "info@centralfinance.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "52",
+      "Name": "Janaki Finance Company Limited",
+      "Symbol": "JFL",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Equity",
+      "Email": "info@jfcjanakpur.com",
+      "Website": ""
+    },
+    {
+      "S.n": "53",
+      "Name": "Prabhu Bank Limited",
+      "Symbol": "PRVU",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "amit.bhandari@prabhubank.com",
+      "Website": ""
+    },
+    {
+      "S.n": "54",
+      "Name": "Guheswori Merchant Banking & Finance Ltd.",
+      "Symbol": "GMFIL",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Equity",
+      "Email": "compliance@gmbf.com.np",
+      "Website": "www.gmbf.com.np"
+    },
+    {
+      "S.n": "55",
+      "Name": "Swabalamban Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "SWBBL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "finance@swbbl.com.np",
+      "Website": "www.swbbl.com.np"
+    },
+    {
+      "S.n": "56",
+      "Name": "ICFC Finance Limited",
+      "Symbol": "ICFC",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Equity",
+      "Email": "nepsereport@icfcbank.com",
+      "Website": "www.icfc.com.np"
+    },
+    {
+      "S.n": "57",
+      "Name": "Excel Development Bank Ltd.",
+      "Symbol": "EDBL",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Equity",
+      "Email": "info@edb.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "58",
+      "Name": "Nepal Doorsanchar Company Limited",
+      "Symbol": "NTC",
+      "Status": "Active",
+      "Sector": "Others",
+      "Instrument": "Equity",
+      "Email": "cs.nt@ntc.net.np",
+      "Website": "www.ntc.net.np"
+    },
+    {
+      "S.n": "59",
+      "Name": "Progressive Finance Limited",
+      "Symbol": "PROFL",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Equity",
+      "Email": "info@pfltd.com.np",
+      "Website": "http://www.pfltd.com.np"
+    },
+    {
+      "S.n": "60",
+      "Name": "Global IME Bank Limited",
+      "Symbol": "GBIME",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "nlisting@gibl.com.np",
+      "Website": "http://www.globalimebank.com"
+    },
+    {
+      "S.n": "61",
+      "Name": "Citizens Bank International Limited",
+      "Symbol": "CZBIL",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "pramesh.kayastha@ctznbank.com",
+      "Website": "www.ctznbank.com"
+    },
+    {
+      "S.n": "62",
+      "Name": "Prime Commercial Bank Ltd.",
+      "Symbol": "PCBL",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "santosh.baral@pcbl.com.np",
+      "Website": "www.primebank.com.np"
+    },
+    {
+      "S.n": "63",
+      "Name": "Lumbini Bikas Bank Ltd.",
+      "Symbol": "LBBL",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Equity",
+      "Email": "info@lumbinibikasbank.com",
+      "Website": "www.lumbinibikasbank.com"
+    },
+    {
+      "S.n": "64",
+      "Name": "Arun Valley Hydropower Development Company Limited",
+      "Symbol": "AHPC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "arunvalley2054@gmail.com",
+      "Website": "https://arunhydro.com.np"
+    },
+    {
+      "S.n": "65",
+      "Name": "Miteri Development Bank Limited",
+      "Symbol": "MDB",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Equity",
+      "Email": "info@miteribank.com.np",
+      "Website": "http://www.miteribank.com.np"
+    },
+    {
+      "S.n": "66",
+      "Name": "Asian Life Insurance Co Limited",
+      "Symbol": "ALICL",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Equity",
+      "Email": "asianlife@asianlife.com.np",
+      "Website": "www.asianlife.com.np"
+    },
+    {
+      "S.n": "67",
+      "Name": "Himalayan Life Insurance Limited",
+      "Symbol": "HLI",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Equity",
+      "Email": "ishwar@himalayanlife.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "68",
+      "Name": "Nerude Mirmire Laghubitta Bittiya Sanstha Ltd.",
+      "Symbol": "NMLBBL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@nerudemirmire.com.np",
+      "Website": "https://www.nerudemirmire.com.np"
+    },
+    {
+      "S.n": "69",
+      "Name": "Agricultural Development Bank Limited",
+      "Symbol": "ADBL",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "cs@adbl.gov.np",
+      "Website": ""
+    },
+    {
+      "S.n": "70",
+      "Name": "Mahalaxmi Bikas Bank Ltd.",
+      "Symbol": "MLBL",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Equity",
+      "Email": "listing@mahalaxmi.com.np",
+      "Website": "http://www.mahalaxmibank.com"
+    },
+    {
+      "S.n": "71",
+      "Name": "SuryaJyoti Life Insurance Company Limited",
+      "Symbol": "SJLIC",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Equity",
+      "Email": "it@suryalife.com",
+      "Website": ""
+    },
+    {
+      "S.n": "72",
+      "Name": "Garima Bikas Bank Limited",
+      "Symbol": "GBBL",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Equity",
+      "Email": "info@garimabank.com.np",
+      "Website": "www.garimabank.com.np"
+    },
+    {
+      "S.n": "73",
+      "Name": "Jyoti Bikas Bank Limited",
+      "Symbol": "JBBL",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Equity",
+      "Email": "krishna.oasti@jbbl.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "74",
+      "Name": "Corporate Development Bank Limited",
+      "Symbol": "CORBL",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Equity",
+      "Email": "info@corporatebank.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "75",
+      "Name": "Kamana Sewa Bikas Bank Limited",
+      "Symbol": "KSBBL",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Equity",
+      "Email": "pranay.tuladhar@kamanasewabank.com",
+      "Website": "https://www.kamanasewabank.com/"
+    },
+    {
+      "S.n": "76",
+      "Name": "Multipurpose Finance Company Limited",
+      "Symbol": "MPFL",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Equity",
+      "Email": "mfclfin43@gmail.com",
+      "Website": ""
+    },
+    {
+      "S.n": "77",
+      "Name": "SHANGRI-LA DEVELOPMENT BANK LIMITED",
+      "Symbol": "SADBL",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Equity",
+      "Email": "info@shangrilabank.com",
+      "Website": "www.shangrilabank.com"
+    },
+    {
+      "S.n": "78",
+      "Name": "SHINE RESUNGA DEVELOPMENT BANK LTD",
+      "Symbol": "SHINE",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Equity",
+      "Email": "info@srdb.com.np",
+      "Website": "https://srdb.com.np/"
+    },
+    {
+      "S.n": "79",
+      "Name": "Muktinath Bikas Bank Ltd.",
+      "Symbol": "MNBBL",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Equity",
+      "Email": "info@muktinathbank.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "80",
+      "Name": "First Micro Finance Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "FMDBL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "bijay@fmdb.com.np",
+      "Website": "www.fmdb.com.np"
+    },
+    {
+      "S.n": "81",
+      "Name": "Manjushree Finance Ltd.",
+      "Symbol": "MFIL",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Equity",
+      "Email": "info@manjushreefinance.com.np",
+      "Website": "manjushreefinance.com.np"
+    },
+    {
+      "S.n": "82",
+      "Name": "Nepal Bank Limited",
+      "Symbol": "NBL",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Equity",
+      "Email": "nbl.bodoffice@nepalbank.com.np",
+      "Website": "www.nepalbank.com.np"
+    },
+    {
+      "S.n": "83",
+      "Name": "Swarojgar Laghubitta Bittiya Sanstha Ltd.",
+      "Symbol": "SLBBL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@slbbl.com.np",
+      "Website": "www.slbbl.com.np"
+    },
+    {
+      "S.n": "84",
+      "Name": "NLG Insurance Company Ltd.",
+      "Symbol": "NLG",
+      "Status": "Active",
+      "Sector": "Non Life Insurance",
+      "Instrument": "Equity",
+      "Email": "manoj.shrestha@nlgi.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "85",
+      "Name": "Sindhu Bikash Bank Ltd",
+      "Symbol": "SINDU",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Equity",
+      "Email": "info@sindhubank.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "86",
+      "Name": "Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "SKBBL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@skbbl.com.np",
+      "Website": "http://www.skbbl.com.np"
+    },
+    {
+      "S.n": "87",
+      "Name": "Grameen Bikas Laghubitta Bittiya Sanstha Ltd.",
+      "Symbol": "GBLBS",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@gblbs.com.np",
+      "Website": "http://www.grameenbanknepal.com"
+    },
+    {
+      "S.n": "88",
+      "Name": "Reliance Finance Ltd.",
+      "Symbol": "RLFL",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Equity",
+      "Email": "loginnepse@reliancenepal.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "89",
+      "Name": "Sanima Mai Hydropower Limited",
+      "Symbol": "SHPC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "sanimamai@sanimahydro.com",
+      "Website": "www.maihydro.com"
+    },
+    {
+      "S.n": "90",
+      "Name": "Kalika Laghubitta Bittiya Sanstha Ltd",
+      "Symbol": "KMCDB",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@kalikabank.com.np",
+      "Website": "www.kalikabank.com.np"
+    },
+    {
+      "S.n": "91",
+      "Name": "Mithila LaghuBitta Bittiya Sanstha Limited",
+      "Symbol": "MLBBL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "mlboperationdepart@gmail.com",
+      "Website": "http://www.mldbank.com.np"
+    },
+    {
+      "S.n": "92",
+      "Name": "Ridi Power Company Limited",
+      "Symbol": "RIDI",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "sayikanepal@gmail.com",
+      "Website": ""
+    },
+    {
+      "S.n": "93",
+      "Name": "Laxmi Laghubitta Bittiya Sanstha Ltd.",
+      "Symbol": "LLBS",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "company.secretary@laxmilaghu.com.np",
+      "Website": "https://laxmilaghu.com.np/"
+    },
+    {
+      "S.n": "94",
+      "Name": "Barun Hydropower Co. Ltd.",
+      "Symbol": "BARUN",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "barunhydro@gmail.com",
+      "Website": ""
+    },
+    {
+      "S.n": "95",
+      "Name": "Vijaya laghubitta Bittiya Sanstha Ltd.",
+      "Symbol": "VLBS",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "vlbs@vlbs.com.np",
+      "Website": "https://vlbs.com.np"
+    },
+    {
+      "S.n": "96",
+      "Name": "Himalayan Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "HLBSL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@himalayanlaghubitta.com",
+      "Website": "www.himalayanlaghubitta.com"
+    },
+    {
+      "S.n": "97",
+      "Name": "Matribhumi Lagubitta Bittiya Sanstha Limited",
+      "Symbol": "MATRI",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "bakhat2034@gmail.com",
+      "Website": "https://matribhumimf.com.np/"
+    },
+    {
+      "S.n": "98",
+      "Name": "Janautthan Samudayic Laghubitta Bittya Sanstha Limited",
+      "Symbol": "JSLBB",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@jucbank.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "99",
+      "Name": "API POWER COMPANY LIMITED",
+      "Symbol": "API",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "apipowercompany@gmail.com",
+      "Website": "www.apipower.com.np"
+    },
+    {
+      "S.n": "100",
+      "Name": "NMB Microfinance Bittiya Sanstha Ltd.",
+      "Symbol": "NMBMF",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "surya.thapa@nmbmicrofinance.com",
+      "Website": "http://www.cleanvillage.com.np"
+    },
+    {
+      "S.n": "101",
+      "Name": "Global IME Laghubitta Bittiya Sanstha Ltd.",
+      "Symbol": "GILB",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@gilb.com.np",
+      "Website": "http://www.gilb.com.np"
+    },
+    {
+      "S.n": "102",
+      "Name": "Suryodaya Womi Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "SWMF",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "pramesh.acharya@swmfi.com.np",
+      "Website": "www.swmfi.com.np"
+    },
+    {
+      "S.n": "103",
+      "Name": "Meromicrofinance Laghubitta Bittiya Sanstha Ltd.",
+      "Symbol": "MERO",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "meromicrofinance@gmail.com",
+      "Website": "www.meromicrofinance.com"
+    },
+    {
+      "S.n": "104",
+      "Name": "Hydorelectricity Investment and Development Company Ltd",
+      "Symbol": "HIDCL",
+      "Status": "Active",
+      "Sector": "Investment",
+      "Instrument": "Equity",
+      "Email": "info@hidcl.org.np",
+      "Website": "www.hidcl.org.np"
+    },
+    {
+      "S.n": "105",
+      "Name": "Ngadi Group Power Ltd.",
+      "Symbol": "NGPL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "nyadigroup06@gmail.com",
+      "Website": "ngpl.com.npl"
+    },
+    {
+      "S.n": "106",
+      "Name": "Green Development Bank Ltd.",
+      "Symbol": "GRDBL",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Equity",
+      "Email": "info@greenbank.com.np",
+      "Website": "http://greenbank.com.np/"
+    },
+    {
+      "S.n": "107",
+      "Name": "National Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "NMFBS",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "hofficenmfbs@gmail.com",
+      "Website": "http://www.nationalmicrofinance.com.np"
+    },
+    {
+      "S.n": "108",
+      "Name": "RSDC Laghubitta Bittiya Sanstha Ltd.",
+      "Symbol": "RSDC",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@rsdcmf.com",
+      "Website": "www.rsdcmf.com"
+    },
+    {
+      "S.n": "109",
+      "Name": "Khanikhola Hydropower Co. Ltd.",
+      "Symbol": "KKHC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "khanikhola.hpc@gmail.com",
+      "Website": "www.kkhcl.com.np"
+    },
+    {
+      "S.n": "110",
+      "Name": "Dibyashwori Hydropower Ltd.",
+      "Symbol": "DHPL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "dibyashwarihydropower@gmail.com",
+      "Website": ""
+    },
+    {
+      "S.n": "111",
+      "Name": "Arun Kabeli Power Ltd.",
+      "Symbol": "AKPL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "arunkabeli@gmail.com",
+      "Website": ""
+    },
+    {
+      "S.n": "112",
+      "Name": "Forward Microfinance Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "FOWAD",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@forwardmfbank.com.np",
+      "Website": "www.forwardmfbank.com.np"
+    },
+    {
+      "S.n": "113",
+      "Name": "Synergy Power Development Ltd.",
+      "Symbol": "SPDL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "email.synergy@gmail.com",
+      "Website": "www.synergyhydro.com"
+    },
+    {
+      "S.n": "114",
+      "Name": "United Modi Hydropower Ltd.",
+      "Symbol": "UMHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "unitedmodi@ntc.net.np",
+      "Website": "www.umh.com.np"
+    },
+    {
+      "S.n": "115",
+      "Name": "Samata Gharelu Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "SMATA",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "samata@samata.org.np",
+      "Website": "www.samata.org.np"
+    },
+    {
+      "S.n": "116",
+      "Name": "Chhyangdi Hydropower Ltd.",
+      "Symbol": "CHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "chhyangdihydropowerltd@gmail.com",
+      "Website": ""
+    },
+    {
+      "S.n": "117",
+      "Name": "Himalayan Power Partner Ltd.",
+      "Symbol": "HPPL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "hpphydro.binaya@gmail.com",
+      "Website": "http://www.hpp.com.np"
+    },
+    {
+      "S.n": "118",
+      "Name": "Mahuli Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "MSLB",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "saroj.singh@mslbsl.com.np",
+      "Website": "mslbsl.com.np"
+    },
+    {
+      "S.n": "119",
+      "Name": "Nepal Hydro Developers Ltd",
+      "Symbol": "NHDL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@charnawathihydro.com",
+      "Website": "www.charnawatihydro.com"
+    },
+    {
+      "S.n": "120",
+      "Name": "Siddhartha Bank Limited",
+      "Symbol": "SEF",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "laxman.ghimire@sbl.com.np",
+      "Website": "www.siddharthabank.com"
+    },
+    {
+      "S.n": "121",
+      "Name": "Support Lagubitta Bittiya Sanstha Limited",
+      "Symbol": "SMB",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "smicrofinance7@gmail.com",
+      "Website": "https://supportmicrofinance.com.np/"
+    },
+    {
+      "S.n": "122",
+      "Name": "Unnati Sahakarya Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "USLB",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "gwagle99@gmail.com",
+      "Website": "https://unnatislbs.com.np"
+    },
+    {
+      "S.n": "123",
+      "Name": "Radhi Bidyut Company Ltd",
+      "Symbol": "RADHI",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@radhibidyut.com.np",
+      "Website": "www.radhibidyut.com.np"
+    },
+    {
+      "S.n": "124",
+      "Name": "Nadep Laghubittiya bittya Sanstha Ltd.",
+      "Symbol": "NADEP",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "nadeplaghubitta@gmail.com",
+      "Website": ""
+    },
+    {
+      "S.n": "125",
+      "Name": "Panchakanya Mai Hydropower Ltd",
+      "Symbol": "PMHPL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "panchakanyamai@gmail.com",
+      "Website": ""
+    },
+    {
+      "S.n": "126",
+      "Name": "Kalika power Company Ltd",
+      "Symbol": "KPCL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "daraudikalikahydro@gmail.com",
+      "Website": "www.kalikapower.com.np"
+    },
+    {
+      "S.n": "127",
+      "Name": "Ankhu Khola Jalvidhyut Company Limited",
+      "Symbol": "AKJCL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "ankhukhola@yahoo.com",
+      "Website": "www.aankhukholahydropower.com.np"
+    },
+    {
+      "S.n": "128",
+      "Name": "Joshi Hydropower Development Company Ltd",
+      "Symbol": "JOSHI",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "joshihydropowerdev@gmail.com",
+      "Website": "https://jhdc.com.np/"
+    },
+    {
+      "S.n": "129",
+      "Name": "Aarambha Chautari Laghubitta Bittya Sanstha Limited",
+      "Symbol": "ACLBSL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "aarambhachautari@gmail.com",
+      "Website": "www.aarambhachautari.com"
+    },
+    {
+      "S.n": "130",
+      "Name": "Upper Tamakoshi Hydropower Ltd",
+      "Symbol": "UPPER",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "office@utkhpl.org.np",
+      "Website": "www.tamakhosihydro.org.np"
+    },
+    {
+      "S.n": "131",
+      "Name": "Samudayik Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "SLBSL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@slbsl.com.np",
+      "Website": "www.slbsl.com.np"
+    },
+    {
+      "S.n": "132",
+      "Name": "Ghalemdi Hydro Limited",
+      "Symbol": "GHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@ghalemdi.com",
+      "Website": "www.ghalemdi.com"
+    },
+    {
+      "S.n": "133",
+      "Name": "Asha Laghubitta Bittiya Sanstha Ltd.",
+      "Symbol": "ALBSL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@ashamicrofinance.com.np",
+      "Website": "www.ashamicrofinance.com.np"
+    },
+    {
+      "S.n": "134",
+      "Name": "Shivam Cements Limited",
+      "Symbol": "SHIVM",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "info@shivamcement.com",
+      "Website": "www.shivamcement.com"
+    },
+    {
+      "S.n": "135",
+      "Name": "Universal Power Company Limited",
+      "Symbol": "UPCL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "universal2067@gmail.com",
+      "Website": "www.universalpowercompany.com.np"
+    },
+    {
+      "S.n": "136",
+      "Name": "Mountain Hydro Nepal Limited",
+      "Symbol": "MHNL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "mountainhydronepal@gmail.com",
+      "Website": "www.mountainhydronepal.com.np"
+    },
+    {
+      "S.n": "137",
+      "Name": "Panchthar Power Company Ltd",
+      "Symbol": "PPCL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "ppchewa@gmail.com",
+      "Website": "www.ppcl.com.np"
+    },
+    {
+      "S.n": "138",
+      "Name": "Ganapati Laghubitta Bittiya Sanstha Ltd",
+      "Symbol": "GMFBS",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "ganapati.micro@gmail.com",
+      "Website": "www.ganapatimicro.com.np"
+    },
+    {
+      "S.n": "139",
+      "Name": "Himalaya Urja Bikas Company Limited",
+      "Symbol": "HURJA",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "himalayaurja@gmail.com",
+      "Website": "www.himalurja.com"
+    },
+    {
+      "S.n": "140",
+      "Name": "NIC Asia Bank Ltd.",
+      "Symbol": "NICAD85/86",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "nica.nots@nicasiabank.com",
+      "Website": "www.nicasiabank.com"
+    },
+    {
+      "S.n": "141",
+      "Name": "Gurans Laghubitta Bittiya Sanstha Ltd",
+      "Symbol": "GLBSL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@glbsl.com.np",
+      "Website": "www.glbsl.com.np"
+    },
+    {
+      "S.n": "142",
+      "Name": "Sanima Bank Limited",
+      "Symbol": "SAND2085",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "sanima@sanimabank.com",
+      "Website": "www.sanimabank.com"
+    },
+    {
+      "S.n": "143",
+      "Name": "Swabhumaan Laghubitta Bittiya Sanstha Ltd",
+      "Symbol": "SMFBS",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@swabhimaanlaghubitta.com.np",
+      "Website": "www.swabhimaanmicrofinance.com"
+    },
+    {
+      "S.n": "144",
+      "Name": "Union Hydropower Limited",
+      "Symbol": "UNHPL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "unionhppl@gmail.com",
+      "Website": "www.unionhydropower.com.np"
+    },
+    {
+      "S.n": "145",
+      "Name": "Infinity Laghubitta Bittiya Sastha Ltd",
+      "Symbol": "ILBS",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "ilbslfinance@gmail.com",
+      "Website": "www.infinitylbsl.com.np"
+    },
+    {
+      "S.n": "146",
+      "Name": "Nabil Bank Limited",
+      "Symbol": "NBF2",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "company.affairs@nabilbank.com",
+      "Website": "www.nabilbank.com"
+    },
+    {
+      "S.n": "147",
+      "Name": "Rasuwagadhi Hydropower Company Limited",
+      "Symbol": "RHPL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "neupane.nar@gmail.com",
+      "Website": "www.rghpcl.com.np"
+    },
+    {
+      "S.n": "148",
+      "Name": "SANJEN JALAVIDHYUT COMPANY LTD",
+      "Symbol": "SJCL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "sanjenhcl@gmail.com",
+      "Website": "www.sjcl.com.np"
+    },
+    {
+      "S.n": "149",
+      "Name": "NMB Bank Limited",
+      "Symbol": "NMBD2085",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "pramod.dahal@nmb.com.np",
+      "Website": "http://www.nmb.com.np"
+    },
+    {
+      "S.n": "150",
+      "Name": "Nepal Bangladesh Bank Limited",
+      "Symbol": "NBBD2085",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "bishwapoudel@nbbl.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "151",
+      "Name": "Siddhartha Bank Limited",
+      "Symbol": "SIGS2",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "laxman.ghimire@sbl.com.np",
+      "Website": "www.siddharthabank.com"
+    },
+    {
+      "S.n": "152",
+      "Name": "Saptakoshi Development bank Ltd",
+      "Symbol": "SAPDBL",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Equity",
+      "Email": "info@skdbl.com.np",
+      "Website": "www.skdbl.com.np"
+    },
+    {
+      "S.n": "153",
+      "Name": "NIC ASIA Capital Ltd",
+      "Symbol": "NICBF",
+      "Status": "Active",
+      "Sector": "Mutual Fund",
+      "Instrument": "Mutual Funds",
+      "Email": "info@nicasiacapital.com",
+      "Website": "www.nicasiacapital.com"
+    },
+    {
+      "S.n": "154",
+      "Name": "Machhapuchhre Bank Limited",
+      "Symbol": "MBLD2085",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "machbank@mbl.com.np",
+      "Website": "http://www.machbank.com"
+    },
+    {
+      "S.n": "155",
+      "Name": "Prabhu Bank Limited",
+      "Symbol": "PBLD86",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "amit.bhandari@prabhubank.com",
+      "Website": ""
+    },
+    {
+      "S.n": "156",
+      "Name": "Laxmi Sunrise Bank Limited",
+      "Symbol": "SFMF",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "piyush.aryal@laxmisunrise.com",
+      "Website": "www.laxmisunrise.com"
+    },
+    {
+      "S.n": "157",
+      "Name": "Laxmi Sunrise Bank Limited",
+      "Symbol": "LBLD86",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "piyush.aryal@laxmisunrise.com",
+      "Website": "www.laxmisunrise.com"
+    },
+    {
+      "S.n": "158",
+      "Name": "Himal Dolakha Hydropower Com. Ltd.",
+      "Symbol": "HDHPC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "hydrohimaldolakha@gmail.com",
+      "Website": "www.himaldolakhahydro.com"
+    },
+    {
+      "S.n": "159",
+      "Name": "Nepal Reinsurance Company Limited",
+      "Symbol": "NRIC",
+      "Status": "Active",
+      "Sector": "Others",
+      "Instrument": "Equity",
+      "Email": "nepalre@ntc.net.np",
+      "Website": "www.nepalre.com.np"
+    },
+    {
+      "S.n": "160",
+      "Name": "ICFC Finance Limited",
+      "Symbol": "ICFCD83",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "nepsereport@icfcbank.com",
+      "Website": "www.icfc.com.np"
+    },
+    {
+      "S.n": "161",
+      "Name": "Goodwill Finance Limited",
+      "Symbol": "GWFD83",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "info@goodwill.net.np",
+      "Website": "https://goodwillfinance.com.np/"
+    },
+    {
+      "S.n": "162",
+      "Name": "Kumari Bank Limited",
+      "Symbol": "KBLD86",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "info@kumaribank.com",
+      "Website": "http://www.kumaribank.com"
+    },
+    {
+      "S.n": "163",
+      "Name": "Agricultural Development Bank Limited",
+      "Symbol": "ADBLD83",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "cs@adbl.gov.np",
+      "Website": ""
+    },
+    {
+      "S.n": "164",
+      "Name": "NIC ASIA Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "NICLBSL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "deepit.shrestha@nicasialaghubitta.com",
+      "Website": "www.nicasialaghubitta.com"
+    },
+    {
+      "S.n": "165",
+      "Name": "Citizens Bank International Limited",
+      "Symbol": "CIZBD86",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "pramesh.kayastha@ctznbank.com",
+      "Website": "www.ctznbank.com"
+    },
+    {
+      "S.n": "166",
+      "Name": "Nepal SBI Bank Limited",
+      "Symbol": "SBIBD86",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "cs@nsbl.com.np",
+      "Website": "https://nsbl.statebank"
+    },
+    {
+      "S.n": "167",
+      "Name": "Nabil Bank Limited",
+      "Symbol": "NBLD82",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "company.affairs@nabilbank.com",
+      "Website": "www.nabilbank.com"
+    },
+    {
+      "S.n": "168",
+      "Name": "Sampada Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "SMPDA",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "laxman.paudel@sampadalaghubitta.com.np",
+      "Website": "https://www.sampadalaghubitta.com.np/"
+    },
+    {
+      "S.n": "169",
+      "Name": "NRN Infrastructure and Development Limited",
+      "Symbol": "NRN",
+      "Status": "Active",
+      "Sector": "Investment",
+      "Instrument": "Equity",
+      "Email": "nrn@nrnil.com",
+      "Website": "www.nrnil.com"
+    },
+    {
+      "S.n": "170",
+      "Name": "Laxmi Capital Market Limited",
+      "Symbol": "LUK",
+      "Status": "Active",
+      "Sector": "Mutual Fund",
+      "Instrument": "Mutual Funds",
+      "Email": "info@laxmicapital.com.np",
+      "Website": "www.laxmicapital.com.np"
+    },
+    {
+      "S.n": "171",
+      "Name": "Liberty Energy Company Limited",
+      "Symbol": "LEC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "liberty@libertyenergy.com.np",
+      "Website": "www.libertyenergy.com.np"
+    },
+    {
+      "S.n": "172",
+      "Name": "Prabhu Bank Limited",
+      "Symbol": "PBLD84",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "amit.bhandari@prabhubank.com",
+      "Website": ""
+    },
+    {
+      "S.n": "173",
+      "Name": "Shiva Shree Hydropower Limited",
+      "Symbol": "SSHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "shivashreehydropowerltd@gmail.com",
+      "Website": "www.shivashreehdyro.com"
+    },
+    {
+      "S.n": "174",
+      "Name": "Sanima GIC Insurance Limited",
+      "Symbol": "SGIC",
+      "Status": "Active",
+      "Sector": "Non Life Insurance",
+      "Instrument": "Equity",
+      "Email": "info@sgic.com.np",
+      "Website": "www.sgic.com.np"
+    },
+    {
+      "S.n": "175",
+      "Name": "Siddhartha Bank Limited",
+      "Symbol": "SBLD84",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "laxman.ghimire@sbl.com.np",
+      "Website": "www.siddharthabank.com"
+    },
+    {
+      "S.n": "176",
+      "Name": "Mountain Energy Nepal Limited",
+      "Symbol": "MEN",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "rajendra.sharma@mountainenergy.com.np",
+      "Website": "www.mountainenergy.com.np"
+    },
+    {
+      "S.n": "177",
+      "Name": "United Idi Mardi & RB Hydropower Ltd",
+      "Symbol": "UMRH",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "unitedidimardi7mw@gmail.com",
+      "Website": "www.idimardihydro.com.np"
+    },
+    {
+      "S.n": "178",
+      "Name": "Prabhu Mahalaxmi Life Insurance Limited",
+      "Symbol": "PMLI",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Equity",
+      "Email": "kishor.lamichhane@pmlil.com",
+      "Website": "www.pmlil.com"
+    },
+    {
+      "S.n": "179",
+      "Name": "Chandragiri Hills Limited",
+      "Symbol": "CGH",
+      "Status": "Active",
+      "Sector": "Hotels And Tourism",
+      "Instrument": "Equity",
+      "Email": "jhalak.sharma@chandragirihills.com",
+      "Website": "www.chandragirihills.com"
+    },
+    {
+      "S.n": "180",
+      "Name": "Nepal Infrastructure Bank Limited",
+      "Symbol": "NIFRA",
+      "Status": "Active",
+      "Sector": "Investment",
+      "Instrument": "Equity",
+      "Email": "jeeva.sapkota@nifrabank.com",
+      "Website": "https://www.nifrabank.com"
+    },
+    {
+      "S.n": "181",
+      "Name": "Sanima Bank Limited",
+      "Symbol": "SBD87",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "sanima@sanimabank.com",
+      "Website": "www.sanimabank.com"
+    },
+    {
+      "S.n": "182",
+      "Name": "Sanima Bank Limited",
+      "Symbol": "SLCF",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "sanima@sanimabank.com",
+      "Website": "www.sanimabank.com"
+    },
+    {
+      "S.n": "183",
+      "Name": "Greenlife Hydropower Limited",
+      "Symbol": "GLH",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "nepalgreenlife@gmail.com",
+      "Website": "www.greenlifehydropower.com.np"
+    },
+    {
+      "S.n": "184",
+      "Name": "Mahila Laghubitta Bittiya Sanstha Ltd",
+      "Symbol": "MLBSL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "mlbsl.nepal@gmail.com",
+      "Website": "www.mlbsl.com.np"
+    },
+    {
+      "S.n": "185",
+      "Name": "Nepal Investment Mega Bank Limited",
+      "Symbol": "NIBD84",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "info@nimb.com.np",
+      "Website": "http://www.nimb.com.np"
+    },
+    {
+      "S.n": "186",
+      "Name": "Manjushree Finance Ltd.",
+      "Symbol": "MFLD85",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "info@manjushreefinance.com.np",
+      "Website": "manjushreefinance.com.np"
+    },
+    {
+      "S.n": "187",
+      "Name": "Kumari Bank Limited",
+      "Symbol": "KEF",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "info@kumaribank.com",
+      "Website": "http://www.kumaribank.com"
+    },
+    {
+      "S.n": "188",
+      "Name": "Singati Hydro Energy Ltd",
+      "Symbol": "SHEL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "shehydro@gmail.com",
+      "Website": "www.singatihydro.com"
+    },
+    {
+      "S.n": "189",
+      "Name": "Ru Ru Jalbidhyut Pariyojana Ltd.",
+      "Symbol": "RURU",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "contact@ruruhydro.com",
+      "Website": "www.ruruhydro.com"
+    },
+    {
+      "S.n": "190",
+      "Name": "Nepal Credit And Commercial Bank Limited",
+      "Symbol": "NCCD86",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "corporate@nccbank.com.np",
+      "Website": "http://www.nccbank.com.np"
+    },
+    {
+      "S.n": "191",
+      "Name": "Sunrise Bank Limited",
+      "Symbol": "SBCF",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "info@sunrisebank.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "192",
+      "Name": "CEDB Hydropower Development Company Limited",
+      "Symbol": "CHDC",
+      "Status": "Active",
+      "Sector": "Investment",
+      "Instrument": "Equity",
+      "Email": "chf@chf.com.np",
+      "Website": "www.chdc.com.np"
+    },
+    {
+      "S.n": "193",
+      "Name": "Prabhu Bank Limited",
+      "Symbol": "PSF",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "amit.bhandari@prabhubank.com",
+      "Website": ""
+    },
+    {
+      "S.n": "194",
+      "Name": "Kamana Sewa Bikas Bank Limited",
+      "Symbol": "KSBBLD87",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "pranay.tuladhar@kamanasewabank.com",
+      "Website": "https://www.kamanasewabank.com/"
+    },
+    {
+      "S.n": "195",
+      "Name": "Nepal Investment Mega Bank Limited",
+      "Symbol": "NIBSF2",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "info@nimb.com.np",
+      "Website": "http://www.nimb.com.np"
+    },
+    {
+      "S.n": "196",
+      "Name": "Jeevan Bikas Laghubitta Bittiya Sanstha Ltd",
+      "Symbol": "JBLB",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@jeevanbikasmf.com",
+      "Website": "www.jeevanbikasmf.com"
+    },
+    {
+      "S.n": "197",
+      "Name": "Nepal Bank Limited",
+      "Symbol": "NBLD87",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "nbl.bodoffice@nepalbank.com.np",
+      "Website": "www.nepalbank.com.np"
+    },
+    {
+      "S.n": "198",
+      "Name": "Agricultural Development Bank Limited",
+      "Symbol": "ADBLB",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "cs@adbl.gov.np",
+      "Website": ""
+    },
+    {
+      "S.n": "199",
+      "Name": "Bank of Kathmandu Ltd.",
+      "Symbol": "BOKD86",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "deepak.gautam@bok.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "200",
+      "Name": "Prabhu Bank Limited",
+      "Symbol": "PBLD87",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "amit.bhandari@prabhubank.com",
+      "Website": ""
+    },
+    {
+      "S.n": "201",
+      "Name": "NMB Bank Limited",
+      "Symbol": "NMBD87/88",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "pramod.dahal@nmb.com.np",
+      "Website": "http://www.nmb.com.np"
+    },
+    {
+      "S.n": "202",
+      "Name": "NMB Bank Limited",
+      "Symbol": "NMBEB92/93",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "pramod.dahal@nmb.com.np",
+      "Website": "http://www.nmb.com.np"
+    },
+    {
+      "S.n": "203",
+      "Name": "NIC ASIA Capital Ltd",
+      "Symbol": "NICSF",
+      "Status": "Active",
+      "Sector": "Mutual Fund",
+      "Instrument": "Mutual Funds",
+      "Email": "info@nicasiacapital.com",
+      "Website": "www.nicasiacapital.com"
+    },
+    {
+      "S.n": "204",
+      "Name": "RBB Merchant Banking Limited",
+      "Symbol": "RMF1",
+      "Status": "Active",
+      "Sector": "Mutual Fund",
+      "Instrument": "Mutual Funds",
+      "Email": "rbbmbl@rbbmbl.com.np",
+      "Website": "www.rbbmbl.com.np"
+    },
+    {
+      "S.n": "205",
+      "Name": "Muktinath Bikas Bank Ltd.",
+      "Symbol": "MND84/85",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "info@muktinathbank.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "206",
+      "Name": "Sanima Reliance Life Insurance Limited",
+      "Symbol": "SRLI",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Equity",
+      "Email": "info@sanimareliancelife.com",
+      "Website": "www.sanimareliancelife.com"
+    },
+    {
+      "S.n": "207",
+      "Name": "Laxmi Sunrise Bank Limited",
+      "Symbol": "LBLD88",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "piyush.aryal@laxmisunrise.com",
+      "Website": "www.laxmisunrise.com"
+    },
+    {
+      "S.n": "208",
+      "Name": "Prime Commercial Bank Ltd.",
+      "Symbol": "PBD85",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "santosh.baral@pcbl.com.np",
+      "Website": "www.primebank.com.np"
+    },
+    {
+      "S.n": "209",
+      "Name": "SHANGRI-LA DEVELOPMENT BANK LIMITED",
+      "Symbol": "SDBD87",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "info@shangrilabank.com",
+      "Website": "www.shangrilabank.com"
+    },
+    {
+      "S.n": "210",
+      "Name": "Machhapuchhre Bank Limited",
+      "Symbol": "MBLD87",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "machbank@mbl.com.np",
+      "Website": "http://www.machbank.com"
+    },
+    {
+      "S.n": "211",
+      "Name": "NIC Asia Bank Ltd.",
+      "Symbol": "NICD88",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "nica.nots@nicasiabank.com",
+      "Website": "www.nicasiabank.com"
+    },
+    {
+      "S.n": "212",
+      "Name": "Rastriya Banijya Bank",
+      "Symbol": "RBBD83",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "info.rbb@rbb.com.np",
+      "Website": "www.rbb.com.np"
+    },
+    {
+      "S.n": "213",
+      "Name": "Global IME Bank Limited",
+      "Symbol": "GBILD86/87",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "nlisting@gibl.com.np",
+      "Website": "http://www.globalimebank.com"
+    },
+    {
+      "S.n": "214",
+      "Name": "Mailung Khola Jal Vidhyut Company Limited",
+      "Symbol": "MKJC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "mailung.mkjc@gmail.com",
+      "Website": "www.mailunhkhola.com.np"
+    },
+    {
+      "S.n": "215",
+      "Name": "Manushi Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "MLBS",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@manushilbs.com.np",
+      "Website": "https://www.manushilbs.com"
+    },
+    {
+      "S.n": "216",
+      "Name": "Jyoti Bikas Bank Limited",
+      "Symbol": "JBBD87",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "krishna.oasti@jbbl.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "217",
+      "Name": "Sahas Urja Limited",
+      "Symbol": "SAHAS",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "surja@sahasurja.com",
+      "Website": "www.sahasurja.com"
+    },
+    {
+      "S.n": "218",
+      "Name": "Terhathum Power Company Limited",
+      "Symbol": "TPC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "terathumpc@gmail.com",
+      "Website": "http://terhathumpower.com/"
+    },
+    {
+      "S.n": "219",
+      "Name": "Mega Bank Nepal Ltd.",
+      "Symbol": "MMF1",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "nepse@megabank.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "220",
+      "Name": "Nabil Bank Limited",
+      "Symbol": "NBF3",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "company.affairs@nabilbank.com",
+      "Website": "www.nabilbank.com"
+    },
+    {
+      "S.n": "221",
+      "Name": "Samling power company limited",
+      "Symbol": "SPC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@spcl.com.np",
+      "Website": "spcl.com.np"
+    },
+    {
+      "S.n": "222",
+      "Name": "Nyadi hydropower limited",
+      "Symbol": "NYADI",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "nhl@nhl.com.np",
+      "Website": "www.nhl.com.np"
+    },
+    {
+      "S.n": "223",
+      "Name": "Nabil Bank Limited",
+      "Symbol": "NBLD85",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "company.affairs@nabilbank.com",
+      "Website": "www.nabilbank.com"
+    },
+    {
+      "S.n": "224",
+      "Name": "Agricultural Development Bank Limited",
+      "Symbol": "ADBLB86",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "cs@adbl.gov.np",
+      "Website": ""
+    },
+    {
+      "S.n": "225",
+      "Name": "Agricultural Development Bank Limited",
+      "Symbol": "ADBLB87",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "cs@adbl.gov.np",
+      "Website": ""
+    },
+    {
+      "S.n": "226",
+      "Name": "Madhya Bhotekoshi Jalavidyut Company Limited",
+      "Symbol": "MBJC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "admin@mbjcl.com.np",
+      "Website": "www.mbjcl.com.np"
+    },
+    {
+      "S.n": "227",
+      "Name": "Buddha bhumi nepal hydro power company limited",
+      "Symbol": "BNHC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@buddhabhumi.com",
+      "Website": "buddhabhuminepalhydro.com.np"
+    },
+    {
+      "S.n": "228",
+      "Name": "Garima Bikas Bank Limited",
+      "Symbol": "GBBD85",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "info@garimabank.com.np",
+      "Website": "www.garimabank.com.np"
+    },
+    {
+      "S.n": "229",
+      "Name": "Emerging nepal limited",
+      "Symbol": "ENL",
+      "Status": "Active",
+      "Sector": "Investment",
+      "Instrument": "Equity",
+      "Email": "mail@emergingnep.com",
+      "Website": "https://www.emergingnep.com"
+    },
+    {
+      "S.n": "230",
+      "Name": "NESDO Sambridha Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "NESDO",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "nesdosmfi@gmail.com",
+      "Website": "https://slbs.nesdonepal.org"
+    },
+    {
+      "S.n": "231",
+      "Name": "Civil Bank Ltd",
+      "Symbol": "CBLD88",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "hirakaji.basnet@civilbank.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "232",
+      "Name": "Everest Bank Limited",
+      "Symbol": "EBLD86",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "sharedept@ebl.com.np",
+      "Website": "www.everestbankltd.com"
+    },
+    {
+      "S.n": "233",
+      "Name": "Green Ventures Limited",
+      "Symbol": "GVL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "frontdesk@trivenihydro.com",
+      "Website": "www.greenventuresnepal.com"
+    },
+    {
+      "S.n": "234",
+      "Name": "Balephi Hydropower Limited",
+      "Symbol": "BHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@balephihydro.com",
+      "Website": "www.balephihydro.com"
+    },
+    {
+      "S.n": "235",
+      "Name": "Upakar Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "ULBSL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "upakar.banke1@gmail.com",
+      "Website": "www.ulbsl.com.np"
+    },
+    {
+      "S.n": "236",
+      "Name": "CYC Nepal laghubitta Bittiya Sanstha Limited",
+      "Symbol": "CYCL",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@cycnlbsl.org.np",
+      "Website": "www.cycnlbsl.org.np"
+    },
+    {
+      "S.n": "237",
+      "Name": "River Falls power Limited",
+      "Symbol": "RFPL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "riverfallshydropower@gmail.com",
+      "Website": "www.riverfallshydro.com.np"
+    },
+    {
+      "S.n": "238",
+      "Name": "Century Commercial Bank Ltd.",
+      "Symbol": "CCBD88",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "welcome@centurybank.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "239",
+      "Name": "Dordi Khola Jal Bidyut Company limited",
+      "Symbol": "DORDI",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@dordikhola.com.np",
+      "Website": "www.dordikhola.com.np"
+    },
+    {
+      "S.n": "240",
+      "Name": "NIC Asia Bank Ltd.",
+      "Symbol": "NICFC",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "nica.nots@nicasiabank.com",
+      "Website": "www.nicasiabank.com"
+    },
+    {
+      "S.n": "241",
+      "Name": "Kumari Bank Limited",
+      "Symbol": "KDBY",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "info@kumaribank.com",
+      "Website": "http://www.kumaribank.com"
+    },
+    {
+      "S.n": "242",
+      "Name": "Bindhyabasini Hydropower Development Company Limited",
+      "Symbol": "BHDC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info.bhdc@rmgroup.com.np",
+      "Website": "https://bindhyabasinihydro.com.np"
+    },
+    {
+      "S.n": "243",
+      "Name": "Himalayan Hydropower Limited",
+      "Symbol": "HHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "himalayanhydro2021@gmail.com",
+      "Website": "www.hhpl.com.np"
+    },
+    {
+      "S.n": "244",
+      "Name": "Prime Commercial Bank Ltd.",
+      "Symbol": "PBD88",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "santosh.baral@pcbl.com.np",
+      "Website": "www.primebank.com.np"
+    },
+    {
+      "S.n": "245",
+      "Name": "Siddhartha Bank Limited",
+      "Symbol": "SBLD89",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "laxman.ghimire@sbl.com.np",
+      "Website": "www.siddharthabank.com"
+    },
+    {
+      "S.n": "246",
+      "Name": "Upper Hewakhola Hydropower company Limited",
+      "Symbol": "UHEWA",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "upperhewahpc@gmail.com",
+      "Website": "upperhewahpc.com.np"
+    },
+    {
+      "S.n": "247",
+      "Name": "Swet-Ganga Hydropower and Construction Limited",
+      "Symbol": "SGHC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "sghcl@sanimahydro.com",
+      "Website": "www.swetgangahydropower.com"
+    },
+    {
+      "S.n": "248",
+      "Name": "Mandakini Hydropower Limited",
+      "Symbol": "MHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "mandakini.hydropower@gmail.com",
+      "Website": "www.mandakinihydro.com.np"
+    },
+    {
+      "S.n": "249",
+      "Name": "Upper solu Electric company Limited",
+      "Symbol": "USHEC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "ushec@info.com.np",
+      "Website": "www.ushec.com.np"
+    },
+    {
+      "S.n": "250",
+      "Name": "NMB Bank Limited",
+      "Symbol": "NMBUR93/94",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "pramod.dahal@nmb.com.np",
+      "Website": "http://www.nmb.com.np"
+    },
+    {
+      "S.n": "251",
+      "Name": "Global IME Balanced Fund-1",
+      "Symbol": "GIBF1",
+      "Status": "Active",
+      "Sector": "Mutual Fund",
+      "Instrument": "Mutual Funds",
+      "Email": "gimeb1@gicl.com.np",
+      "Website": "www.globalimecapital.com"
+    },
+    {
+      "S.n": "252",
+      "Name": "Rapti Hydro and General Construction Limited",
+      "Symbol": "RHGCL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@raptihydro.com.np",
+      "Website": "www.raptihydro.com.np"
+    },
+    {
+      "S.n": "253",
+      "Name": "Sanima Bank Limited",
+      "Symbol": "SBD89",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "sanima@sanimabank.com",
+      "Website": "www.sanimabank.com"
+    },
+    {
+      "S.n": "254",
+      "Name": "Nepal SBI Bank Limited",
+      "Symbol": "SBID83",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "cs@nsbl.com.np",
+      "Website": "https://nsbl.statebank"
+    },
+    {
+      "S.n": "255",
+      "Name": "Prime Commercial Bank Ltd.",
+      "Symbol": "PBD84",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "santosh.baral@pcbl.com.np",
+      "Website": "www.primebank.com.np"
+    },
+    {
+      "S.n": "256",
+      "Name": "Aviyan laghubittya bittiya sanstha limited",
+      "Symbol": "AVYAN",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "aviyanlaghu@gmail.com",
+      "Website": "https://www.aviyanlaghubitta.com/"
+    },
+    {
+      "S.n": "257",
+      "Name": "Everest Bank Limited",
+      "Symbol": "EBLD85",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "sharedept@ebl.com.np",
+      "Website": "www.everestbankltd.com"
+    },
+    {
+      "S.n": "258",
+      "Name": "Sayapatri Hydropower Limited",
+      "Symbol": "SPHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "sayapatrihydropowerlimited@gmail.com",
+      "Website": "www.sayapatrihydropowerlimited.com"
+    },
+    {
+      "S.n": "259",
+      "Name": "Peoples Power Limited",
+      "Symbol": "PPL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "peoplespowerltd@gmail.com",
+      "Website": "www.peoplespower.com.np"
+    },
+    {
+      "S.n": "260",
+      "Name": "Dhaulagiri laghubitta Sanstha Limited",
+      "Symbol": "DLBS",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "dlbsbank.headoffice@gmail.com",
+      "Website": "www.dhaulagiribank.com"
+    },
+    {
+      "S.n": "261",
+      "Name": "NMB Capital Ltd.",
+      "Symbol": "NSIF2",
+      "Status": "Active",
+      "Sector": "Mutual Fund",
+      "Instrument": "Mutual Funds",
+      "Email": "mutualfunds@nmbcl.com.np",
+      "Website": "www.nmbcl.com.np"
+    },
+    {
+      "S.n": "262",
+      "Name": "Sikles Hydropower Limited",
+      "Symbol": "SIKLES",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "sikleshydro13mw@gmail.com",
+      "Website": "www.sikleshydro.com.np"
+    },
+    {
+      "S.n": "263",
+      "Name": "Kumari Bank Limited",
+      "Symbol": "KBLD89",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "info@kumaribank.com",
+      "Website": "http://www.kumaribank.com"
+    },
+    {
+      "S.n": "264",
+      "Name": "Eastern Hydropower Limited",
+      "Symbol": "EHPL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "pikhuwakhola5@gmail.com",
+      "Website": "www.ehpl.com.np"
+    },
+    {
+      "S.n": "265",
+      "Name": "Shrijanshil Laghubitta Baittiya sanstha Limited",
+      "Symbol": "SHLB",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@shrijanshil.com.np",
+      "Website": "www.shrijanshil.org"
+    },
+    {
+      "S.n": "266",
+      "Name": "Peoples Hydropower Company Limited",
+      "Symbol": "PHCL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "peoples.hydro5@gmail.com",
+      "Website": "https://peopleshydro.com.np/"
+    },
+    {
+      "S.n": "267",
+      "Name": "Barahi Hydropower Public Limited",
+      "Symbol": "BHPL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "bhpl.acc@gmail.com",
+      "Website": "www.barahihydropower.com.np"
+    },
+    {
+      "S.n": "268",
+      "Name": "Bank of Kathmandu Ltd.",
+      "Symbol": "BOKD86KA",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "deepak.gautam@bok.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "269",
+      "Name": "Himalayan Bank Limited",
+      "Symbol": "HBLD86",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "legal@himalayanbank.com",
+      "Website": "https://www.himalayanbank.com"
+    },
+    {
+      "S.n": "270",
+      "Name": "NIBL Growth Fund",
+      "Symbol": "NIBLGF",
+      "Status": "Active",
+      "Sector": "Mutual Fund",
+      "Instrument": "Mutual Funds",
+      "Email": "info@niblcapital.com",
+      "Website": "www.niblcapital.com"
+    },
+    {
+      "S.n": "271",
+      "Name": "Sanima Growth Fund",
+      "Symbol": "SAGF",
+      "Status": "Active",
+      "Sector": "Mutual Fund",
+      "Instrument": "Mutual Funds",
+      "Email": "sanimacapital@sanimabank.com",
+      "Website": "www.sanima.capital"
+    },
+    {
+      "S.n": "272",
+      "Name": "Unique Nepal Laghubitta Bittiya Sanstha Limited",
+      "Symbol": "UNLB",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "info@unlbsl.com.np",
+      "Website": "https://uniquenepalmicrofinance.com.np"
+    },
+    {
+      "S.n": "273",
+      "Name": "Nepal Infrastructure Bank Limited",
+      "Symbol": "NIFRAUR85/86",
+      "Status": "Active",
+      "Sector": "Investment",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "jeeva.sapkota@nifrabank.com",
+      "Website": "https://www.nifrabank.com"
+    },
+    {
+      "S.n": "274",
+      "Name": "Super Madi Hydropower Limited",
+      "Symbol": "SMHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "supermadihydro@gmail.com",
+      "Website": "www.supermadihydro.com.np"
+    },
+    {
+      "S.n": "275",
+      "Name": "SHUVAM POWER LIMITED",
+      "Symbol": "SPL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "shuvampower@gmail.com",
+      "Website": "www.shuvamhydro.com.np"
+    },
+    {
+      "S.n": "276",
+      "Name": "Supermai Hydropower Limited",
+      "Symbol": "SMH",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "supermaihydropower@gmail.com",
+      "Website": "www.supermaihydro.com.np"
+    },
+    {
+      "S.n": "277",
+      "Name": "Maya Khola Hydropower Company Limited",
+      "Symbol": "MKHC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "dpshresths@gmail.com",
+      "Website": "www.mkhpcl.com.np"
+    },
+    {
+      "S.n": "278",
+      "Name": "Asian Hydropower Limited",
+      "Symbol": "AHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@asianhydro.com.np",
+      "Website": "https://asianhydro.com.np/"
+    },
+    {
+      "S.n": "279",
+      "Name": "KALINCHOWK DARSHAN LIMITED",
+      "Symbol": "KDL",
+      "Status": "Active",
+      "Sector": "Hotels And Tourism",
+      "Instrument": "Equity",
+      "Email": "darshankalinchowk@gmail.com",
+      "Website": "www.kalinchowkdarshan.com.np"
+    },
+    {
+      "S.n": "280",
+      "Name": "Everest Bank Limited",
+      "Symbol": "EBLEB89",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "sharedept@ebl.com.np",
+      "Website": "www.everestbankltd.com"
+    },
+    {
+      "S.n": "281",
+      "Name": "Sunrise Capital Limited",
+      "Symbol": "SFEF",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "info@sunrisecapital.com.np",
+      "Website": "www.sunrisecapital.com.np"
+    },
+    {
+      "S.n": "282",
+      "Name": "Sanima Middle Tamor Hydropower Limited",
+      "Symbol": "TAMOR",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "middletamor@sanimahydro.com",
+      "Website": "https://middletamor.com/"
+    },
+    {
+      "S.n": "283",
+      "Name": "Molung Hydropower Company Limited",
+      "Symbol": "MHCL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "molung.office@gmail.com",
+      "Website": "www.molunghydropwer.com.np"
+    },
+    {
+      "S.n": "284",
+      "Name": "Sagarmatha Jalabidhyut Company Limited",
+      "Symbol": "SMJC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "sagarmathahydropower@gmail.com",
+      "Website": "https://sagarmathajbc.com.np"
+    },
+    {
+      "S.n": "285",
+      "Name": "Aatmanirbhar Laghubitta Bittitya Sanstha Limited",
+      "Symbol": "ANLB",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "aatmanirbhar2076@gmail.com",
+      "Website": "https://aatmanirbhar.com.np"
+    },
+    {
+      "S.n": "286",
+      "Name": "Makar Jitumaya Suri Hydropower Ltd",
+      "Symbol": "MAKAR",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "mjs.hydropower2065@gmail.com",
+      "Website": "www.mjshydropower.com.np"
+    },
+    {
+      "S.n": "287",
+      "Name": "MaiKhola Hydropower Limited",
+      "Symbol": "MKHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "maikholahydro@gmail.com",
+      "Website": "https://maikholahydropower.com.np"
+    },
+    {
+      "S.n": "288",
+      "Name": "Global IME Bank Limited",
+      "Symbol": "GBILD84/85",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "nlisting@gibl.com.np",
+      "Website": "http://www.globalimebank.com"
+    },
+    {
+      "S.n": "289",
+      "Name": "Dolti Power Company Ltd.",
+      "Symbol": "DOLTI",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@doltipower.com.np",
+      "Website": "www.doltipower.org.np"
+    },
+    {
+      "S.n": "290",
+      "Name": "Bhugol Energy Development Company Ltd",
+      "Symbol": "BEDC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "energy.bhugol@gmail.com",
+      "Website": "www.bedc.com.np"
+    },
+    {
+      "S.n": "291",
+      "Name": "CITY HOTEL LIMITED",
+      "Symbol": "CITY",
+      "Status": "Active",
+      "Sector": "Hotels And Tourism",
+      "Instrument": "Equity",
+      "Email": "info@cityhotel.com.np",
+      "Website": "https://cityhotel.com.np/"
+    },
+    {
+      "S.n": "292",
+      "Name": "Prabhu Capital Limited",
+      "Symbol": "PRSF",
+      "Status": "Active",
+      "Sector": "Mutual Fund",
+      "Instrument": "Mutual Funds",
+      "Email": "info@prabhucapital.com",
+      "Website": "www.prabhucapital.com"
+    },
+    {
+      "S.n": "293",
+      "Name": "Menchhiyam Hydro Power Ltd",
+      "Symbol": "MCHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "menchhiyam@gmail.com",
+      "Website": "www.menchhiyamhydropower.com"
+    },
+    {
+      "S.n": "294",
+      "Name": "Ingwa Hydropower Limited",
+      "Symbol": "IHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "hydropoweringwa@gmail.com",
+      "Website": "www.ingwahydropowerltd.com.np"
+    },
+    {
+      "S.n": "295",
+      "Name": "Standard Chartered Bank Nepal Limited",
+      "Symbol": "SCBD",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "Legal.Nepal@sc.com",
+      "Website": "www.sc.com/np"
+    },
+    {
+      "S.n": "296",
+      "Name": "RBB Merchant Banking Limited",
+      "Symbol": "RMF2",
+      "Status": "Active",
+      "Sector": "Mutual Fund",
+      "Instrument": "Mutual Funds",
+      "Email": "rbbmbl@rbbmbl.com.np",
+      "Website": "www.rbbmbl.com.np"
+    },
+    {
+      "S.n": "297",
+      "Name": "Modi Energy Limited",
+      "Symbol": "MEL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@modihydro.com",
+      "Website": "www.modihydro.com"
+    },
+    {
+      "S.n": "298",
+      "Name": "NMB Bank Limited",
+      "Symbol": "NMBD89/90",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "pramod.dahal@nmb.com.np",
+      "Website": "http://www.nmb.com.np"
+    },
+    {
+      "S.n": "299",
+      "Name": "Rawa Energy Development Ltd.",
+      "Symbol": "RAWA",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "rawa.hydro@gmail.com",
+      "Website": "www.rawaenergy.com.np"
+    },
+    {
+      "S.n": "300",
+      "Name": "Siddhartha Bank Limited",
+      "Symbol": "SIGS3",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "laxman.ghimire@sbl.com.np",
+      "Website": "www.siddharthabank.com"
+    },
+    {
+      "S.n": "301",
+      "Name": "Nepal Republic Media Ltd",
+      "Symbol": "NRM",
+      "Status": "Active",
+      "Sector": "Others",
+      "Instrument": "Equity",
+      "Email": "info@nagariknews.com",
+      "Website": "www.nepalrepublicmedia.com"
+    },
+    {
+      "S.n": "302",
+      "Name": "I.M.E. Life Insurance company Limited",
+      "Symbol": "ILI",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Equity",
+      "Email": "info@imelifeinsurance.com",
+      "Website": "www.imelifeinsurance.com"
+    },
+    {
+      "S.n": "303",
+      "Name": "Citizens Bank International Limited",
+      "Symbol": "C30MF",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "pramesh.kayastha@ctznbank.com",
+      "Website": "www.ctznbank.com"
+    },
+    {
+      "S.n": "304",
+      "Name": "Upper Syange Hydropower Limited",
+      "Symbol": "USHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "upper.syange@gmail.com",
+      "Website": "www.uppersyange.com"
+    },
+    {
+      "S.n": "305",
+      "Name": "Ghorahi Cement Industry Limited",
+      "Symbol": "GCIL",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "enquiry@ghorahicement.com",
+      "Website": "www.ghorahicement.com.np"
+    },
+    {
+      "S.n": "306",
+      "Name": "Three Star Hydropower Ltd",
+      "Symbol": "TSHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "sapsu2016@gmail.com",
+      "Website": "threestarhydro.com"
+    },
+    {
+      "S.n": "307",
+      "Name": "Mahalaxmi Bikas Bank Ltd.",
+      "Symbol": "MLBLD89",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "listing@mahalaxmi.com.np",
+      "Website": "http://www.mahalaxmibank.com"
+    },
+    {
+      "S.n": "308",
+      "Name": "Kutheli Bukhari Small Hydropower Ltd",
+      "Symbol": "KBSH",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "kuthelihydro@gmail.com",
+      "Website": "kuthelihydropower.com.np"
+    },
+    {
+      "S.n": "309",
+      "Name": "Lumbini Bikas Bank Ltd.",
+      "Symbol": "LBBLD89",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "info@lumbinibikasbank.com",
+      "Website": "www.lumbinibikasbank.com"
+    },
+    {
+      "S.n": "310",
+      "Name": "Laxmi Sunrise Bank Limited",
+      "Symbol": "LVF2",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "piyush.aryal@laxmisunrise.com",
+      "Website": "www.laxmisunrise.com"
+    },
+    {
+      "S.n": "311",
+      "Name": "Reliable Nepal Life Insurance Ltd",
+      "Symbol": "RNLI",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Equity",
+      "Email": "share@reliablelife.com.np",
+      "Website": "https://reliablelife.com.np"
+    },
+    {
+      "S.n": "312",
+      "Name": "Sun Nepal Life Insurance Company Limited",
+      "Symbol": "SNLI",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Equity",
+      "Email": "info@snlic.com.np",
+      "Website": "https://www.snlic.com.np/"
+    },
+    {
+      "S.n": "313",
+      "Name": "Manakamana Engineering Hydropower Limited",
+      "Symbol": "MEHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "hydromanakamana@gmail.com",
+      "Website": "www.hydromanakamana.com.np"
+    },
+    {
+      "S.n": "314",
+      "Name": "Upper Lohore Khola Hydropower Company Limited",
+      "Symbol": "ULHC",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "upperlohore.hydro@gmail.com",
+      "Website": "www.ulkhp.com"
+    },
+    {
+      "S.n": "315",
+      "Name": "Citizen Life Insurance Company Limited",
+      "Symbol": "CLI",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Equity",
+      "Email": "info@citizenlifenepal.com",
+      "Website": "www.citizenlifenepal.com"
+    },
+    {
+      "S.n": "316",
+      "Name": "Nepal SBI Bank Limited",
+      "Symbol": "SBID89",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "cs@nsbl.com.np",
+      "Website": "https://nsbl.statebank"
+    },
+    {
+      "S.n": "317",
+      "Name": "Mandu Hydropower Limited",
+      "Symbol": "MANDU",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@manduhydropower.com",
+      "Website": "www.manduhydropower.com"
+    },
+    {
+      "S.n": "318",
+      "Name": "HATHWAY INVESTMENT NEPAL LIMITED",
+      "Symbol": "HATHY",
+      "Status": "Active",
+      "Sector": "Investment",
+      "Instrument": "Equity",
+      "Email": "nepal.hathway@gmail.com",
+      "Website": "https://www.hathwaynepal.com.np/"
+    },
+    {
+      "S.n": "319",
+      "Name": "Bhagawati Hyropower Development Company Ltd.",
+      "Symbol": "BGWT",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "bhdcpokhara1@gmail.com",
+      "Website": "www.bhagawatihydro.com.np"
+    },
+    {
+      "S.n": "320",
+      "Name": "Mid solu Hydropower Limited",
+      "Symbol": "MSHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "midsolu.hydropower@gmail.com",
+      "Website": "https://midsoluhydropower.com.np/"
+    },
+    {
+      "S.n": "321",
+      "Name": "Sonapur Minerals And Oil Limited",
+      "Symbol": "SONA",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "cfo@sonacement.com",
+      "Website": "www.sonacement.com"
+    },
+    {
+      "S.n": "322",
+      "Name": "Mathillo Mailun Khola Jalvidhyut Ltd.",
+      "Symbol": "MMKJL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "mailung@sanimahydro.com",
+      "Website": "sanimamailung.com"
+    },
+    {
+      "S.n": "323",
+      "Name": "Trishuli Jal Vidhyut Company Limited",
+      "Symbol": "TVCL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "tjvclshare2080@gmail.com",
+      "Website": ""
+    },
+    {
+      "S.n": "324",
+      "Name": "Kumari Bank Limited",
+      "Symbol": "KBLD90",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "info@kumaribank.com",
+      "Website": "http://www.kumaribank.com"
+    },
+    {
+      "S.n": "325",
+      "Name": "Himalayan Bank Limited",
+      "Symbol": "H8020",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "legal@himalayanbank.com",
+      "Website": "https://www.himalayanbank.com"
+    },
+    {
+      "S.n": "326",
+      "Name": "Vision Lumbini Urja Company Limited",
+      "Symbol": "VLUCL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "urja@visionlumbini.com.np",
+      "Website": "www.visionlumbiniurja.com"
+    },
+    {
+      "S.n": "327",
+      "Name": "Muktinath Krishi Company Limited",
+      "Symbol": "MKCL",
+      "Status": "Active",
+      "Sector": "Others",
+      "Instrument": "Equity",
+      "Email": "info@muktinathkrishi.com",
+      "Website": "www.muktinathkrishi.com"
+    },
+    {
+      "S.n": "328",
+      "Name": "Citizens Bank International Limited",
+      "Symbol": "CIZBD90",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "pramesh.kayastha@ctznbank.com",
+      "Website": "www.ctznbank.com"
+    },
+    {
+      "S.n": "329",
+      "Name": "Chirkhwa Hydropower Limited",
+      "Symbol": "CKHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "chirkhwa@gmail.com",
+      "Website": "www.chirkhwahpl.com"
+    },
+    {
+      "S.n": "330",
+      "Name": "Nepal Warehousing Company Limited",
+      "Symbol": "NWCL",
+      "Status": "Active",
+      "Sector": "Others",
+      "Instrument": "Equity",
+      "Email": "info@nwcl.com.np",
+      "Website": "www.nwcl.com.np"
+    },
+    {
+      "S.n": "331",
+      "Name": "Himalayan Reinsurance Limited",
+      "Symbol": "HRL",
+      "Status": "Active",
+      "Sector": "Others",
+      "Instrument": "Equity",
+      "Email": "contactus@himalayanre.com",
+      "Website": "www.himalayanre.com"
+    },
+    {
+      "S.n": "332",
+      "Name": "NIC Asia Bank Ltd.",
+      "Symbol": "NICGF2",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "nica.nots@nicasiabank.com",
+      "Website": "www.nicasiabank.com"
+    },
+    {
+      "S.n": "333",
+      "Name": "Nabil Bank Limited",
+      "Symbol": "NABILD87",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "company.affairs@nabilbank.com",
+      "Website": "www.nabilbank.com"
+    },
+    {
+      "S.n": "334",
+      "Name": "Kumari Bank Limited",
+      "Symbol": "KSY",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "info@kumaribank.com",
+      "Website": "http://www.kumaribank.com"
+    },
+    {
+      "S.n": "335",
+      "Name": "Sarbottam Cement Limited",
+      "Symbol": "SARBTM",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "info@sarbottamcement.com",
+      "Website": "www.sarbottamcement.com"
+    },
+    {
+      "S.n": "336",
+      "Name": "Nepal Investment Mega Bank Limited",
+      "Symbol": "NIMBD90",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "info@nimb.com.np",
+      "Website": "http://www.nimb.com.np"
+    },
+    {
+      "S.n": "337",
+      "Name": "Nepal Investment Mega Bank Limited",
+      "Symbol": "NIBLSTF",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "info@nimb.com.np",
+      "Website": "http://www.nimb.com.np"
+    },
+    {
+      "S.n": "338",
+      "Name": "Muktinath Bikas Bank Ltd.",
+      "Symbol": "MNMF1",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "info@muktinathbank.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "339",
+      "Name": "GUARDIAN MICRO LIFE INSURANCE LIMITED",
+      "Symbol": "GMLI",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Equity",
+      "Email": "info@gmli.co",
+      "Website": "www.gmli.com.np"
+    },
+    {
+      "S.n": "340",
+      "Name": "Garima Bikas Bank Limited",
+      "Symbol": "GSY",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "info@garimabank.com.np",
+      "Website": "www.garimabank.com.np"
+    },
+    {
+      "S.n": "341",
+      "Name": "ICFC Finance Limited",
+      "Symbol": "ICFCD88",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "nepsereport@icfcbank.com",
+      "Website": "www.icfc.com.np"
+    },
+    {
+      "S.n": "342",
+      "Name": "Nepal Micro Insurance Company Limited",
+      "Symbol": "NMIC",
+      "Status": "Active",
+      "Sector": "Non Life Insurance",
+      "Instrument": "Equity",
+      "Email": "info@nepalmicro.com",
+      "Website": "www.nepalmicro.com"
+    },
+    {
+      "S.n": "343",
+      "Name": "Crest Micro Life Insurance Limited",
+      "Symbol": "CREST",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Equity",
+      "Email": "info@cmli.com.np",
+      "Website": "www.cmli.com.np"
+    },
+    {
+      "S.n": "344",
+      "Name": "NMB Bank Limited",
+      "Symbol": "NMBHF2",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "pramod.dahal@nmb.com.np",
+      "Website": "http://www.nmb.com.np"
+    },
+    {
+      "S.n": "345",
+      "Name": "Everest Bank Limited",
+      "Symbol": "EBLD91",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "sharedept@ebl.com.np",
+      "Website": "www.everestbankltd.com"
+    },
+    {
+      "S.n": "346",
+      "Name": "Om Megashree Pharmaceuticals Limited",
+      "Symbol": "OMPL",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "info@ommegashreepharmaceuticals.com",
+      "Website": "www.ommegashreepharmaceuticals.com"
+    },
+    {
+      "S.n": "347",
+      "Name": "Machhapuchhre Bank Limited",
+      "Symbol": "MBLEF",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "machbank@mbl.com.np",
+      "Website": "http://www.machbank.com"
+    },
+    {
+      "S.n": "348",
+      "Name": "Pure Energy Limited",
+      "Symbol": "PURE",
+      "Status": "Active",
+      "Sector": "Others",
+      "Instrument": "Equity",
+      "Email": "info@pureenergynepal.com",
+      "Website": "https://pureenergynepal.com/"
+    },
+    {
+      "S.n": "349",
+      "Name": "Reliable Nepal Life Insurance Ltd",
+      "Symbol": "RSY",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Mutual Funds",
+      "Email": "share@reliablelife.com.np",
+      "Website": "https://reliablelife.com.np"
+    },
+    {
+      "S.n": "350",
+      "Name": "Nepal Infrastructure Bank Limited",
+      "Symbol": "NIFRAGED",
+      "Status": "Active",
+      "Sector": "Investment",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "jeeva.sapkota@nifrabank.com",
+      "Website": "https://www.nifrabank.com"
+    },
+    {
+      "S.n": "351",
+      "Name": "Trade Tower Limited",
+      "Symbol": "TTL",
+      "Status": "Active",
+      "Sector": "Others",
+      "Instrument": "Equity",
+      "Email": "info@tradetower.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "352",
+      "Name": "Sanvi Energy Limited",
+      "Symbol": "SANVI",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "energysanvi513@gmail.com",
+      "Website": "www.sanvienergy.com"
+    },
+    {
+      "S.n": "353",
+      "Name": "Rastriya Banijya Bank",
+      "Symbol": "RBBD2088",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "info.rbb@rbb.com.np",
+      "Website": "www.rbb.com.np"
+    },
+    {
+      "S.n": "354",
+      "Name": "NIC Asia Bank Ltd.",
+      "Symbol": "NICAD2091",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "nica.nots@nicasiabank.com",
+      "Website": "www.nicasiabank.com"
+    },
+    {
+      "S.n": "355",
+      "Name": "Bikash Hydropower Company Ltd",
+      "Symbol": "BHCL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "uppermachhakhola@gmail.com",
+      "Website": "www.bikashhydro.com.np"
+    },
+    {
+      "S.n": "356",
+      "Name": "Global IME Bank Limited",
+      "Symbol": "GBIMESY2",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "nlisting@gibl.com.np",
+      "Website": "http://www.globalimebank.com"
+    },
+    {
+      "S.n": "357",
+      "Name": "Himstar Urja Company Ltd.",
+      "Symbol": "HIMSTAR",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "urjahimstar@gmail.com",
+      "Website": "www.urjahimsta.com.np"
+    },
+    {
+      "S.n": "358",
+      "Name": "Siddhartha Bank Limited",
+      "Symbol": "SBLD2091",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "laxman.ghimire@sbl.com.np",
+      "Website": "www.siddharthabank.com"
+    },
+    {
+      "S.n": "359",
+      "Name": "SHINE RESUNGA DEVELOPMENT BANK LTD",
+      "Symbol": "SHINED",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "info@srdb.com.np",
+      "Website": "https://srdb.com.np/"
+    },
+    {
+      "S.n": "360",
+      "Name": "Mabilung Energy Limited",
+      "Symbol": "MABEL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "mabilung@gmail.com",
+      "Website": "www.mabilung.com"
+    },
+    {
+      "S.n": "361",
+      "Name": "Nepal SBI Bank Limited",
+      "Symbol": "SBID2090",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "cs@nsbl.com.np",
+      "Website": "https://nsbl.statebank"
+    },
+    {
+      "S.n": "362",
+      "Name": "Himalayan Life Insurance Limited",
+      "Symbol": "HLICF",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Mutual Funds",
+      "Email": "ishwar@himalayanlife.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "363",
+      "Name": "Daramkhola hydro Energy Ltd.",
+      "Symbol": "DHEL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "daramkholahydroenergy@gmail.com",
+      "Website": "https://daramkholahydro.com"
+    },
+    {
+      "S.n": "364",
+      "Name": "Sagar Distillery Limited",
+      "Symbol": "SAGAR",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "legal@sagardistilleries.com",
+      "Website": "www.sagardistilleries.com"
+    },
+    {
+      "S.n": "365",
+      "Name": "SWASTIK LAGHUBITTA BITTIYA SANSTHA LTD.",
+      "Symbol": "SWASTIK",
+      "Status": "Active",
+      "Sector": "Microfinance",
+      "Instrument": "Equity",
+      "Email": "swastik.financeanditdepart@gmail.com",
+      "Website": "www.swastikmicrofinance.com"
+    },
+    {
+      "S.n": "366",
+      "Name": "Bungal Hydro Limited",
+      "Symbol": "BUNGAL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info.kghep@gmail.com",
+      "Website": "bungalhydro.com.np"
+    },
+    {
+      "S.n": "367",
+      "Name": "Bandipur Cable Car and Tourism Limited",
+      "Symbol": "BANDIPUR",
+      "Status": "Active",
+      "Sector": "Hotels And Tourism",
+      "Instrument": "Equity",
+      "Email": "information@bandipurhill.com",
+      "Website": "www.bandipurhill.com"
+    },
+    {
+      "S.n": "368",
+      "Name": "Nabil Bank Limited",
+      "Symbol": "NABILD2089",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "company.affairs@nabilbank.com",
+      "Website": "www.nabilbank.com"
+    },
+    {
+      "S.n": "369",
+      "Name": "Jhapa Energy Limited",
+      "Symbol": "JHAPA",
+      "Status": "Active",
+      "Sector": "Others",
+      "Instrument": "Equity",
+      "Email": "solarpower@jhapaenergy.com.np",
+      "Website": "https://jhapaenergy.com.np/"
+    },
+    {
+      "S.n": "370",
+      "Name": "SHREENAGAR AGRITECH INDUSTRIES LIMITED",
+      "Symbol": "SAIL",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "info@safnepal.com",
+      "Website": "www.safnepal.com"
+    },
+    {
+      "S.n": "371",
+      "Name": "RBB Merchant Banking Limited",
+      "Symbol": "RBBF40",
+      "Status": "Active",
+      "Sector": "Mutual Fund",
+      "Instrument": "Mutual Funds",
+      "Email": "rbbmbl@rbbmbl.com.np",
+      "Website": "www.rbbmbl.com.np"
+    },
+    {
+      "S.n": "372",
+      "Name": "SY PANEL NEPAL LIMITED",
+      "Symbol": "SYPNL",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "synepal34@gmail.com",
+      "Website": "https://synepal.com/about.php"
+    },
+    {
+      "S.n": "373",
+      "Name": "Citizens Bank International Limited",
+      "Symbol": "CSY",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "pramesh.kayastha@ctznbank.com",
+      "Website": "www.ctznbank.com"
+    },
+    {
+      "S.n": "374",
+      "Name": "Salapa Bikas Bank Limited",
+      "Symbol": "SABBL",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Equity",
+      "Email": "info@salapabikasbank.com.np",
+      "Website": "www.salapabikasbank.com.np"
+    },
+    {
+      "S.n": "375",
+      "Name": "Reliance Spinning Mills Limited",
+      "Symbol": "RSML",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "info@reliancespinningnepal.com",
+      "Website": "https://www.reliancespinningnepal.com/"
+    },
+    {
+      "S.n": "376",
+      "Name": "Hotel Forest Inn Limited",
+      "Symbol": "HFIN",
+      "Status": "Active",
+      "Sector": "Hotels And Tourism",
+      "Instrument": "Equity",
+      "Email": "legal.hfin@gmail.com",
+      "Website": "https://hotelforestinn.com.np/"
+    },
+    {
+      "S.n": "377",
+      "Name": "Solu Hydropower Limited",
+      "Symbol": "SOHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@soluhydro.com",
+      "Website": "www.soluhydro.com"
+    },
+    {
+      "S.n": "378",
+      "Name": "NEPAL LIFE INSURANCE COMPANY LIMITED",
+      "Symbol": "NSY",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Mutual Funds",
+      "Email": "info@nepallife.com.np",
+      "Website": "www.nepallife.com.np"
+    },
+    {
+      "S.n": "379",
+      "Name": "Bhujung Hydropower Limited",
+      "Symbol": "BJHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "bhujung.hydro@gmail.com",
+      "Website": ""
+    },
+    {
+      "S.n": "380",
+      "Name": "Super Khudi Hydropower Ltd.",
+      "Symbol": "SKHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@superkhudi.com.np",
+      "Website": "www.superkhudi.com.np"
+    },
+    {
+      "S.n": "381",
+      "Name": "RIDGE LINE ENERGY LIMITED",
+      "Symbol": "RLEL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@ridgeline.com.np",
+      "Website": "www.ridgeline.com.np"
+    },
+    {
+      "S.n": "382",
+      "Name": "Suryakunda Hydro Electric Limited",
+      "Symbol": "SKHEL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@suryakundahydro.com.np",
+      "Website": "www.suryakundahydro.com.np"
+    },
+    {
+      "S.n": "383",
+      "Name": "Nabil Bank Limited",
+      "Symbol": "NABILPNP",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Preference Shares",
+      "Email": "company.affairs@nabilbank.com",
+      "Website": "www.nabilbank.com"
+    },
+    {
+      "S.n": "384",
+      "Name": "ICFC Finance Limited",
+      "Symbol": "ICFCD89",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "nepsereport@icfcbank.com",
+      "Website": "www.icfc.com.np"
+    },
+    {
+      "S.n": "385",
+      "Name": "Kamana Sewa Bikas Bank Limited",
+      "Symbol": "KSBBLPNP",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Preference Shares",
+      "Email": "pranay.tuladhar@kamanasewabank.com",
+      "Website": "https://www.kamanasewabank.com/"
+    },
+    {
+      "S.n": "386",
+      "Name": "Shikhar Power Development Ltd.",
+      "Symbol": "SIPD",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "shikhar.power71@gmail.com",
+      "Website": "shikharpower.com.np"
+    },
+    {
+      "S.n": "387",
+      "Name": "Palpa Cement Industries Limited",
+      "Symbol": "PCIL",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "info@rmcnepal.com",
+      "Website": "www.tansencement.com"
+    },
+    {
+      "S.n": "388",
+      "Name": "Siddhartha Bank Limited",
+      "Symbol": "SBLPNP",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Preference Shares",
+      "Email": "laxman.ghimire@sbl.com.np",
+      "Website": "www.siddharthabank.com"
+    },
+    {
+      "S.n": "389",
+      "Name": "NMB Bank Limited",
+      "Symbol": "NMBPNP",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Preference Shares",
+      "Email": "pramod.dahal@nmb.com.np",
+      "Website": "http://www.nmb.com.np"
+    },
+    {
+      "S.n": "390",
+      "Name": "Sanima Bank Limited",
+      "Symbol": "SANIMAPNP",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Preference Shares",
+      "Email": "sanima@sanimabank.com",
+      "Website": "www.sanimabank.com"
+    },
+    {
+      "S.n": "391",
+      "Name": "Kalinchock Hydropower Limited",
+      "Symbol": "KHPL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "kalinchwokhydro@gmail.com",
+      "Website": "http://khpl.com.np"
+    },
+    {
+      "S.n": "392",
+      "Name": "Machhapuchhre Bank Limited",
+      "Symbol": "MBLPNP",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Preference Shares",
+      "Email": "machbank@mbl.com.np",
+      "Website": "http://www.machbank.com"
+    },
+    {
+      "S.n": "393",
+      "Name": "Sopan Pharmaceuticals Limited",
+      "Symbol": "SOPL",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "info@sopanpharma.com",
+      "Website": "www.sopanpharma.com"
+    },
+    {
+      "S.n": "394",
+      "Name": "Appolo Hydropower Limited",
+      "Symbol": "APHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "buku.khola@gmail.com",
+      "Website": "www.appolohydro.com"
+    },
+    {
+      "S.n": "395",
+      "Name": "Yambaling Hydropower Ltd.",
+      "Symbol": "YMHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "yambaling@gmail.com",
+      "Website": "https://yambalinghydropower.com.np"
+    },
+    {
+      "S.n": "396",
+      "Name": "Taksar Pikhuwa Khola Hydropower Ltd.",
+      "Symbol": "TPKHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "taksarpikhuwahpp2017@gmail.com",
+      "Website": "tpkhp.com.np"
+    },
+    {
+      "S.n": "397",
+      "Name": "Snow Rivers Limited",
+      "Symbol": "SNORL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@snowrivers.com.np",
+      "Website": "www.snowrivers.com.np"
+    },
+    {
+      "S.n": "398",
+      "Name": "Sanigad Hydro Limited",
+      "Symbol": "SGHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "hydrosanigad@gmail.com",
+      "Website": "https://sanigadhydro.com.np"
+    },
+    {
+      "S.n": "399",
+      "Name": "Kalanga Hydro Limited",
+      "Symbol": "KAHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "hydrokalanga@gmail.com",
+      "Website": "www.kalangahydro.com.np"
+    },
+    {
+      "S.n": "400",
+      "Name": "Everest Colour Ltd.",
+      "Symbol": "ECL",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "ecinepal@gmail.com",
+      "Website": "www.everestcolour.com"
+    },
+    {
+      "S.n": "401",
+      "Name": "Siddhartha Bank Limited",
+      "Symbol": "SEF2",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "laxman.ghimire@sbl.com.np",
+      "Website": "www.siddharthabank.com"
+    },
+    {
+      "S.n": "402",
+      "Name": "Sanima Bank Limited",
+      "Symbol": "SAEF2",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "sanima@sanimabank.com",
+      "Website": "www.sanimabank.com"
+    },
+    {
+      "S.n": "403",
+      "Name": "Laxmi Sunrise Bank Limited",
+      "Symbol": "LSH12",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "piyush.aryal@laxmisunrise.com",
+      "Website": "www.laxmisunrise.com"
+    },
+    {
+      "S.n": "404",
+      "Name": "Reliable Nepal Life Insurance Ltd",
+      "Symbol": "RSY2",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Mutual Funds",
+      "Email": "share@reliablelife.com.np",
+      "Website": "https://reliablelife.com.np"
+    },
+    {
+      "S.n": "405",
+      "Name": "Mount Everest Power Development Limited",
+      "Symbol": "MEPDL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "mounteverestpower@gmail.com",
+      "Website": "www.mounteveresthydro.com"
+    },
+    {
+      "S.n": "406",
+      "Name": "SARVOTTAM PAINTS INDUSTRIES LTD.",
+      "Symbol": "SAPIL",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "sarvottampaintsnepal@gmail.com",
+      "Website": "www.sarvottampaints.com"
+    },
+    {
+      "S.n": "407",
+      "Name": "Prime Commercial Bank Ltd.",
+      "Symbol": "PBD93",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "santosh.baral@pcbl.com.np",
+      "Website": "www.primebank.com.np"
+    },
+    {
+      "S.n": "408",
+      "Name": "Laxmi Sunrise Bank Limited",
+      "Symbol": "LSD92",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "piyush.aryal@laxmisunrise.com",
+      "Website": "www.laxmisunrise.com"
+    },
+    {
+      "S.n": "409",
+      "Name": "Beni Hydropower Project Limited",
+      "Symbol": "BENH",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info.benihydro@gmail.com",
+      "Website": "https://benihydro.com.np/"
+    },
+    {
+      "S.n": "410",
+      "Name": "NIC Asia Bank Ltd.",
+      "Symbol": "NICEF",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "nica.nots@nicasiabank.com",
+      "Website": "www.nicasiabank.com"
+    },
+    {
+      "S.n": "411",
+      "Name": "Muktinath Bikas Bank Ltd.",
+      "Symbol": "MNMF2",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "info@muktinathbank.com.np",
+      "Website": ""
+    },
+    {
+      "S.n": "412",
+      "Name": "Rastriya Banijya Bank",
+      "Symbol": "RBBD89",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "info.rbb@rbb.com.np",
+      "Website": "www.rbb.com.np"
+    }
+  ]
+}

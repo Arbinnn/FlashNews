@@ -1,0 +1,36 @@
+[
+  {
+    "id": "2843038c5eef35d4",
+    "title": "निर्देशन दिइएको सम्बन्धमा",
+    "source": {
+      "name": "SEBON",
+      "section": "activities_action",
+      "url": "https://www.sebon.gov.np/uploads/2023/11/06/VNtKAtaO3rkC4bc326aFkxX08x7D9HAmk8Owk0Gt.pdf",
+      "page_url": "https://www.sebon.gov.np/activities-action",
+      "published_at": "2023-11-06T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "directive",
+      "files": [
+        "pdf/VNtKAtaO3rkC4bc326aFkxX08x7D9HAmk8Owk0Gt.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "2023 SEBON directive (effective Kartik 21, 2080) imposing a 6-month lock-in on IPO shares allotted to mutual funds; long in force, so no new market information now.",
+      "impact_type": "indirect",
+      "confidence": 0.75
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/sebon/2843038c5eef35d4.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "b5e041e348a58dcb",
+    "title": "World Investor Week, 2024: Action Plan",
+    "source": {
+      "name": "SEBON",
+      "section": "activities_action",
+      "url": "https://www.sebon.gov.np/uploads/2024/10/21/0nSUhmFwzxNBEAoLCZ6wSBIMOEcP8RYGca6OLf8f.pdf",
+      "page_url": "https://www.sebon.gov.np/activities-action",
+      "published_at": "2024-10-21T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "regulatory_publication",
+      "files": [
+        "pdf/0nSUhmFwzxNBEAoLCZ6wSBIMOEcP8RYGca6OLf8f.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "World Investor Week 2024 action plan of investor-education events; no market implication.",
+      "impact_type": "none",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/sebon/b5e041e348a58dcb.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  }
+]

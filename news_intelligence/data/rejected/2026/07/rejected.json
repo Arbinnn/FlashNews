@@ -1,0 +1,623 @@
+[
+  {
+    "id": "591ee7385564509d",
+    "title": "नेपाल सरकार, आन्तरिक राजश्व विभागको करदाता प्रोत्साहन उपहार कार्यक्रम, २०८३ सञ्चालनार्थ आवश्यक सहजीकरण गर्ने सम्बन्धमा ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/NRB-PSD-0415.pdf",
+      "page_url": "https://www.nrb.org.np/psd/%e0%a4%a8%e0%a5%87%e0%a4%aa%e0%a4%be%e0%a4%b2-%e0%a4%b8%e0%a4%b0%e0%a4%95%e0%a4%be%e0%a4%b0-%e0%a4%86%e0%a4%a8%e0%a5%8d%e0%a4%a4%e0%a4%b0%e0%a4%bf%e0%a4%95-%e0%a4%b0%e0%a4%be%e0%a4%9c%e0%a4%b6/",
+      "published_at": "2026-07-31T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/NRB-PSD-0415.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB asked payment system operators to provide the facilitation needed to run the Inland Revenue Department's Taxpayer Incentive Gift Program 2083 (Shr. Operational/administrative notice with no meaningful effect on listed companies or market liquidity.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/591ee7385564509d.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "6b7f77fbb77ad3d1",
+    "title": "साउन १५ गते रु.२५ अर्बको २ महिने निक्षेप संकलन बोलकबोल सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/5.-DC_Notice-2083.04.15-2.pdf",
+      "page_url": "https://www.nrb.org.np/pdm/%e0%a4%b8%e0%a4%be%e0%a4%89%e0%a4%a8-%e0%a5%a7%e0%a5%ab-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a8%e0%a5%ab-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b-%e0%a5%a8-%e0%a4%ae/",
+      "published_at": "2026-07-31T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "liquidity_operation",
+      "files": [
+        "pdf/5.-DC_Notice-2083.04.15-2.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine NRB deposit collection auction of Rs 25 billion (साउन १५ गते रु.२५ अर्बको २ महिने निक्षेप संकलन बोलकबोल सम्बन); a regular open-market operation whose individual effect on market liquidity and rates is small.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/6b7f77fbb77ad3d1.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "976275b6c7a2a9fb",
+    "title": "बैंक तथा वित्तीय संस्थाको मुद्दती निक्षेपमा लगानी गर्ने सम्बन्धी सूचना",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/Investment_Notice_2083.04.pdf",
+      "page_url": "https://www.nrb.org.np/fmd/%e0%a4%ac%e0%a5%88%e0%a4%82%e0%a4%95-%e0%a4%a4%e0%a4%a5%e0%a4%be-%e0%a4%b5%e0%a4%bf%e0%a4%a4%e0%a5%8d%e0%a4%a4%e0%a5%80%e0%a4%af-%e0%a4%b8%e0%a4%82%e0%a4%b8%e0%a5%8d%e0%a4%a5%e0%a4%be%e0%a4%95-89/",
+      "published_at": "2026-07-30T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/Investment_Notice_2083.04.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB invited BFIs to bid for 366-day fixed deposits of NRB fund money; small placements with negligible market effect.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/976275b6c7a2a9fb.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "cba18e7b1191fc74",
+    "title": "नेपाल सरकार, आन्तरिक राजश्व विभागको करदाता प्रोत्साहन उपहार कार्यक्रम, २०८३ सञ्चालनार्थ आवश्यक सहजीकरण गर्ने सम्बन्धमा ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/NRB-PSD-0414.pdf",
+      "page_url": "https://www.nrb.org.np/psd/%e0%a4%a8%e0%a5%87%e0%a4%aa%e0%a4%be%e0%a4%b2%e0%a5%80-%e0%a4%b8%e0%a4%b0%e0%a4%95%e0%a4%be%e0%a4%b0-%e0%a4%86%e0%a4%a8%e0%a5%8d%e0%a4%a4%e0%a4%b0%e0%a4%bf%e0%a4%95-%e0%a4%b0%e0%a4%be%e0%a4%9c/",
+      "published_at": "2026-07-30T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/NRB-PSD-0414.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB's Payment Systems Department asked licensed payment institutions to support the Inland Revenue Department's Taxpayer Incentive Gift Program 2083 (. Operational/administrative notice with no meaningful effect on listed companies or market liquidity.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/cba18e7b1191fc74.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "aaaf618ea9fe2ef4",
+    "title": "साउन १३ गते रु.३० अर्बको २ महिने निक्षेप संकलन बोलकबोल सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/3.-DC_Notice-2083.04.13.pdf",
+      "page_url": "https://www.nrb.org.np/pdm/%e0%a4%b8%e0%a4%be%e0%a4%89%e0%a4%a8-%e0%a5%a7%e0%a5%a9-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a9%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b-%e0%a5%a8-%e0%a4%ae/",
+      "published_at": "2026-07-29T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "liquidity_operation",
+      "files": [
+        "pdf/3.-DC_Notice-2083.04.13.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine NRB deposit collection auction of Rs 30 billion (साउन १३ गते रु.३० अर्बको २ महिने निक्षेप संकलन बोलकबोल सम्बन); a regular open-market operation whose individual effect on market liquidity and rates is small.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/aaaf618ea9fe2ef4.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "0100a51fe05b62b9",
+    "title": "Notice for Invitation of Bids for The Procurement of Desktop Computer (Branded)-142 Sets",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/11A.-Notice-for-website.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/notice-for-invitation-of-bids-for-the-procurement-of-desktop-computer-branded-142-sets/",
+      "published_at": "2026-07-28T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/11A.-Notice-for-website.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (Notice for Invitation of Bids for The Procurement of Desktop Computer (Branded)-142 Sets); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/0100a51fe05b62b9.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "7b6e336261c84366",
+    "title": "नेपाल राष्ट्र बैंक, नेपालगञ्‍ज कार्यालयको आ.व. २०८३/८४ का लागि मौजुदा सूचीमा सूचिकृत गरिएको जानकारी सम्बन्धमा ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/Standing-List-2083.84.pdf",
+      "page_url": "https://www.nrb.org.np/federal-offices/nep/%e0%a4%a8%e0%a5%87%e0%a4%aa%e0%a4%be%e0%a4%b2-%e0%a4%b0%e0%a4%be%e0%a4%b7%e0%a5%8d%e0%a4%9f%e0%a5%8d%e0%a4%b0-%e0%a4%ac%e0%a5%88%e0%a4%82%e0%a4%95-%e0%a4%a8%e0%a5%87%e0%a4%aa%e0%a4%be%e0%a4%b2-5/",
+      "published_at": "2026-07-28T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/Standing-List-2083.84.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB administrative notice (नेपाल राष्ट्र बैंक, नेपालगञ्‍ज कार्यालयको आ.व. २०८३/८४ का लागि मौजुदा ): staffing, procurement, supplier or mint-sales matter with no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.9
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/7b6e336261c84366.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "b28073ec4c084804",
+    "title": "साउन ११ गते रु.३० अर्बको १७९ दिने निक्षेप संकलन बोलकबोल सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/2.-DC_Notice-2083.04.11.pdf",
+      "page_url": "https://www.nrb.org.np/pdm/%e0%a4%b8%e0%a4%be%e0%a4%89%e0%a4%a8-%e0%a5%a7%e0%a5%a7-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a9%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b-%e0%a5%a7%e0%a5%ad/",
+      "published_at": "2026-07-27T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "liquidity_operation",
+      "files": [
+        "pdf/2.-DC_Notice-2083.04.11.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine NRB deposit collection auction of Rs 30 billion (साउन ११ गते रु.३० अर्बको १७९ दिने निक्षेप संकलन बोलकबोल सम्ब); a regular open-market operation whose individual effect on market liquidity and rates is small.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/b28073ec4c084804.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "44393e5da8ac547a",
+    "title": "भुक्तानी प्रणालीसम्बन्धी एकीकृत निर्देशन, २०८२ मा संशोधन गरिएको सम्बन्धमा ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/No.-15-amendment.pdf",
+      "page_url": "https://www.nrb.org.np/psd/%e0%a4%ad%e0%a5%81%e0%a4%95%e0%a5%8d%e0%a4%a4%e0%a4%be%e0%a4%a8%e0%a5%80-%e0%a4%aa%e0%a5%8d%e0%a4%b0%e0%a4%a3%e0%a4%be%e0%a4%b2%e0%a5%80%e0%a4%b8%e0%a4%ae%e0%a5%8d%e0%a4%ac%e0%a4%a8%e0%a5%8d-6/",
+      "published_at": "2026-07-24T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "directive",
+      "files": [
+        "pdf/No.-15-amendment.pdf"
+      ],
+      "also_published": [
+        {
+          "doc_id": "bdeca4d483e1c986",
+          "source": "nrb",
+          "section": "circulars",
+          "url": "https://www.nrb.org.np/contents/uploads/2026/07/No.-15-amendment.pdf",
+          "page_url": "https://www.nrb.org.np/psd/%e0%a4%ad%e0%a5%81%e0%a4%95%e0%a5%8d%e0%a4%a4%e0%a4%be%e0%a4%a8%e0%a5%80-%e0%a4%aa%e0%a5%8d%e0%a4%b0%e0%a4%a3%e0%a4%be%e0%a4%b2%e0%a5%80%e0%a4%b8%e0%a4%ae%e0%a5%8d%e0%a4%ac%e0%a4%a8%e0%a5%8d-6/",
+          "published_at": "2026-07-24T00:00:00+05:45"
+        }
+      ]
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB requires wallet providers to verify national ID before opening wallets; payment-sector compliance with no direct effect on listed securities.",
+      "impact_type": "indirect",
+      "confidence": 0.75
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/44393e5da8ac547a.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "9e64825ad55475e4",
+    "title": "नेपाल राष्ट्र बैंक, विराटनगर कार्यालयको आ.व. २०८३/८४ को लागि मौजुदा सूचीमा सूचिकृत गरिएको सम्बन्धी जानकारी ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/NRB-BRT-Standing-List-FY-83-84.pdf",
+      "page_url": "https://www.nrb.org.np/federal-offices/brt/%e0%a4%a8%e0%a5%87%e0%a4%aa%e0%a4%be%e0%a4%b2-%e0%a4%b0%e0%a4%be%e0%a4%b7%e0%a5%8d%e0%a4%9f%e0%a5%8d%e0%a4%b0-%e0%a4%ac%e0%a5%88%e0%a4%82%e0%a4%95-%e0%a4%b5%e0%a4%bf%e0%a4%b0%e0%a4%be%e0%a4%9f-15/",
+      "published_at": "2026-07-24T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/NRB-BRT-Standing-List-FY-83-84.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB administrative notice (नेपाल राष्ट्र बैंक, विराटनगर कार्यालयको आ.व. २०८३/८४ को लागि मौजुदा सू): staffing, procurement, supplier or mint-sales matter with no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.9
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/9e64825ad55475e4.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "243754d1afb3b201",
+    "title": "नगद विदेशी मुद्रा नेपालमा भित्र्याउने र नेपालबाट बाहिर लैजाने सम्बन्धी सूचना । (मितिः २०८३/०४/०७)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/208384-notice-1.pdf",
+      "page_url": "https://www.nrb.org.np/fxm/%e0%a4%a8%e0%a4%97%e0%a4%a6-%e0%a4%b5%e0%a4%bf%e0%a4%a6%e0%a5%87%e0%a4%b6%e0%a5%80-%e0%a4%ae%e0%a5%81%e0%a4%a6%e0%a5%8d%e0%a4%b0%e0%a4%be-%e0%a4%a8%e0%a5%87%e0%a4%aa%e0%a4%be%e0%a4%b2%e0%a4%ae-2/",
+      "published_at": "2026-07-23T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/208384-notice-1.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB restated customs-declaration rules for carrying cash foreign currency above USD 5,000; no market effect.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/243754d1afb3b201.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "5578b594aee194c7",
+    "title": "एकीकृत पूर्वयोग्यता परीक्षा सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/Notice_merged-2.pdf",
+      "page_url": "https://www.nrb.org.np/hrm/%e0%a4%8f%e0%a4%95%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%aa%e0%a5%82%e0%a4%b0%e0%a5%8d%e0%a4%b5%e0%a4%af%e0%a5%8b%e0%a4%97%e0%a5%8d%e0%a4%af%e0%a4%a4%e0%a4%be-%e0%a4%aa%e0%a4%b0%e0%a5%80-2/",
+      "published_at": "2026-07-23T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/Notice_merged-2.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB administrative notice (एकीकृत पूर्वयोग्यता परीक्षा सम्बन्धी सूचना ।): staffing, procurement, supplier or mint-sales matter with no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.9
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/5578b594aee194c7.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "95d94b213d3f3f10",
+    "title": "१/२०८३–८४ः एकीकृत परिपत्र–२०८२ मा संशोधन (भा.रू.सम्बन्धमा)। २०८३/०४/०७",
+    "source": {
+      "name": "NRB",
+      "section": "circulars",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/1.pdf",
+      "page_url": "https://www.nrb.org.np/fxm/%e0%a5%a7-%e0%a5%a8%e0%a5%a6%e0%a5%ae%e0%a5%a9-%e0%a5%ae%e0%a5%aa%e0%a4%83-%e0%a4%8f%e0%a4%95%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%aa%e0%a4%b0%e0%a4%bf%e0%a4%aa%e0%a4%a4%e0%a5%8d/",
+      "published_at": "2026-07-23T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "directive",
+      "files": [
+        "pdf/1.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB allowed carrying/exchanging higher-denomination Indian rupee notes; currency-handling rule with negligible market effect.",
+      "impact_type": "indirect",
+      "confidence": 0.75
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/95d94b213d3f3f10.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "005b7986839812d5",
+    "title": "नेपाल राष्ट्र बैंक, सुर्खेत कार्यालयको आ.व. २०८३ /८४ को लागि मौजुदा सूचीमा सूचिकृत गरिएको सम्बन्धी जानकारी ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/Standing-List-2083.84-NRB-Website.pdf",
+      "page_url": "https://www.nrb.org.np/skt/%e0%a4%a8%e0%a5%87%e0%a4%aa%e0%a4%be%e0%a4%b2-%e0%a4%b0%e0%a4%be%e0%a4%b7%e0%a5%8d%e0%a4%9f%e0%a5%8d%e0%a4%b0-%e0%a4%ac%e0%a5%88%e0%a4%82%e0%a4%95-%e0%a4%b8%e0%a5%81%e0%a4%b0%e0%a5%8d%e0%a4%96-7/",
+      "published_at": "2026-07-21T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/Standing-List-2083.84-NRB-Website.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB administrative notice (नेपाल राष्ट्र बैंक, सुर्खेत कार्यालयको आ.व. २०८३ /८४ को लागि मौजुदा सू): staffing, procurement, supplier or mint-sales matter with no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.9
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/005b7986839812d5.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "59afceaf518a82dd",
+    "title": "Salary and Wage Index (SWI) Software खरिद सम्बन्धी आशयपत्र मूल्याङ्कन गरी संक्षिप्त सूची तयार पारिएको सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/1.-EOI-Shortlisting-Notice-for-SWI.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/salary-and-wage-index-swi-software-%e0%a4%96%e0%a4%b0%e0%a4%bf%e0%a4%a6-%e0%a4%b8%e0%a4%ae%e0%a5%8d%e0%a4%ac%e0%a4%a8%e0%a5%8d%e0%a4%a7%e0%a5%80-%e0%a4%86%e0%a4%b6%e0%a4%af%e0%a4%aa%e0%a4%a4/",
+      "published_at": "2026-07-21T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/1.-EOI-Shortlisting-Notice-for-SWI.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (Salary and Wage Index (SWI) Software खरिद सम्बन्धी आशयपत्र मूल्याङ्कन गरी संक्षिप्त सूची त); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/59afceaf518a82dd.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "9a58d844e68064c7",
+    "title": "स्टेशनरी|फुटकर तथा अन्य मालसामानहरुको मूल्यसूची पेश गर्ने बारे सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/Notice-for-Price-List-2083.84-1.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/%e0%a4%b8%e0%a5%8d%e0%a4%9f%e0%a5%87%e0%a4%b6%e0%a4%a8%e0%a4%b0%e0%a5%80%e0%a4%ab%e0%a5%81%e0%a4%9f%e0%a4%95%e0%a4%b0-%e0%a4%a4%e0%a4%a5%e0%a4%be-%e0%a4%85%e0%a4%a8%e0%a5%8d%e0%a4%af-%e0%a4%ae/",
+      "published_at": "2026-07-21T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "notice",
+      "files": [
+        "pdf/Notice-for-Price-List-2083.84-1.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB administrative notice (स्टेशनरी|फुटकर तथा अन्य मालसामानहरुको मूल्यसूची पेश गर्ने बारे सूचना ।): staffing, procurement, supplier or mint-sales matter with no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.9
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/9a58d844e68064c7.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "bb48754c461f4f95",
+    "title": "बोलपत्र स्वीकृत हुने आशयको सूचना (NRB/PRESS/NCB/02/082/83)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/LOI-Offset-Press.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/%e0%a4%ac%e0%a5%8b%e0%a4%b2%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%b9%e0%a5%81%e0%a4%a8%e0%a5%87-%e0%a4%86%e0%a4%b6%e0%a4%af-7/",
+      "published_at": "2026-07-20T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/LOI-Offset-Press.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (बोलपत्र स्वीकृत हुने आशयको सूचना (NRB/PRESS/NCB/02/082/83)); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/bb48754c461f4f95.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "6bd87f6d2669470c",
+    "title": "साउन १ गते रु.५० अर्बको ९० दिने निक्षेप संकलन बोलकबोल सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/07/1.-DC_Notice-2083.04.01-2.pdf",
+      "page_url": "https://www.nrb.org.np/pdm/%e0%a4%b8%e0%a4%be%e0%a4%89%e0%a4%a8-%e0%a5%a7-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%ab%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b-%e0%a5%af%e0%a5%a6-%e0%a4%a6/",
+      "published_at": "2026-07-17T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "liquidity_operation",
+      "files": [
+        "pdf/1.-DC_Notice-2083.04.01-2.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine NRB deposit collection auction of Rs 50 billion (साउन १ गते रु.५० अर्बको ९० दिने निक्षेप संकलन बोलकबोल सम्बन्); a regular open-market operation whose individual effect on market liquidity and rates is small.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/6bd87f6d2669470c.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  }
+]

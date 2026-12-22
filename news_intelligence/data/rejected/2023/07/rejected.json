@@ -1,0 +1,36 @@
+[
+  {
+    "id": "4921af136569dcfe",
+    "title": "आ. ब. २०८०/८१ को धितोपत्र बजार तथा वस्तु विनिमय बजार सम्बन्धी नीति तथा कार्यक्रम ।",
+    "source": {
+      "name": "SEBON",
+      "section": "activities_action",
+      "url": "https://www.sebon.gov.np/uploads/2023/07/30/PQ1Mw4f1285TXsEQjzYKJQ4pyHcnUZPTJOAH5kRG.pdf",
+      "page_url": "https://www.sebon.gov.np/activities-action",
+      "published_at": "2023-07-30T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "policy",
+      "files": [
+        "pdf/PQ1Mw4f1285TXsEQjzYKJQ4pyHcnUZPTJOAH5kRG.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "SEBON's securities market policy for FY 2080/81 (published 2023); superseded by later annual policies, so little current market relevance.",
+      "impact_type": "indirect",
+      "confidence": 0.75
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/sebon/4921af136569dcfe.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  }
+]

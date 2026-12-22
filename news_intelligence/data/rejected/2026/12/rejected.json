@@ -1,0 +1,2042 @@
+[
+  {
+    "id": "a68483e1e2082e97",
+    "title": "Information Regarding the Recall of a Director [NMBMF]",
+    "source": {
+      "name": "NEPSE",
+      "section": "corporate_disclosures",
+      "url": "https://nepalstock.com/api/nots/security/fetchFiles?fileLocation=nmbmf_user/2026-12-22/Information%20Regarding%20the%20Recall%20of%20a%20Director_1797912386351.PDF",
+      "page_url": "https://nepalstock.com/corporatedisclosures",
+      "published_at": "2026-12-22T09:51:59+05:45",
+      "published_precision": "second",
+      "document_type": "company_disclosure",
+      "files": [
+        "pdf/Information_Regarding_the_Recall_of_a_Director_1797912386351.PDF"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NMB Laghubitta (NMBMF) reported the recall of a director; routine governance change.",
+      "impact_type": "direct",
+      "confidence": 0.75
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nepse/a68483e1e2082e97.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T13:16:30+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "ab2e8f102fd2276f",
+    "title": "पुस ७ गते रु.३० अर्बको १७ दिने निक्षेप संकलन बोलकबोल सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/34.-DC_Notice-2083.09.07.pdf",
+      "page_url": "https://www.nrb.org.np/pdm/%e0%a4%aa%e0%a5%81%e0%a4%b8-%e0%a5%ad-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a9%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b-%e0%a5%a7%e0%a5%ad-%e0%a4%a6%e0%a4%bf/",
+      "published_at": "2026-12-22T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "liquidity_operation",
+      "files": [
+        "pdf/34.-DC_Notice-2083.09.07.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine NRB deposit collection auction of Rs 30 billion (17-day); individual effect on market liquidity and rates is small.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/ab2e8f102fd2276f.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T13:16:30+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "169dc74b803cef92",
+    "title": "Election of Directors (Promoters) [MDB]",
+    "source": {
+      "name": "NEPSE",
+      "section": "corporate_disclosures",
+      "url": "https://nepalstock.com/api/nots/security/fetchFiles?fileLocation=mdb_user/2026-12-21/Election%20of%20Directors_1797849267646.pdf",
+      "page_url": "https://nepalstock.com/corporatedisclosures",
+      "published_at": "2026-12-21T16:19:55+05:45",
+      "published_precision": "second",
+      "document_type": "company_disclosure",
+      "files": [
+        "pdf/Election_of_Directors_1797849267646.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Miteri Development Bank (MDB) AGM elected three promoter directors unopposed; routine governance change.",
+      "impact_type": "direct",
+      "confidence": 0.75
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nepse/169dc74b803cef92.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T13:16:30+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "20c0ce044e1713b0",
+    "title": "Information Regarding the Appointment of Auditor [MKJC]",
+    "source": {
+      "name": "NEPSE",
+      "section": "corporate_disclosures",
+      "url": "https://nepalstock.com/api/nots/security/fetchFiles?fileLocation=mkjc_user/2026-12-21/auditor%20appointment%20_1797848720816.pdf",
+      "page_url": "https://nepalstock.com/corporatedisclosures",
+      "published_at": "2026-12-21T16:10:26+05:45",
+      "published_precision": "second",
+      "document_type": "company_disclosure",
+      "files": [
+        "pdf/auditor_appointment__1797848720816.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mailung Khola Jal Vidhyut (MKJC) AGM appointed its auditor; routine governance information.",
+      "impact_type": "direct",
+      "confidence": 0.8
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nepse/20c0ce044e1713b0.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T13:16:30+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "2248fa9192caf581",
+    "title": "13th AGM Minute [MKJC]",
+    "source": {
+      "name": "NEPSE",
+      "section": "corporate_disclosures",
+      "url": "https://nepalstock.com/api/nots/security/fetchFiles?fileLocation=mkjc_user/2026-12-21/13th%20AGM%20MINUTE_1797848457373.pdf",
+      "page_url": "https://nepalstock.com/corporatedisclosures",
+      "published_at": "2026-12-21T16:06:15+05:45",
+      "published_precision": "second",
+      "document_type": "agm_sgm",
+      "files": [
+        "pdf/13th_AGM_MINUTE_1797848457373.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mailung Khola Jal Vidhyut (MKJC) 13th AGM minutes with routine agenda items and no dividend or capital decision found in the text.",
+      "impact_type": "direct",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nepse/2248fa9192caf581.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T13:16:30+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "575b52c245621f56",
+    "title": "Price Adjusted - Nepal Hydro Developers Ltd. (NHDL)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/news-and-alerts",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-21T15:41:26+05:45",
+      "published_precision": "second",
+      "document_type": "price_adjustment",
+      "files": [],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mechanical ex-bonus price adjustment of NHDL (10% bonus); no new economic information.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nepse/575b52c245621f56.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T13:16:30+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "a92cab3898c82e66",
+    "title": "Price Adjusted - Prabhu Insurance Ltd. (PRIN)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/news-and-alerts",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-21T15:40:54+05:45",
+      "published_precision": "second",
+      "document_type": "price_adjustment",
+      "files": [],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mechanical ex-rights price adjustment of Prabhu Insurance (PRIN) for its 43.24% rights issue; the rights issue itself was announced earlier.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nepse/a92cab3898c82e66.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T13:16:30+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "639fc9617036b2ae",
+    "title": "Price Adjusted - Deprosc Laghubitta Bittiya Sanstha Limited (DDBL)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/news-and-alerts",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-21T15:39:03+05:45",
+      "published_precision": "second",
+      "document_type": "price_adjustment",
+      "files": [],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mechanical ex-bonus price adjustment of DDBL (10% bonus); no new economic information.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nepse/639fc9617036b2ae.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T13:16:30+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "e5f8a25ae828054b",
+    "title": "Price Adjusted - SHIVAM CEMENTS LTD (SHIVM)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/news-and-alerts",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-21T15:38:49+05:45",
+      "published_precision": "second",
+      "document_type": "price_adjustment",
+      "files": [],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mechanical ex-bonus price adjustment of SHIVM (12% bonus); no new economic information.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nepse/e5f8a25ae828054b.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T13:16:30+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "eda6129b17e9fc6f",
+    "title": "कानून व्यवसायी तथा न्याय क्षेत्रका सरोकारवालाहरूका लागि पूँजी बजारसम्बन्धी प्रशिक्षण तथा अन्तरक्रिया कार्यक्रम सम्पन्न",
+    "source": {
+      "name": "SEBON",
+      "section": "news",
+      "url": "https://www.sebon.gov.np/news/कानून-व्यवसायी-तथा-न्याय-क्षेत्रका-सरोकारवालाहरूका-लागि-पूँजी-बजारसम्बन्धी-प्रशिक्षण-तथा-अन्तरक्रिया-कार्यक्रम-सम्पन्न",
+      "page_url": "https://www.sebon.gov.np/news/कानून-व्यवसायी-तथा-न्याय-क्षेत्रका-सरोकारवालाहरूका-लागि-पूँजी-बजारसम्बन्धी-प्रशिक्षण-तथा-अन्तरक्रिया-कार्यक्रम-सम्पन्न",
+      "published_at": "2026-12-21T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "news",
+      "files": [
+        "output/news_2026-12-21_68f5bef0.md"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Capital-market training programme for lawyers; awareness event with no market implication.",
+      "impact_type": "none",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/sebon/eda6129b17e9fc6f.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "34fd1d2788a5908a",
+    "title": "सिलबन्दी दरभाउपत्र स्वीकृत गर्ने आशयकाे सुचना",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/seal-bandi-darbhau-patra-swikrit-garne-aasayako-suchana.pdf",
+      "page_url": "https://www.nrb.org.np/federal-offices/sid/%e0%a4%b8%e0%a4%bf%e0%a4%b2%e0%a4%ac%e0%a4%a8%e0%a5%8d%e0%a4%a6%e0%a5%80-%e0%a4%a6%e0%a4%b0%e0%a4%ad%e0%a4%be%e0%a4%89%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95/",
+      "published_at": "2026-12-21T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/seal-bandi-darbhau-patra-swikrit-garne-aasayako-suchana.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB Siddharthanagar office notice of intent to award a small works contract; internal procurement with no market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/34fd1d2788a5908a.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T13:16:30+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "655faa39860b9d87",
+    "title": "Notice for Bid Addendum for The Procurement of Supply and Delivery of Electric Battery Operated Car (EV) – 8 Units (IFB NO.: NRB/SAWARI/GOODS/NCB/01/083/84)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/Addendum-Notice.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/notice-for-bid-addendum-for-the-procurement-of-supply-and-delivery-of-electric-battery-operated-car-ev-8-units-ifb-no-nrb-sawari-goods-ncb-01-083-84/",
+      "published_at": "2026-12-21T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/Addendum-Notice.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "Addendum to NRB's tender for 8 electric cars; internal procurement with no market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/655faa39860b9d87.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T13:16:30+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "db0e107e073a4f05",
+    "title": "Letter of Intent regarding the Procurement of Salary and Wage Index (SWI) Software",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/14.1-Letter-of-Intent.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/letter-of-intent-regarding-the-procurement-of-salary-and-wage-index-swi-software/",
+      "published_at": "2026-12-21T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/14.1-Letter-of-Intent.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB letter of intent for salary and wage index software consulting; internal procurement with no market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/db0e107e073a4f05.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T13:16:30+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "f7e3a16ca54a00f2",
+    "title": "Price Adjusted - Laxmi Laghubitta Bittiya Sanstha Ltd. (LLBS)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/news-and-alerts",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-18T15:42:22+05:45",
+      "published_precision": "second",
+      "document_type": "price_adjustment",
+      "files": [],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mechanical ex-bonus price adjustment of LLBS (4.75% bonus); no new economic information.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nepse/f7e3a16ca54a00f2.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T13:16:30+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "a5ae3dd308808f6d",
+    "title": "Resignation Letter [NMFBS]",
+    "source": {
+      "name": "NEPSE",
+      "section": "corporate_disclosures",
+      "url": "https://nepalstock.com/api/nots/security/fetchFiles?fileLocation=nmfbs_user/2026-12-18/CEO%20Resignation%20Letter_1797571087278.pdf",
+      "page_url": "https://nepalstock.com/corporatedisclosures",
+      "published_at": "2026-12-18T11:03:15+05:45",
+      "published_precision": "second",
+      "document_type": "personnel",
+      "files": [
+        "pdf/CEO_Resignation_Letter_1797571087278.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "CEO resignation letter at National Laghubitta (NMFBS); management change with no stated financial consequence.",
+      "impact_type": "direct",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nepse/a5ae3dd308808f6d.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "a38cb52cd4856bfb",
+    "title": "संचालक राजिनामा [SPHL]",
+    "source": {
+      "name": "NEPSE",
+      "section": "corporate_disclosures",
+      "url": "https://nepalstock.com/api/nots/security/fetchFiles?fileLocation=sayapatri_user/2026-12-18/IMG_20261218_0001_1797570703249.pdf",
+      "page_url": "https://nepalstock.com/corporatedisclosures",
+      "published_at": "2026-12-18T10:56:56+05:45",
+      "published_precision": "second",
+      "document_type": "company_disclosure",
+      "files": [
+        "pdf/IMG_20261218_0001_1797570703249.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "A director of SPHL resigned; routine governance change with no clear financial impact.",
+      "impact_type": "direct",
+      "confidence": 0.8
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nepse/a38cb52cd4856bfb.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "50c4ad4c9d4462f4",
+    "title": "पुस ०३ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/NRB-Bond_2084_-Na-Notice.pdf",
+      "page_url": "https://www.nrb.org.np/pdm/%e0%a4%aa%e0%a5%81%e0%a4%b8-%e0%a5%a6%e0%a5%a9-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a9%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b-%e0%a5%a7-%e0%a4%ac%e0%a4%b0/",
+      "published_at": "2026-12-18T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "liquidity_operation",
+      "files": [
+        "pdf/NRB-Bond_2084_-Na-Notice.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine NRB 1-year NRB bond issue of Rs 30 billion (पुस ०३ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र नि); a regular open-market operation whose individual effect on market liquidity and rates is small.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/50c4ad4c9d4462f4.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "285b09a73f4e2aac",
+    "title": "Information of Resignation of Director [GRDBL]",
+    "source": {
+      "name": "NEPSE",
+      "section": "corporate_disclosures",
+      "url": "https://nepalstock.com/api/nots/security/fetchFiles?fileLocation=grdbl_user/2026-12-17/Nepse_1797508017945.pdf",
+      "page_url": "https://nepalstock.com/corporatedisclosures",
+      "published_at": "2026-12-17T17:34:09+05:45",
+      "published_precision": "second",
+      "document_type": "personnel",
+      "files": [
+        "pdf/Nepse_1797508017945.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine board-member resignation at Green Development Bank; no evident financial or market impact.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nepse/285b09a73f4e2aac.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "ae66cab8de78d31c",
+    "title": "Price Adjusted - Mahuli Laghubitta Bittiya Sanstha Limited (MSLB)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/news-and-alerts",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-17T15:39:11+05:45",
+      "published_precision": "second",
+      "document_type": "price_adjustment",
+      "files": [],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mechanical ex-bonus price adjustment of MSLB (9.5% bonus); no new economic information.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nepse/ae66cab8de78d31c.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "583335d500984df6",
+    "title": "Appointment of New Director [NBL]",
+    "source": {
+      "name": "NEPSE",
+      "section": "corporate_disclosures",
+      "url": "https://nepalstock.com/api/nots/security/fetchFiles?fileLocation=nbl_user/2026-12-17/Appointment%20of%20Director_1797485783423.PDF",
+      "page_url": "https://nepalstock.com/corporatedisclosures",
+      "published_at": "2026-12-17T11:21:59+05:45",
+      "published_precision": "second",
+      "document_type": "company_disclosure",
+      "files": [
+        "pdf/Appointment_of_Director_1797485783423.PDF"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Government appointed a new director at Nepal Bank Limited; routine governance change with no clear financial impact.",
+      "impact_type": "direct",
+      "confidence": 0.8
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nepse/583335d500984df6.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "642d02d97952ad58",
+    "title": "Amendment to the “Invitation for Bids from Pre-qualified Security Minting Companies for the Procurement of Designing, Minting, Supply and Delivery of 150 Million Pieces of Nepalese Rupees 5 (Five) Denomination Circulation Coins and Related Services” IFB No: NRB/CMD/COINS/ICB/G-03/083/84",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/Stamped_Rs.-5-COin-Amendment-Notice-2.pdf",
+      "page_url": "https://www.nrb.org.np/cmd/amendment-to-the-invitation-for-bids-from-pre-qualified-security-minting-companies-for-the-procurement-of-designing-minting-supply-and-delivery-of-150-million-pieces-of-nepalese-rupees-5-f/",
+      "published_at": "2026-12-17T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/Stamped_Rs.-5-COin-Amendment-Notice-2.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (Amendment to the “Invitation for Bids from Pre-qualified Security Minting Companies for th); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/642d02d97952ad58.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "cd51736a2598da69",
+    "title": "दरभाउपत्र स्वीकृत गर्ने आशयको सूचना",
+    "source": {
+      "name": "SEBON",
+      "section": "notices",
+      "url": "https://www.sebon.gov.np/uploads/2026/12/17/gXcir9t25VXklSCqZcXXvVYM5AQnYemQ3Gq19o1s.jpg",
+      "page_url": "https://www.sebon.gov.np/notices",
+      "published_at": "2026-12-17T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "image/gXcir9t25VXklSCqZcXXvVYM5AQnYemQ3Gq19o1s.jpg"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "Notice of intent to award SEBON's printer purchase; no market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/sebon/cd51736a2598da69.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "4afc0d0ba6590fec",
+    "title": "Price Adjusted - Makar Jitumaya Suri Hydropower Limited (MAKAR)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/news-and-alerts",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-16T15:55:41+05:45",
+      "published_precision": "second",
+      "document_type": "price_adjustment",
+      "files": [],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mechanical ex-bonus price adjustment of MAKAR (13% bonus); no new economic information.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nepse/4afc0d0ba6590fec.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "1c13ed92531a225f",
+    "title": "पुस १ गते रु.२० अर्बको १३ दिने निक्षेप संकलन बोलकबोल सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/33.-DC_Notice-2083.09.01-2.pdf",
+      "page_url": "https://www.nrb.org.np/pdm/%e0%a4%aa%e0%a5%81%e0%a4%b8-%e0%a5%a7-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a8%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b-%e0%a5%a7%e0%a5%a9-%e0%a4%a6%e0%a4%bf/",
+      "published_at": "2026-12-16T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "liquidity_operation",
+      "files": [
+        "pdf/33.-DC_Notice-2083.09.01-2.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine NRB deposit collection auction of Rs 20 billion (पुस १ गते रु.२० अर्बको १३ दिने निक्षेप संकलन बोलकबोल सम्बन्ध); a regular open-market operation whose individual effect on market liquidity and rates is small.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/1c13ed92531a225f.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "94e6a8b6fb6ce5a8",
+    "title": "Price Adjusted - Sanima Mai Hydropower Ltd. (SHPC)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/news-and-alerts",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-15T15:50:40+05:45",
+      "published_precision": "second",
+      "document_type": "price_adjustment",
+      "files": [],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mechanical ex-bonus price adjustment of SHPC (10% bonus); no new economic information.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nepse/94e6a8b6fb6ce5a8.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "e406e16c1accbf82",
+    "title": "Price Adjusted - Soaltee Hotel Limited (SHL)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/news-and-alerts",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-15T15:48:40+05:45",
+      "published_precision": "second",
+      "document_type": "price_adjustment",
+      "files": [],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mechanical ex-bonus price adjustment of SHL (20% bonus); no new economic information.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nepse/e406e16c1accbf82.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "e1eb80d657983fcc",
+    "title": "धितोपत्र तथा मूल्यसँग सम्बन्धित संवेदनशील सूचना तथा जानकारी समयमै प्रवाहित गर्ने सम्बन्धमा ।",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/api/nots/security/fetchFiles?fileLocation=nabaraj_listing/2026-12-15/Notic%20Final_1797322751849.pdf",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-15T14:04:59+05:45",
+      "published_precision": "second",
+      "document_type": "market_notice",
+      "files": [
+        "pdf/Notic_Final_1797322751849.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NEPSE reminded listed companies to upload price-sensitive information (dividend decisions) by 10:30 am under the existing Listing Bylaw; a reminder of an existing rule with little new market impact.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nepse/e1eb80d657983fcc.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "6b57640ddeb397c8",
+    "title": "Invitation of Bid for The Procurement of Cleaning Service at Thapathali.",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/BID-Notice-for-website.pdf",
+      "page_url": "https://www.nrb.org.np/bkd/invitation-of-bid-for-the-procurement-of-cleaning-service-at-thapathali/",
+      "published_at": "2026-12-15T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/BID-Notice-for-website.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (Invitation of Bid for The Procurement of Cleaning Service at Thapathali.); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/6b57640ddeb397c8.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "aed4eaa87e870f2e",
+    "title": "Price Adjusted - Green Ventures Limited (GVL)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/news-and-alerts",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-14T15:45:38+05:45",
+      "published_precision": "second",
+      "document_type": "price_adjustment",
+      "files": [],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mechanical ex-bonus price adjustment of GVL (20% bonus); no new economic information.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nepse/aed4eaa87e870f2e.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "1bdce8e526e900d7",
+    "title": "बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No: NRB/WORKS/NCB/05/083/84)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/2083-08-28_LOI-Car-Wash.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/%e0%a4%ac%e0%a5%8b%e0%a4%b2%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%b9%e0%a5%81%e0%a4%a8%e0%a5%87-%e0%a4%86%e0%a4%b6%e0%a4%af-20/",
+      "published_at": "2026-12-14T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/2083-08-28_LOI-Car-Wash.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No: NRB/WORKS/NCB/05/083/84)); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/1bdce8e526e900d7.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "3e0230d769be8791",
+    "title": "बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/WORKS/NCB/06/083/84)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/LOI-Painting-2083.08.28.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/%e0%a4%ac%e0%a5%8b%e0%a4%b2%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%b9%e0%a5%81%e0%a4%a8%e0%a5%87-%e0%a4%86%e0%a4%b6%e0%a4%af-19/",
+      "published_at": "2026-12-14T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/LOI-Painting-2083.08.28.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/WORKS/NCB/06/083/84)); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "mixed",
+      "document": "documents/nrb/3e0230d769be8791.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "a2b94aed4010b853",
+    "title": "सामान लिलामको शिलबन्दी बोलपत्र आह्वान सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/Lilam-Suchana_NRB-BRT-FY-83.84-1.pdf",
+      "page_url": "https://www.nrb.org.np/federal-offices/brt/%e0%a4%b8%e0%a4%be%e0%a4%ae%e0%a4%be%e0%a4%a8-%e0%a4%b2%e0%a4%bf%e0%a4%b2%e0%a4%be%e0%a4%ae%e0%a4%95%e0%a5%8b-%e0%a4%b6%e0%a4%bf%e0%a4%b2%e0%a4%ac%e0%a4%a8%e0%a5%8d%e0%a4%a6%e0%a5%80-%e0%a4%ac/",
+      "published_at": "2026-12-14T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/Lilam-Suchana_NRB-BRT-FY-83.84-1.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (सामान लिलामको शिलबन्दी बोलपत्र आह्वान सम्बन्धी सूचना ।); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/a2b94aed4010b853.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "555369412447c7f6",
+    "title": "Delisting of 10.25% Sunrise Bank Debenture 2083 (SRBLD83)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/api/nots/security/fetchFiles?fileLocation=rita_listing/2026-12-11/SRBLD83_1796982583775.pdf",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-11T15:34:47+05:45",
+      "published_precision": "second",
+      "document_type": "listing",
+      "files": [
+        "pdf/SRBLD83_1796982583775.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Delisting of the matured 10.25% Sunrise Bank Debenture 2083 (SRBLD83); routine maturity delisting of a debt instrument with no equity-market effect.",
+      "impact_type": "direct",
+      "confidence": 0.8
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nepse/555369412447c7f6.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "68419dc6275c2d2a",
+    "title": "Price Adjusted - Mahalaxmi Bikas Bank Ltd. (MLBL)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/news-and-alerts",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-11T15:31:51+05:45",
+      "published_precision": "second",
+      "document_type": "price_adjustment",
+      "files": [],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mechanical ex-bonus price adjustment of MLBL (3.7% bonus); no new economic information.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nepse/68419dc6275c2d2a.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "6a66ed933f612a0c",
+    "title": "Invitation for Bids for Supply and Delivery of Sport Utility Vehicle (SUV) – 5 Units (NRB/SAWARI/GOODS/NCB/02/083/84)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/5.-Bid-Notice-1.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/invitation-for-bids-for-supply-and-delivery-of-sport-utility-vehicle-suv-5-units-nrb-sawari-goods-ncb-02-083-84/",
+      "published_at": "2026-12-11T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/5.-Bid-Notice-1.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (Invitation for Bids for Supply and Delivery of Sport Utility Vehicle (SUV) – 5 Units (NRB/); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/6a66ed933f612a0c.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "7ebf74e33aba5858",
+    "title": "मङ्सिर २५ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/NRB-Bond-Update-upto-2083.08.25.pdf",
+      "page_url": "https://www.nrb.org.np/pdm/%e0%a4%ae%e0%a4%99%e0%a5%8d%e0%a4%b8%e0%a4%bf%e0%a4%b0-%e0%a5%a8%e0%a5%ab-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a9%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b/",
+      "published_at": "2026-12-11T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "liquidity_operation",
+      "files": [
+        "pdf/NRB-Bond-Update-upto-2083.08.25.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine NRB 1-year NRB bond issue of Rs 30 billion (मङ्सिर २५ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र); a regular open-market operation whose individual effect on market liquidity and rates is small.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/7ebf74e33aba5858.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "dba91a2cf1987235",
+    "title": "Invitation for Sealed Quotation-Boundary Wall Painting Works at Kohalpur Guard House Premises.",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/upload-Notice.pdf",
+      "page_url": "https://www.nrb.org.np/federal-offices/nep/invitation-for-sealed-quotation-boundary-wall-painting-works-at-kohalpur-guard-house-premises/",
+      "published_at": "2026-12-11T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/upload-Notice.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (Invitation for Sealed Quotation-Boundary Wall Painting Works at Kohalpur Guard House Premi); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/dba91a2cf1987235.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "2bc77142deb4523c",
+    "title": "Price Adjusted - Bhagawati Hydropower Development Company Limited (BGWT)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/news-and-alerts",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-10T15:26:57+05:45",
+      "published_precision": "second",
+      "document_type": "price_adjustment",
+      "files": [],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mechanical ex-bonus price adjustment of BGWT (12% bonus); no new economic information beyond the earlier bonus announcement.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nepse/2bc77142deb4523c.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "00675132a2d6edf1",
+    "title": "बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/KHARID/GOODS/NCB/04/083/84)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/Asayako-Suchana-LOI-1.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/%e0%a4%ac%e0%a5%8b%e0%a4%b2%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%b9%e0%a5%81%e0%a4%a8%e0%a5%87-%e0%a4%86%e0%a4%b6%e0%a4%af-18/",
+      "published_at": "2026-12-10T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/Asayako-Suchana-LOI-1.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/KHARID/GOODS/NCB/04/083/84)); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/00675132a2d6edf1.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "f719f0d655af2246",
+    "title": "३/२०८३–८४ः एकीकृत परिपत्र–२०८२ मा संशोधन । २०८३/०८/२४",
+    "source": {
+      "name": "NRB",
+      "section": "circulars",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/%E0%A5%A6%E0%A5%A9-%E0%A4%8F%E0%A4%95%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4-%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%E2%80%93%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A8-%E0%A4%B8%E0%A4%82%E0%A4%B6%E0%A5%8B%E0%A4%A7%E0%A4%A8.pdf",
+      "page_url": "https://www.nrb.org.np/fxm/%e0%a5%a9-%e0%a5%a8%e0%a5%a6%e0%a5%ae%e0%a5%a9-%e0%a5%ae%e0%a5%aa%e0%a4%83-%e0%a4%8f%e0%a4%95%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%aa%e0%a4%b0%e0%a4%bf%e0%a4%aa%e0%a4%a4%e0%a5%8d/",
+      "published_at": "2026-12-10T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "directive",
+      "files": [
+        "pdf/०३-एक_क_त-पर_पत_र_२०८२-स_श_धन.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "NRB raised the annual prepaid-card limit for IT firms buying software and services online; niche FX rule with negligible market effect.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/f719f0d655af2246.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "46e985fecd882e46",
+    "title": "मङ्सिर २३ गते रु.४० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/NRB-Bond_2084_Da_Notice.pdf",
+      "page_url": "https://www.nrb.org.np/pdm/%e0%a4%ae%e0%a4%99%e0%a5%8d%e0%a4%b8%e0%a4%bf%e0%a4%b0-%e0%a5%a8%e0%a5%a9-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%aa%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b/",
+      "published_at": "2026-12-09T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "liquidity_operation",
+      "files": [
+        "pdf/NRB-Bond_2084_Da_Notice.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine NRB 1-year NRB bond issue of Rs 40 billion (मङ्सिर २३ गते रु.४० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र); a regular open-market operation whose individual effect on market liquidity and rates is small.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/46e985fecd882e46.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "d77a2cce28648e85",
+    "title": "बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/WORKS/NCB/03/083/84)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/LOI-1.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/%e0%a4%ac%e0%a5%8b%e0%a4%b2%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%b9%e0%a5%81%e0%a4%a8%e0%a5%87-%e0%a4%86%e0%a4%b6%e0%a4%af-17/",
+      "published_at": "2026-12-09T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/LOI-1.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/WORKS/NCB/03/083/84)); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "mixed",
+      "document": "documents/nrb/d77a2cce28648e85.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "1f26ea797d3f0887",
+    "title": "Price Adjusted - Himalayan Laghubitta Bittiya Sanstha Limited (HLBSL)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/news-and-alerts",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-08T15:29:10+05:45",
+      "published_precision": "second",
+      "document_type": "price_adjustment",
+      "files": [],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mechanical ex-bonus price adjustment of HLBSL (4.75% bonus); it adds no new economic information beyond the already-announced bonus and does not change shareholder value.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nepse/1f26ea797d3f0887.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "d04c8a40d62f38d9",
+    "title": "Price Adjusted - Kutheli Bukhari Small Hydropower Limited (KBSH)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/news-and-alerts",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-08T15:25:31+05:45",
+      "published_precision": "second",
+      "document_type": "price_adjustment",
+      "files": [],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mechanical ex-bonus price adjustment of KBSH (18% bonus); no new economic information.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nepse/d04c8a40d62f38d9.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "6adcb4a745b200ea",
+    "title": "मङ्सिर २२ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/NRB-Bond_2084_Tha_Notice.pdf",
+      "page_url": "https://www.nrb.org.np/pdm/%e0%a4%ae%e0%a4%99%e0%a5%8d%e0%a4%b8%e0%a4%bf%e0%a4%b0-%e0%a5%a8%e0%a5%a8-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a9%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b/",
+      "published_at": "2026-12-08T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "liquidity_operation",
+      "files": [
+        "pdf/NRB-Bond_2084_Tha_Notice.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine NRB 1-year NRB bond issue of Rs 30 billion (मङ्सिर २२ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र); a regular open-market operation whose individual effect on market liquidity and rates is small.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/6adcb4a745b200ea.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "dd9b5196555ab1c7",
+    "title": "Invitation for Quotations for the Construction of Terrace (Shed) in Army Building",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/%E0%A4%B8%E0%A4%BF%E0%A4%B2%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80-%E0%A4%A6%E0%A4%B0%E0%A4%AD%E0%A4%BE%E0%A4%89%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0-%E0%A4%86%E0%A4%B9%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A5%8B-%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE-1.pdf",
+      "page_url": "https://www.nrb.org.np/federal-offices/sid/invitation-for-quotations-for-the-construction-of-terrace-shed-in-army-building/",
+      "published_at": "2026-12-08T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/स_लबन_द_-दरभ_उपत_र-आह_व_नक_-स_चन_-1.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (Invitation for Quotations for the Construction of Terrace (Shed) in Army Building); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/dd9b5196555ab1c7.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "63cda5fed4536e68",
+    "title": "Price Adjusted - Chhimek Laghubitta Bittiya Sanstha Limited (CBBL)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/news-and-alerts",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-07T15:25:16+05:45",
+      "published_precision": "second",
+      "document_type": "price_adjustment",
+      "files": [],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mechanical ex-bonus price adjustment of CBBL (11.96% bonus); no new economic information.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nepse/63cda5fed4536e68.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "8bb1d0819b71c0ee",
+    "title": "मङ्सिर २१ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/NRB-Bond_2084_Ta_Notice.pdf",
+      "page_url": "https://www.nrb.org.np/pdm/%e0%a4%ae%e0%a4%99%e0%a5%8d%e0%a4%b8%e0%a4%bf%e0%a4%b0-%e0%a5%a8%e0%a5%a7-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a9%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b/",
+      "published_at": "2026-12-07T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "liquidity_operation",
+      "files": [
+        "pdf/NRB-Bond_2084_Ta_Notice.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine NRB 1-year NRB bond issue of Rs 30 billion (मङ्सिर २१ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र); a regular open-market operation whose individual effect on market liquidity and rates is small.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/8bb1d0819b71c0ee.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "249fd0752cdcc101",
+    "title": "Invitation for Bids for the Supply and Delivery of Electric Battery Operated Car (EV) – 8 Units (NRB/SAWARI/GOODS/NCB/01/083/84)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/5.-Bid-Notice.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/invitation-for-bids-for-the-supply-and-delivery-of-electric-battery-operated-car-ev-8-units-nrb-sawari-goods-ncb-01-083-84/",
+      "published_at": "2026-12-04T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/5.-Bid-Notice.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (Invitation for Bids for the Supply and Delivery of Electric Battery Operated Car (EV) – 8 ); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nrb/249fd0752cdcc101.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "37a6c9a5c6a7dbc2",
+    "title": "बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/WORKS/NCB/04/083/84)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/LOI-IRON.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/%e0%a4%ac%e0%a5%8b%e0%a4%b2%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%b9%e0%a5%81%e0%a4%a8%e0%a5%87-%e0%a4%86%e0%a4%b6%e0%a4%af-15/",
+      "published_at": "2026-12-04T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/LOI-IRON.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/WORKS/NCB/04/083/84)); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "mixed",
+      "document": "documents/nrb/37a6c9a5c6a7dbc2.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "90e6dd6c2e102ed4",
+    "title": "बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/PRESS/NCB/01/083/84)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/LOI-Sewing-Machine.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/%e0%a4%ac%e0%a5%8b%e0%a4%b2%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%b9%e0%a5%81%e0%a4%a8%e0%a5%87-%e0%a4%86%e0%a4%b6%e0%a4%af-14/",
+      "published_at": "2026-12-04T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/LOI-Sewing-Machine.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/PRESS/NCB/01/083/84)); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "mixed",
+      "document": "documents/nrb/90e6dd6c2e102ed4.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "9439b1b40469a8e5",
+    "title": "मङ्सिर १८ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/NRB-Bond_2084_Yna_Notice.pdf",
+      "page_url": "https://www.nrb.org.np/pdm/%e0%a4%ae%e0%a4%99%e0%a5%8d%e0%a4%b8%e0%a4%bf%e0%a4%b0-%e0%a5%a7%e0%a5%ae-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a9%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b/",
+      "published_at": "2026-12-04T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "liquidity_operation",
+      "files": [
+        "pdf/NRB-Bond_2084_Yna_Notice.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine NRB 1-year NRB bond issue of Rs 30 billion (मङ्सिर १८ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र); a regular open-market operation whose individual effect on market liquidity and rates is small.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/9439b1b40469a8e5.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "cebec85c8f567d13",
+    "title": "बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/KHARID/GOODS/NCB/05/083/84)",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/Asayako-Suchana-LOI.pdf",
+      "page_url": "https://www.nrb.org.np/gsd/%e0%a4%ac%e0%a5%8b%e0%a4%b2%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%b9%e0%a5%81%e0%a4%a8%e0%a5%87-%e0%a4%86%e0%a4%b6%e0%a4%af-16/",
+      "published_at": "2026-12-04T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/Asayako-Suchana-LOI.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/KHARID/GOODS/NCB/05/083/84)); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/cebec85c8f567d13.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "a70cd0587be0cdc6",
+    "title": "बोलपत्र स्वीकृत गर्ने आशयको सूचना",
+    "source": {
+      "name": "SEBON",
+      "section": "notices",
+      "url": "https://www.sebon.gov.np/uploads/2026/12/04/luHP8DX5Ke2jeFL1svbF60LJ4ArprE7I6mLQmkCr.jpg",
+      "page_url": "https://www.sebon.gov.np/notices",
+      "published_at": "2026-12-04T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "image/luHP8DX5Ke2jeFL1svbF60LJ4ArprE7I6mLQmkCr.jpg"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "Notice of intent to award SEBON's IT equipment contract; no market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/sebon/a70cd0587be0cdc6.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "e95cd20d93e15c64",
+    "title": "Price Adjusted - Sarbottam Cement Limited (SARBTM)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/news-and-alerts",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-03T15:26:51+05:45",
+      "published_precision": "second",
+      "document_type": "price_adjustment",
+      "files": [],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mechanical ex-bonus price adjustment of SARBTM (6% bonus); no new economic information.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nepse/e95cd20d93e15c64.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "58b5881424ddcd2a",
+    "title": "Price Adjusted - Sikles Hydropower Limited (SIKLES)",
+    "source": {
+      "name": "NEPSE",
+      "section": "news_and_alerts",
+      "url": "https://nepalstock.com/news-and-alerts",
+      "page_url": "https://nepalstock.com/news-and-alerts",
+      "published_at": "2026-12-03T15:25:27+05:45",
+      "published_precision": "second",
+      "document_type": "price_adjustment",
+      "files": [],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Mechanical ex-bonus price adjustment of SIKLES (12.706% bonus); no new economic information.",
+      "impact_type": "direct",
+      "confidence": 0.85
+    },
+    "content": {
+      "original_language": "en",
+      "document": "documents/nepse/58b5881424ddcd2a.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "c12211f66a403b0d",
+    "title": "सिलबन्दी दरभाउपत्र स्वीकृत गर्ने आशयको सूचना-नेपालगञ्ज कार्यालय ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/LOI.pdf-Upload.pdf",
+      "page_url": "https://www.nrb.org.np/federal-offices/nep/%e0%a4%b8%e0%a4%bf%e0%a4%b2%e0%a4%ac%e0%a4%a8%e0%a5%8d%e0%a4%a6%e0%a5%80-%e0%a4%a6%e0%a4%b0%e0%a4%ad%e0%a4%be%e0%a4%89%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80-8/",
+      "published_at": "2026-12-03T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/LOI.pdf-Upload.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (सिलबन्दी दरभाउपत्र स्वीकृत गर्ने आशयको सूचना-नेपालगञ्ज कार्यालय ।); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/c12211f66a403b0d.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "ca4a2d6bcac99476",
+    "title": "खरिद सम्झौता भएको सूचना – धनगढी कार्यालय",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/%E0%A4%96%E0%A4%B0%E0%A4%BF%E0%A4%A6-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%9D%E0%A5%8C%E0%A4%A4%E0%A4%BE-%E0%A4%AD%E0%A4%8F%E0%A4%95%E0%A5%8B-%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE-%E2%80%93-%E0%A4%A7%E0%A4%A8%E0%A4%97%E0%A4%A2%E0%A5%80-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF.pdf",
+      "page_url": "https://www.nrb.org.np/dhn/%e0%a4%96%e0%a4%b0%e0%a4%bf%e0%a4%a6-%e0%a4%b8%e0%a4%ae%e0%a5%8d%e0%a4%9d%e0%a5%8c%e0%a4%a4%e0%a4%be-%e0%a4%ad%e0%a4%8f%e0%a4%95%e0%a5%8b-%e0%a4%b8%e0%a5%82%e0%a4%9a%e0%a4%a8%e0%a4%be/",
+      "published_at": "2026-12-03T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "tender",
+      "files": [
+        "pdf/खर_द-सम_झ_त_-भएक_-स_चन_-_-धनगढ_-क_र_य_लय.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "irrelevant",
+      "relevance_reason": "NRB internal procurement/tender notice (खरिद सम्झौता भएको सूचना – धनगढी कार्यालय); it concerns the central bank's own purchases or works and has no economic or market implication.",
+      "impact_type": "none",
+      "confidence": 0.95
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/ca4a2d6bcac99476.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "d5878e8cc3cf9933",
+    "title": "मङ्सिर १७ गते रु.४० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/NRB-Bond_2084_Jha_Notice-1.pdf",
+      "page_url": "https://www.nrb.org.np/pdm/%e0%a4%ae%e0%a4%99%e0%a5%8d%e0%a4%b8%e0%a4%bf%e0%a4%b0-%e0%a5%a7%e0%a5%ad-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%aa%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b/",
+      "published_at": "2026-12-03T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "liquidity_operation",
+      "files": [
+        "pdf/NRB-Bond_2084_Jha_Notice-1.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine NRB 1-year NRB bond issue of Rs 40 billion (मङ्सिर १७ गते रु.४० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र); a regular open-market operation whose individual effect on market liquidity and rates is small.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/d5878e8cc3cf9933.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "1ef80495d5675be8",
+    "title": "मङ्सिर १६ गते रु.३० अर्बको १ महिने निक्षेप संकलन बोलकबोल सम्बन्धी सूचना ।",
+    "source": {
+      "name": "NRB",
+      "section": "notices",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/12/32.-DC_Notice-2083.08.16.pdf",
+      "page_url": "https://www.nrb.org.np/pdm/%e0%a4%ae%e0%a4%99%e0%a5%8d%e0%a4%b8%e0%a4%bf%e0%a4%b0-%e0%a5%a7%e0%a5%ac-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a9%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b/",
+      "published_at": "2026-12-02T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "liquidity_operation",
+      "files": [
+        "pdf/32.-DC_Notice-2083.08.16.pdf"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "Routine NRB deposit collection auction of Rs 30 billion (मङ्सिर १६ गते रु.३० अर्बको १ महिने निक्षेप संकलन बोलकबोल सम्); a regular open-market operation whose individual effect on market liquidity and rates is small.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/nrb/1ef80495d5675be8.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  },
+  {
+    "id": "04dddb4e5191b59a",
+    "title": "बोर्डको आर्थिक वर्ष २०८३।८४ को प्रथम त्रैमासिक प्रगति प्रतिवेदन सम्बन्धमा ।",
+    "source": {
+      "name": "SEBON",
+      "section": "news",
+      "url": "https://www.sebon.gov.np/news/बोर्डको-आर्थिक-वर्ष-२०८३।८४-को-प्रथम-त्रैमासिक-प्रगति-प्रतिवेदन-सम्बन्धमा-।",
+      "page_url": "https://www.sebon.gov.np/news/बोर्डको-आर्थिक-वर्ष-२०८३।८४-को-प्रथम-त्रैमासिक-प्रगति-प्रतिवेदन-सम्बन्धमा-।",
+      "published_at": "2026-12-02T00:00:00+05:45",
+      "published_precision": "day",
+      "document_type": "financial_report",
+      "files": [
+        "output/news_2026-12-02_3e697da3.md"
+      ],
+      "also_published": []
+    },
+    "classification": {
+      "is_nepse_relevant": false,
+      "relevance_level": "low",
+      "relevance_reason": "SEBON published its FY 2083/84 first-quarter progress report; an institutional progress summary with no new rule or market decision.",
+      "impact_type": "indirect",
+      "confidence": 0.7
+    },
+    "content": {
+      "original_language": "ne",
+      "document": "documents/sebon/04dddb4e5191b59a.json"
+    },
+    "processing": {
+      "provider": "manual",
+      "model": "claude-opus-5-5 (manual, via Claude Code)",
+      "at": "2026-12-22T12:53:41+05:45",
+      "status": "rejected"
+    }
+  }
+]
