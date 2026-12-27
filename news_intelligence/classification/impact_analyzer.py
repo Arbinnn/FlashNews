@@ -40,10 +40,14 @@ IMPACT (fields: impact_scope, impact_type, impact_analysis, affected_entities, c
   `mixed` when there are clear effects in both directions.
 - Scope: `market` for broad effects (monetary policy, liquidity, trading rules), `sector`
   for sector-specific effects, `symbol` for named listed companies. Several can apply.
-- Sectors: only names from the allowed sector list. Symbols: only from the CANDIDATE SYMBOLS
-  list below, and only if the document really concerns that company. Never invent or guess
-  a symbol; a company that is not listed gets no symbol. Empty lists are fine: say why in
-  the reasoning.
+- Sectors: only names from the allowed sector list. Use SECTOR PROFILES to find which sectors
+  an economic change reaches (fuel prices, interest rates, remittance, rainfall...), even when
+  the document names no company or sector.
+- Symbols: only from the CANDIDATE SYMBOLS list below, and only if the document concerns that
+  company or its effect clearly reaches that company's business as its description says (for
+  example crude-oil prices and a lubricant maker). For a broad effect name the sector, not
+  every company in it. Never invent or guess a symbol; a company that is not listed gets no
+  symbol. Empty lists are fine: say why in the reasoning.
 - Mark each entity `direct` (the news is about it) or `indirect` (second-order effect)."""
 
 

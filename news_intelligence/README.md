@@ -42,7 +42,7 @@ Each stage reads and writes document state through `storage/database.py`. That m
 | Path | Contents |
 |---|---|
 | `data/raw/<source>/<section>/` | scraper output: `items.json`, `pdf/`, `image/`, `excel/`, `other/`, `output/` (converter markdown) |
-| `data/reference/nepse_listed_securities.json` | listed symbols and sectors. Read-only: the pipeline never writes it |
+| `data/reference/nepse_listed_securities.json` | listed symbols and sectors, a `Description` per row and `sector_profiles` (what moves each sector, such as fuel prices or interest rates). Read-only: the pipeline never writes it |
 | `data/documents/<source>/<doc_id>.json` | extracted and cleaned text plus pipeline state. The original text is always kept |
 | `data/relevant/YYYY/MM/news.json` | final records: high or medium relevance, validated |
 | `data/rejected/YYYY/MM/rejected.json` | low or irrelevant documents, with the relevance reason |
@@ -80,6 +80,22 @@ To run on a schedule, use cron. A lock file prevents overlapping runs:
 */30 * * * * cd "/path/to/Flash news/news_intelligence" && .venv/bin/python main.py --source all >> logs/cron.log 2>&1
 ```
 
+## Frontend
+
+`frontend/index.html` is a static page with no server and no build step:
+
+- **News feed:** cards are coloured by overall sentiment.
+- **Sector impact tiles:** clicking a news card highlights the sectors it affects, each with a bullish or bearish score and confidence. Company news is mapped to the company's sector and marked "via SYMBOL".
+- **Detail panel:** relevance, sentiment by time horizon, symbols, reasoning and source links.
+- **Filters:** click a sector tile to filter the feed; you can also filter by source or search.
+
+Refresh its data after each pipeline run, then open the file in a browser:
+
+```bash
+.venv/bin/python tools/export_frontend.py      # writes frontend/data.js from data/relevant/
+xdg-open frontend/index.html
+```
+
 ## LLM providers
 
 The provider is set with `LLM_PROVIDER` in `.env`, or `--provider` on the command line.
@@ -105,7 +121,7 @@ Failures are never stored as completed.
 ## Rules worth knowing
 
 - **Duplicates:** a document is a duplicate when it has the same file URL, the same content hash, or near-identical title and content with the same numbers in the title and dates within 7 days. NRB's near-identical deposit-auction notices differ only in amounts, so they are kept separate. The canonical record lists its copies in `source.also_published`.
-- **Symbols:** the LLM may only use symbols from a candidate list. The list is built from the source's symbol field, `[SYM]` / `(SYM)` patterns, symbol tokens and English company names. When a non-English document matches nothing, the full reference list is offered. `company_name` and `sector` always come from the reference file.
+- **Symbols:** the LLM may only use symbols from a candidate list. The list is built from the source's symbol field, `[SYM]` / `(SYM)` patterns, symbol tokens and English company names. Each candidate carries its `Description`, and the prompt includes `sector_profiles`, so indirect effects (fuel prices, interest rates, rainfall) can be traced to sectors and companies. When a document matches no company (Nepali names, or indirect news that names none), the full reference list with descriptions is offered (about 110k characters of prompt). `company_name` and `sector` always come from the reference file.
 - **Reference-file quirk:** listed mutual-fund schemes appear under their sponsor's name and sector (for example `SEF`: "Siddhartha Bank Limited", Commercial Banks).
 - **Sentiment bands:** a score of +0.10 or more is bullish, -0.10 or less is bearish, and anything in between is neutral. Overall sentiment is a market-wide judgement, so company-specific news usually scores near 0 overall. Sentiment, impact strength and confidence are separate fields.
 - **Figure check:** any number in a summary that cannot be found in the source text becomes a `processing.warnings` entry. These are usually OCR digits, or numbers written as Nepali words. Check them against the source.
@@ -114,4 +130,4 @@ Failures are never stored as completed.
 
 - Excel attachments, mainly NRB macro tables, are not extracted. The English macro PDFs carry the same figures.
 - Scraper coverage is NEPSE first page, NRB current fiscal year and SEBON first page. Historical backfill is not implemented.
-- The `nepsealpha` reference table needs a person to pass the Cloudflare check. Refreshed snapshots go to `data/raw/nepsealpha/`. Copy one over the reference file only after reviewing it.
+- The `nepsealpha` reference table needs a person to pass the Cloudflare check. Refreshed snapshots go to `data/raw/nepsealpha/`. Copy one over the reference file only after reviewing it. Then run `tools/describe_securities.py` on it to add the descriptions back.

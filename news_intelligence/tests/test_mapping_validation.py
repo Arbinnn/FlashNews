@@ -108,3 +108,11 @@ def test_record_validation_rejects(mutate, expect):
     mutate(rec)
     errors, _ = validate_record(rec)
     assert any(expect in e for e in errors), errors
+
+
+def test_indirect_news_gets_described_full_list_and_sector_profiles():
+    doc = make_doc(title="Petrol price cut", cleaned_text="Nepal Oil Corporation cut the petrol price by Rs 5 per litre.")
+    prompt, cands = analysis.build_prompt(doc, {"relevance_level": "medium", "relevance_reason": "fuel prices"})
+    nlo = next(c for c in cands if c["symbol"] == "NLO")
+    assert "Base oil" in nlo["description"] and nlo["description"] in prompt
+    assert "SECTOR PROFILES" in prompt and "fuel prices" in prompt

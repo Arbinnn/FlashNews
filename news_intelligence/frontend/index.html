@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEPSE News Intelligence</title>
+<style>
+  :root {
+    --bg: #0b0e14; --panel: #131722; --panel-alt: #181c27; --border: #2a2e39;
+    --bull: #089981; --bear: #f23645; --neutral: #3a404d; --amber: #f5a524;
+    --muted: #848e9c; --text: #d1d4dc; --accent: #2962ff; --select: #38bdf8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text);
+    font: 12px/1.45 Inter, system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; }
+  body { display: flex; flex-direction: column; overflow: hidden; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  .num { font-variant-numeric: tabular-nums; }
+  .muted { color: var(--muted); }
+  .bull { color: var(--bull); } .bear { color: var(--bear); } .neutral { color: var(--muted); }
+
+  /* header */
+  header { height: 44px; flex-shrink: 0; display: flex; align-items: center; gap: 10px; padding: 0 10px;
+    background: var(--panel); border-bottom: 1px solid var(--border); }
+  .logo { width: 24px; height: 24px; border-radius: 4px; display: grid; place-items: center; font-weight: 700;
+    color: var(--bull); background: rgb(8 153 129 / .2); border: 1px solid rgb(8 153 129 / .5); }
+  h1 { font-size: 12px; font-weight: 600; color: #fff; margin: 0; white-space: nowrap; }
+  .stats { display: flex; gap: 10px; font-size: 11px; margin-left: 6px; }
+  .spacer { flex: 1; }
+  .seg { display: flex; gap: 2px; padding: 2px; border-radius: 4px; background: rgb(11 14 20 / .9); border: 1px solid var(--border); }
+  .seg button { padding: 2px 8px; border-radius: 3px; border: 1px solid transparent; background: none; font-size: 10px; color: var(--muted); }
+  .seg button.on { color: #7aa2ff; background: rgb(41 98 255 / .25); border-color: rgb(41 98 255 / .4); font-weight: 600; }
+  input[type=search] { width: 200px; background: var(--bg); border: 1px solid var(--border); border-radius: 4px;
+    padding: 4px 8px; color: #fff; font-size: 11px; outline: none; }
+  input[type=search]:focus { border-color: var(--accent); }
+
+  /* panels */
+  main { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(300px, 1.1fr) minmax(260px, .9fr) minmax(300px, 1fr);
+    gap: 4px; padding: 4px; }
+  section { min-height: 0; display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--border); border-radius: 4px; overflow: hidden; }
+  .phead { padding: 6px 10px; border-bottom: 1px solid var(--border); background: rgb(24 28 39 / .6);
+    display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .phead b { color: #fff; font-size: 12px; }
+  .scroll { flex: 1; min-height: 0; overflow-y: auto; padding: 6px; scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+
+  /* news cards */
+  .card { padding: 8px; margin-bottom: 6px; border-radius: 4px; border: 1px solid; transition: filter .15s; }
+  .card:hover { filter: brightness(1.12); }
+  .card.t-bull { border-color: rgb(8 153 129 / .4); background: rgb(8 153 129 / .08); }
+  .card.t-bear { border-color: rgb(242 54 69 / .4); background: rgb(242 54 69 / .08); }
+  .card.t-neutral { border-color: rgb(245 165 36 / .3); background: rgb(245 165 36 / .05); }
+  .card.selected { outline: 2px solid var(--select); outline-offset: -1px; box-shadow: 0 0 0 2px rgb(56 189 248 / .2); }
+  .card-top { display: flex; justify-content: space-between; font-size: 9px; font-weight: 600; margin-bottom: 3px; }
+  .card h3 { margin: 0 0 3px; font-size: 11.5px; color: #fff; font-weight: 600; line-height: 1.35; }
+  .card p { margin: 0 0 6px; font-size: 10.5px; color: rgb(209 213 219 / .8); }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { padding: 1px 6px; border-radius: 3px; font-size: 9px; font-weight: 600; border: 1px solid rgb(255 255 255 / .1); background: rgb(0 0 0 / .3); }
+  .chip.c-bull { color: #5eead4; border-color: rgb(8 153 129 / .5); }
+  .chip.c-bear { color: #fca5a5; border-color: rgb(242 54 69 / .5); }
+  .chip.c-neutral { color: var(--muted); }
+  .chip.rel { color: #7aa2ff; border-color: rgb(41 98 255 / .45); background: rgb(41 98 255 / .12); }
+
+  /* sector tiles */
+  .banner { margin: 6px 6px 0; padding: 6px 8px; border-radius: 4px; font-size: 10.5px; display: none; }
+  .banner.show { display: block; }
+  .banner.market { background: rgb(41 98 255 / .15); border: 1px solid rgb(41 98 255 / .4); color: #a5bfff; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 5px; }
+  .tile { min-height: 74px; padding: 7px; border-radius: 3px; border: 1px solid rgb(0 0 0 / .3); text-align: left;
+    display: flex; flex-direction: column; justify-content: space-between; color: #fff; transition: filter .15s, opacity .15s; }
+  .tile:hover { filter: brightness(1.15); }
+  .tile .name { font-size: 10.5px; font-weight: 700; line-height: 1.2; }
+  .tile .score { font-size: 15px; font-weight: 700; }
+  .tile .sub { font-size: 9px; opacity: .85; }
+  .tile.dim { opacity: .28; filter: saturate(.4); }
+  .tile.hit { outline: 2px solid var(--select); outline-offset: -2px; }
+  .legend { display: flex; gap: 8px; align-items: center; font-size: 10px; }
+  .sw { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 3px; vertical-align: middle; }
+
+  /* detail */
+  .detail h2 { margin: 0 0 6px; font-size: 13px; color: #fff; line-height: 1.35; }
+  .box { padding: 8px; border-radius: 4px; background: var(--panel-alt); border: 1px solid var(--border); margin-bottom: 6px; }
+  .box h4 { margin: 0 0 4px; font-size: 9px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  .kv { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+  .kv div { padding: 6px; border-radius: 3px; background: var(--bg); border: 1px solid var(--border); }
+  .kv span { display: block; font-size: 9px; color: var(--muted); }
+  .kv strong { font-size: 12px; }
+  .bar { position: relative; height: 6px; border-radius: 999px; background: var(--bg); margin-top: 4px; }
+  .bar i { position: absolute; top: 0; bottom: 0; border-radius: 999px; }
+  .bar::after { content: ''; position: absolute; left: 50%; top: -2px; bottom: -2px; width: 1px; background: var(--muted); }
+  .row { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; padding: 5px 0; border-bottom: 1px solid rgb(42 46 57 / .6); }
+  .row:last-child { border-bottom: 0; }
+  .row small { display: block; color: var(--muted); font-size: 10px; }
+  .empty { padding: 40px 16px; text-align: center; color: var(--muted); }
+  a { color: #7aa2ff; }
+
+  @media (max-width: 1100px) {
+    body { overflow: auto; } main { grid-template-columns: 1fr; } section { min-height: 60vh; }
+    .stats, input[type=search] { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">N</div>
+  <h1>NEPSE News Intelligence</h1>
+  <div class="stats num" id="stats"></div>
+  <div class="spacer"></div>
+  <div class="seg" id="src-filter">
+    <button data-src="ALL" class="on">All</button>
+    <button data-src="NEPSE">NEPSE</button>
+    <button data-src="NRB">NRB</button>
+    <button data-src="SEBON">SEBON</button>
+  </div>
+  <input type="search" id="search" placeholder="Search headline, symbol, sector">
+</header>
+
+<main>
+  <section>
+    <div class="phead"><b>News Feed</b><span class="muted" id="feed-count"></span></div>
+    <div class="scroll" id="feed"></div>
+  </section>
+
+  <section>
+    <div class="phead">
+      <b>Sector Impact</b>
+      <span class="legend muted"><span><i class="sw" style="background:var(--bear)"></i>Bearish</span>
+        <span><i class="sw" style="background:var(--neutral)"></i>Neutral</span>
+        <span><i class="sw" style="background:var(--bull)"></i>Bullish</span></span>
+    </div>
+    <div class="banner" id="sector-banner"></div>
+    <div class="scroll"><div class="tiles" id="tiles"></div></div>
+  </section>
+
+  <section>
+    <div class="phead"><b>News Detail</b><span class="muted" id="detail-src"></span></div>
+    <div class="scroll detail" id="detail"></div>
+  </section>
+</main>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  'use strict';
+  const DATA = window.NEWS_DATA || { news: [], sectors: [] };
+  const state = { selected: null, source: 'ALL', sector: null, query: '' };
+  const $ = id => document.getElementById(id);
+
+  /* ---------- helpers ---------- */
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const tone = label => label === 'bullish' ? 'bull' : label === 'bearish' ? 'bear' : 'neutral';
+  const fmtScore = s => (s > 0 ? '+' : '') + s.toFixed(2);
+  const fmtDate = iso => iso ? new Date(iso).toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' }) : '—';
+
+  // Score -1..+1 -> tile colour: neutral grey blended toward green/red by |score|.
+  function scoreColor(score) {
+    const mix = (a, b, t) => Math.round(a + (b - a) * t);
+    const base = [58, 64, 77];
+    const target = score >= 0 ? [8, 153, 129] : [242, 54, 69];
+    const t = Math.min(1, 0.25 + Math.abs(score) * 1.1) * (Math.abs(score) < 0.1 ? 0.35 : 1);
+    return `rgb(${mix(base[0], target[0], t)}, ${mix(base[1], target[1], t)}, ${mix(base[2], target[2], t)})`;
+  }
+
+  function visibleNews() {
+    const q = state.query.toLowerCase();
+    return DATA.news.filter(n => {
+      if (state.source !== 'ALL' && n.source.name !== state.source) return false;
+      if (state.sector && !n.sectors.some(s => s.name === state.sector)) return false;
+      if (!q) return true;
+      return [n.headline, n.title, n.summary.short, ...n.sectors.map(s => s.name), ...n.symbols.map(s => s.symbol)]
+        .join(' ').toLowerCase().includes(q);
+    });
+  }
+
+  /* ---------- header ---------- */
+  function renderStats() {
+    const c = { bullish: 0, bearish: 0, neutral: 0 };
+    DATA.news.forEach(n => c[n.overall.label]++);
+    $('stats').innerHTML = `<span class="muted">${DATA.news.length} news</span>
+      <span class="bull">${c.bullish} bullish</span><span class="bear">${c.bearish} bearish</span>
+      <span class="neutral">${c.neutral} neutral</span>`;
+  }
+
+  /* ---------- feed ---------- */
+  function renderFeed() {
+    const list = visibleNews();
+    $('feed-count').textContent = state.sector ? `${list.length} · ${state.sector}` : `${list.length} items`;
+    if (!list.length) { $('feed').innerHTML = '<div class="empty">No news matches the filters.</div>'; return; }
+    $('feed').innerHTML = list.map(n => {
+      const t = tone(n.overall.label);
+      const chips = n.sectors.slice(0, 4).map(s =>
+        `<span class="chip c-${tone(s.label)}">${esc(s.name)} ${fmtScore(s.score)}</span>`).join('');
+      return `<article class="card t-${t} ${n.id === state.selected ? 'selected' : ''}" data-id="${n.id}">
+        <div class="card-top"><span class="${t}">${esc(n.source.name)} · ${esc(n.source.document_type.replace(/_/g, ' ').toUpperCase())}</span>
+          <span class="muted num">${fmtDate(n.source.published_at)}</span></div>
+        <h3>${esc(n.headline)}</h3>
+        <p>${esc(n.summary.short)}</p>
+        <div class="chips">
+          <span class="chip rel">${n.relevance.level.toUpperCase()} ${Math.round(n.relevance.score * 100)}%</span>
+          ${n.market ? '<span class="chip rel">MARKET-WIDE</span>' : ''}
+          ${chips}
+        </div>
+      </article>`;
+    }).join('');
+  }
+
+  /* ---------- sector tiles ---------- */
+  function renderTiles() {
+    const news = DATA.news.find(n => n.id === state.selected);
+    const banner = $('sector-banner');
+    banner.className = 'banner';
+    let html;
+
+    if (news) {
+      const bySector = Object.fromEntries(news.sectors.map(s => [s.name, s]));
+      if (news.market) {
+        banner.className = 'banner show market';
+        banner.innerHTML = `<b>Market-wide:</b> overall ${news.overall.label} ${fmtScore(news.overall.score)}
+          (confidence ${Math.round(news.overall.confidence * 100)}%)`;
+      } else if (!news.sectors.length) {
+        banner.className = 'banner show market';
+        banner.textContent = 'This news has no confidently mapped sector.';
+      }
+      html = DATA.sectors.map(name => {
+        const s = bySector[name];
+        if (!s) return `<button class="tile dim" style="background:${scoreColor(0)}" data-sector="${esc(name)}">
+          <span class="name">${esc(name)}</span><span class="sub">not affected</span></button>`;
+        return `<button class="tile hit" style="background:${scoreColor(s.score)}" data-sector="${esc(name)}" title="${esc(s.reasoning)}">
+          <span class="name">${esc(name)}</span>
+          <span class="score num">${fmtScore(s.score)}</span>
+          <span class="sub">${s.label.toUpperCase()} · conf ${Math.round(s.confidence * 100)}%${s.via ? ' · via ' + esc(s.via) : ''}</span>
+        </button>`;
+      }).join('');
+    } else {
+      // No news selected: average sentiment of all visible news per sector.
+      const agg = {};
+      visibleNews().forEach(n => n.sectors.forEach(s => {
+        (agg[s.name] ||= { sum: 0, n: 0 });
+        agg[s.name].sum += s.score; agg[s.name].n++;
+      }));
+      html = DATA.sectors.map(name => {
+        const a = agg[name];
+        const avg = a ? a.sum / a.n : 0;
+        return `<button class="tile ${state.sector === name ? 'hit' : ''} ${a ? '' : 'dim'}" style="background:${scoreColor(avg)}" data-sector="${esc(name)}">
+          <span class="name">${esc(name)}</span>
+          <span class="score num">${a ? fmtScore(avg) : '—'}</span>
+          <span class="sub">${a ? `${a.n} news · avg sentiment` : 'no news'}</span>
+        </button>`;
+      }).join('');
+    }
+    $('tiles').innerHTML = html;
+  }
+
+  /* ---------- detail ---------- */
+  function renderDetail() {
+    const n = DATA.news.find(x => x.id === state.selected);
+    if (!n) {
+      $('detail-src').textContent = '';
+      $('detail').innerHTML = '<div class="empty">Click a news card to see which sectors it affects,<br>its relevance and bullish / bearish scores.<br><br>Click a sector tile to filter the feed.</div>';
+      return;
+    }
+    const t = tone(n.overall.label);
+    const bar = s => `<div class="bar"><i style="left:${s >= 0 ? 50 : 50 + s * 50}%;width:${Math.abs(s) * 50}%;background:${s >= 0 ? 'var(--bull)' : 'var(--bear)'}"></i></div>`;
+    const rows = (items, key) => items.map(s => `<div class="row">
+        <div><b class="${tone(s.label)}">${esc(s[key])}</b>${s.company_name ? ` <span class="muted">${esc(s.company_name)}</span>` : ''}
+          ${s.via ? ` <span class="muted">(via ${esc(s.via)})</span>` : ''}<small>${esc(s.reasoning)}</small></div>
+        <div class="num ${tone(s.label)}" style="text-align:right;white-space:nowrap"><b>${fmtScore(s.score)}</b><small>${s.label} · ${Math.round(s.confidence * 100)}%</small></div>
+      </div>`).join('');
+    const h = n.horizon;
+    $('detail-src').textContent = `${n.source.name} / ${n.source.section.replace(/_/g, ' ')}`;
+    $('detail').innerHTML = `
+      <h2>${esc(n.headline)}</h2>
+      <div class="muted" style="margin-bottom:8px">${fmtDate(n.source.published_at)} · ${esc(n.title)}</div>
+      <div class="kv num" style="margin-bottom:6px">
+        <div><span>Relevance</span><strong style="color:#7aa2ff">${n.relevance.level.toUpperCase()} ${Math.round(n.relevance.score * 100)}%</strong></div>
+        <div><span>Overall sentiment</span><strong class="${t}">${n.overall.label} ${fmtScore(n.overall.score)}</strong></div>
+        <div><span>Impact</span><strong>${esc(n.impact.overall_impact)} · ${esc(n.impact.impact_strength)}</strong></div>
+      </div>
+      <div class="box"><h4>Overall · confidence ${Math.round(n.overall.confidence * 100)}%</h4>${bar(n.overall.score)}
+        <div style="margin-top:6px">${esc(n.overall.reasoning)}</div>
+        <div class="kv num" style="margin-top:6px">
+          ${['short_term', 'medium_term', 'long_term'].map(k => `<div><span>${k.replace('_', ' ')}</span>
+            <strong class="${tone(h[k].label)}">${fmtScore(h[k].score)}</strong></div>`).join('')}
+        </div></div>
+      <div class="box"><h4>Affected sectors (${n.sectors.length})</h4>${n.sectors.length ? rows(n.sectors, 'name') : '<span class="muted">None mapped.</span>'}</div>
+      ${n.symbols.length ? `<div class="box"><h4>Affected symbols (${n.symbols.length})</h4>${rows(n.symbols, 'symbol')}</div>` : ''}
+      <div class="box"><h4>Why it matters</h4>${esc(n.relevance.reason)}</div>
+      <div class="box"><h4>Summary</h4>${esc(n.summary.detailed)}</div>
+      <div class="box"><h4>Impact reasoning · ${esc(n.impact.time_horizon.replace('_', ' '))}</h4>${esc(n.impact.reasoning)}
+        ${n.impact.uncertainties.length ? `<ul style="margin:6px 0 0;padding-left:16px">${n.impact.uncertainties.map(u => `<li>${esc(u)}</li>`).join('')}</ul>` : ''}</div>
+      ${n.warnings.length ? `<div class="box" style="border-color:rgb(245 165 36 / .4)"><h4 style="color:var(--amber)">Check</h4>${n.warnings.map(esc).join('<br>')}</div>` : ''}
+      <div class="box"><h4>Source</h4><a href="${esc(n.source.url)}" target="_blank" rel="noopener">Original document</a>
+        · <a href="${esc(n.source.page_url)}" target="_blank" rel="noopener">Source page</a></div>`;
+  }
+
+  function render() { renderFeed(); renderTiles(); renderDetail(); }
+
+  /* ---------- events ---------- */
+  $('feed').addEventListener('click', e => {
+    const card = e.target.closest('.card');
+    if (!card) return;
+    state.selected = state.selected === card.dataset.id ? null : card.dataset.id;
+    render();
+  });
+  $('tiles').addEventListener('click', e => {
+    const tile = e.target.closest('.tile');
+    if (!tile) return;
+    state.selected = null;
+    state.sector = state.sector === tile.dataset.sector ? null : tile.dataset.sector;
+    render();
+  });
+  $('src-filter').addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    state.source = b.dataset.src;
+    document.querySelectorAll('#src-filter button').forEach(x => x.classList.toggle('on', x === b));
+    render();
+  });
+  $('search').addEventListener('input', e => { state.query = e.target.value.trim(); render(); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { state.selected = null; state.sector = null; render(); }
+  });
+
+  renderStats();
+  render();
+})();
+</script>
+</body>
+</html>

@@ -24,8 +24,18 @@ DEBENTURE = "Non-Convertible Debentures"
 
 
 @lru_cache(maxsize=1)
+def _reference() -> dict:
+    return json.loads(REFERENCE_FILE.read_text(encoding="utf-8"))
+
+
+@lru_cache(maxsize=1)
 def reference_rows() -> tuple[dict, ...]:
-    return tuple(json.loads(REFERENCE_FILE.read_text(encoding="utf-8"))["rows"])
+    return tuple(_reference()["rows"])
+
+
+def sector_profiles() -> dict[str, dict]:
+    """Per sector: a summary and what moves it (fuel prices, interest rates...)."""
+    return _reference().get("sector_profiles", {})
 
 
 @lru_cache(maxsize=1)
@@ -79,7 +89,8 @@ def candidates(doc: dict, limit: int = 25) -> list[dict]:
         if row["Instrument"] != DEBENTURE and _name_matches(low, row):
             add(row["Symbol"], "company name in text")
     return [{"symbol": s, "company_name": lookup(s)["Name"], "sector": lookup(s)["Sector"],
-             "instrument": lookup(s)["Instrument"], "matched_by": why} for s, why in list(found.items())[:limit]]
+             "instrument": lookup(s)["Instrument"], "description": lookup(s).get("Description", ""),
+             "matched_by": why} for s, why in list(found.items())[:limit]]
 
 
 def best_name_match(name: str, min_ratio: float = 0.85) -> dict | None:

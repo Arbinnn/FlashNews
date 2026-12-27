@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from classification import impact_analyzer, sentiment_analyzer
 from classification.sector_mapper import sectors
-from classification.symbol_mapper import DEBENTURE, reference_rows
+from classification.symbol_mapper import DEBENTURE, reference_rows, sector_profiles
 from classification.symbol_mapper import candidates as symbol_candidates
 from config.settings import ANALYSIS_CHARS
 from llm import prompts, summarizer
@@ -23,21 +23,23 @@ def schema() -> dict:
 
 
 def allowed_symbols(doc: dict) -> list[dict]:
-    """Symbols the LLM may use. When nothing matched and the text is not English (company
-    names written in Nepali cannot be matched to the English reference names), the whole
-    reference list is offered instead, so a real symbol can still be chosen, never invented."""
-    cands = symbol_candidates(doc)
-    if cands or doc["language"] == "en":
+    """Symbols the LLM may use. When no company matched, the whole reference list (with
+    descriptions) is offered instead: Nepali company names cannot be matched to the English
+    reference names, and indirect news (fuel prices, rates) names no company at all.
+    The LLM picks a real symbol from it, never invents one."""
+    # ponytail: full list is ~100k chars per unmatched doc; strip sector-template text if cost matters
+    if cands := symbol_candidates(doc):
         return cands
     return [{"symbol": r["Symbol"], "company_name": r["Name"], "sector": r["Sector"],
-             "instrument": r["Instrument"], "matched_by": "reference list (no direct match)"}
+             "instrument": r["Instrument"], "description": r.get("Description", ""),
+             "matched_by": "reference list (no direct match)"}
             for r in reference_rows() if r["Instrument"] != DEBENTURE]
 
 
 def build_prompt(doc: dict, relevance: dict) -> tuple[str, list[dict]]:
     cands = allowed_symbols(doc)
     prompt = prompts.analysis_prompt(
-        doc, doc["cleaned_text"][:ANALYSIS_CHARS], relevance, cands, sectors(),
+        doc, doc["cleaned_text"][:ANALYSIS_CHARS], relevance, cands, sectors(), sector_profiles(),
         [summarizer.INSTRUCTIONS, impact_analyzer.INSTRUCTIONS, sentiment_analyzer.INSTRUCTIONS])
     return prompt, cands
 

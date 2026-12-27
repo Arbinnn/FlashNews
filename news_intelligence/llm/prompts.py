@@ -46,13 +46,16 @@ Answer with JSON only, matching the schema."""
 
 
 def analysis_prompt(doc: dict, text: str, relevance: dict, candidates: list[dict],
-                    sectors: tuple[str, ...], instructions: list[str]) -> str:
+                    sectors: tuple[str, ...], profiles: dict[str, dict], instructions: list[str]) -> str:
     if not candidates:
         cands = "[] (no listed company found in this document: use no symbols)"
     elif candidates[0]["matched_by"].startswith("reference list"):
-        cands = ("No direct match was found, so this is the full list of listed securities "
-                 "(SYMBOL | company | sector). Use a symbol only if the document clearly names that company:\n"
-                 + "\n".join(f"{c['symbol']} | {c['company_name']} | {c['sector']}" for c in candidates))
+        cands = ("No company was matched by name, so this is the full list of listed securities "
+                 "(SYMBOL | company | sector | what it does). Use a symbol as `direct` only if the document "
+                 "clearly names that company, or as `indirect` only if the document's effect clearly and "
+                 "specifically reaches that company's business as described:\n"
+                 + "\n".join(f"{c['symbol']} | {c['company_name']} | {c['sector']} | {c['description']}"
+                              for c in candidates))
     else:
         cands = json.dumps(candidates, ensure_ascii=False, indent=1)
     rules = "\n\n".join(instructions)
@@ -64,6 +67,9 @@ TASK: analyse this NEPSE-relevant document. Keep facts (summary) separate from a
 Relevance (from the previous stage): {relevance['relevance_level']} - {relevance['relevance_reason']}
 
 ALLOWED SECTORS: {", ".join(sectors)}
+
+SECTOR PROFILES (what each sector does and what moves it; use them to trace indirect effects):
+{json.dumps(profiles, ensure_ascii=False, indent=1)}
 
 CANDIDATE SYMBOLS (the only symbols you may use):
 {cands}
