@@ -17,6 +17,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from classification.sector_mapper import sectors  # noqa: E402
+from classification.symbol_mapper import reference_rows  # noqa: E402
 from config.settings import NPT, ROOT  # noqa: E402
 from storage.database import Repository  # noqa: E402
 
@@ -37,6 +38,16 @@ def sector_effects(r: dict) -> list[dict]:
             effects[sec] = {"name": sec, "label": s["label"], "score": s["score"], "confidence": s["confidence"],
                             "reasoning": s["reasoning"], "impact": None, "via": s["symbol"]}
     return list(effects.values())
+
+
+def sector_symbols() -> dict[str, list[dict]]:
+    """Listed equities per sector, for the frontend's 'show symbols' toggle (no bonds or funds)."""
+    out: dict[str, list[dict]] = {}
+    for r in reference_rows():
+        if r["Instrument"] == "Equity":
+            out.setdefault(r["Sector"], []).append(
+                {"symbol": r["Symbol"], "name": r["Name"], "description": r.get("Description", "")})
+    return out
 
 
 def slim(r: dict) -> dict:
@@ -65,7 +76,7 @@ def main() -> None:
     records = sorted(Repository().relevant_records(),
                      key=lambda r: r["source"]["published_at"] or "", reverse=True)
     data = {"generated_at": datetime.now(NPT).isoformat(timespec="seconds"),
-            "sectors": list(sectors()), "news": [slim(r) for r in records]}
+            "sectors": list(sectors()), "sector_symbols": sector_symbols(), "news": [slim(r) for r in records]}
     OUT.write_text("window.NEWS_DATA = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
     print(f"{len(records)} news -> {OUT} ({OUT.stat().st_size // 1024} KB)")
 

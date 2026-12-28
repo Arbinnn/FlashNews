@@ -90,6 +90,10 @@
   .row { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; padding: 5px 0; border-bottom: 1px solid rgb(42 46 57 / .6); }
   .row:last-child { border-bottom: 0; }
   .row small { display: block; color: var(--muted); font-size: 10px; }
+  details.syms { margin-top: 4px; }
+  details.syms summary { cursor: pointer; color: #7aa2ff; font-size: 10px; user-select: none; }
+  details.syms .chips { margin-top: 4px; }
+  .chip.sym-hit { color: #fff; border-color: var(--select); background: rgb(56 189 248 / .2); }
   .empty { padding: 40px 16px; text-align: center; color: var(--muted); }
   a { color: #7aa2ff; }
 
@@ -138,6 +142,7 @@
 </main>
 
 <script src="data.js"></script>
+<script src="demo.js"></script><!-- dummy test news; delete with demo.js -->
 <script>
 (function () {
   'use strict';
@@ -260,9 +265,19 @@
     }
     const t = tone(n.overall.label);
     const bar = s => `<div class="bar"><i style="left:${s >= 0 ? 50 : 50 + s * 50}%;width:${Math.abs(s) * 50}%;background:${s >= 0 ? 'var(--bull)' : 'var(--bear)'}"></i></div>`;
+    // Sector rows get a native toggle listing every listed equity in that sector;
+    // symbols this news names directly are highlighted.
+    const named = new Set(n.symbols.map(s => s.symbol));
+    const symToggle = sector => {
+      const list = (DATA.sector_symbols || {})[sector] || [];
+      if (!list.length) return '';
+      return `<details class="syms"><summary>Show ${list.length} symbols</summary><div class="chips">${list.map(c =>
+        `<span class="chip ${named.has(c.symbol) ? 'sym-hit' : ''}" title="${esc(c.name + ' — ' + c.description)}">${esc(c.symbol)}</span>`).join('')}</div></details>`;
+    };
     const rows = (items, key) => items.map(s => `<div class="row">
         <div><b class="${tone(s.label)}">${esc(s[key])}</b>${s.company_name ? ` <span class="muted">${esc(s.company_name)}</span>` : ''}
-          ${s.via ? ` <span class="muted">(via ${esc(s.via)})</span>` : ''}<small>${esc(s.reasoning)}</small></div>
+          ${s.via ? ` <span class="muted">(via ${esc(s.via)})</span>` : ''}<small>${esc(s.reasoning)}</small>
+          ${key === 'name' ? symToggle(s.name) : ''}</div>
         <div class="num ${tone(s.label)}" style="text-align:right;white-space:nowrap"><b>${fmtScore(s.score)}</b><small>${s.label} · ${Math.round(s.confidence * 100)}%</small></div>
       </div>`).join('');
     const h = n.horizon;
