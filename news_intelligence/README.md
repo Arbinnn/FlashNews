@@ -1,6 +1,6 @@
 # NEPSE News Intelligence
 
-Turns announcements from **NEPSE**, **NRB** (Nepal Rastra Bank) and **SEBON** (Securities Board of Nepal) into structured, validated JSON. Each record is tagged with:
+Turns announcements from **NEPSE**, **NRB** (Nepal Rastra Bank), **SEBON** (Securities Board of Nepal), **DoED** (Department of Electricity Development) and **MoF** (Ministry of Finance) into structured, validated JSON. Each record is tagged with:
 
 - relevance to the Nepalese stock market
 - summary
@@ -28,7 +28,7 @@ Each stage reads and writes document state through `storage/database.py`. That m
 | `main.py` | CLI entry point |
 | `config/settings.py` | paths, LLM provider and model, thresholds (set via env / `.env`) |
 | `config/sources.py` | source to sections registry; rule-based `document_type` |
-| `scrapers/` | `nepse.py` (headless Chrome: the site's JS issues the API token), `nrb.py`, `sebon.py` (requests), `nepsealpha_securities.py` (reference table; visible Chrome because of Cloudflare), `common.py` |
+| `scrapers/` | `nepse.py` (headless Chrome: the site's JS issues the API token), `nrb.py`, `sebon.py`, `giwms.py` (DoED notices + MoF press releases, latest 18 each; requests), `nepsealpha_securities.py` (reference table; visible Chrome because of Cloudflare), `common.py` |
 | `extraction/` | `pdf_extractor.py` (calls `../nepali-pdf-converter`: digital text + Tesseract nep+eng OCR), `ocr_extractor.py` (images to PDF), `html_extractor.py` (HTML, SEBON articles, .docx), `cleaner.py` |
 | `pipeline/` | `documents.py` (raw items to unified documents), `dedup.py`, `analysis.py` (stage-2 request), `runner.py` (stages + state) |
 | `classification/` | `relevance_classifier.py`, `impact_analyzer.py`, `sentiment_analyzer.py`, `sector_mapper.py`, `symbol_mapper.py` |
@@ -129,5 +129,5 @@ Failures are never stored as completed.
 ## Known limits
 
 - Excel attachments, mainly NRB macro tables, are not extracted. The English macro PDFs carry the same figures.
-- Scraper coverage is NEPSE first page, NRB current fiscal year and SEBON first page. Historical backfill is not implemented.
+- Scraper coverage is NEPSE first page, NRB current fiscal year, SEBON first page, latest 18 DoED notices and MoF press releases. DoED/MoF dates are Bikram Sambat converted with `nepali-datetime` (may be off by a day at month ends). Historical backfill is not implemented.
 - The `nepsealpha` reference table needs a person to pass the Cloudflare check. Refreshed snapshots go to `data/raw/nepsealpha/`. Copy one over the reference file only after reviewing it. Then run `tools/describe_securities.py` on it to add the descriptions back.

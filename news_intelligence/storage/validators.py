@@ -13,6 +13,7 @@ import re
 import jsonschema
 
 from classification.relevance_classifier import RELEVANCE_LEVELS
+from config.sources import SOURCE_NAMES
 from classification.sector_mapper import is_valid_sector, sectors
 from classification.sentiment_analyzer import label_for
 from classification.symbol_mapper import lookup
@@ -35,7 +36,7 @@ def record_schema() -> dict:
         "title": STR,
         "headline": STR,
         "source": obj({
-            "name": enum(["NEPSE", "NRB", "SEBON"]), "section": STR, "url": URL, "page_url": URL,
+            "name": enum(list(SOURCE_NAMES.values())), "section": STR, "url": URL, "page_url": URL,
             "published_at": {"anyOf": [ISO, {"type": "null"}]},
             "published_precision": {"enum": ["day", "second", None]}, "document_type": STR,
             "files": {"type": "array", "items": STR},

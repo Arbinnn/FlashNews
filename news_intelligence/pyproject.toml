@@ -8,6 +8,7 @@ dependencies = [
     "playwright>=1.45",   # NEPSE (token via site JS) and nepsealpha (Cloudflare, visible Chrome)
     "pymupdf>=1.24",      # image -> PDF for OCR
     "jsonschema>=4.21",   # LLM output + final record validation
+    "nepali-datetime>=1.0.8",  # Bikram Sambat -> AD dates (DoED, MoF)
 ]
 
 [project.optional-dependencies]

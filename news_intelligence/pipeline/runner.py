@@ -31,10 +31,11 @@ STATE_FIELDS = ("state", "relevance", "relevance_meta", "analysis", "analysis_me
 
 # --- scrape ---------------------------------------------------------------------
 def scrape(sources: list[str]) -> None:
-    from scrapers import nepse, nrb, sebon  # imported lazily: playwright is only needed here
+    from scrapers import giwms, nepse, nrb, sebon  # imported lazily: playwright is only needed here
     for source in sources:
         try:
-            {"nepse": nepse.scrape, "nrb": nrb.scrape, "sebon": sebon.scrape}[source]()
+            {"nepse": nepse.scrape, "nrb": nrb.scrape, "sebon": sebon.scrape,
+             "doed": lambda: giwms.scrape("doed"), "mof": lambda: giwms.scrape("mof")}[source]()
         except Exception:  # one source failing must not stop the others
             log.exception("scrape failed for %s", source)
 

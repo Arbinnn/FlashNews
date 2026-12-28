@@ -8,7 +8,8 @@ from config.sources import SOURCE_NAMES
 CONTEXT = """\
 You are a financial analyst covering the Nepal Stock Exchange (NEPSE). You read official
 announcements from NEPSE, Nepal Rastra Bank (NRB, the central bank) and the Securities
-Board of Nepal (SEBON, the market regulator). Documents are often in Nepali and may be
+Board of Nepal (SEBON, the market regulator), plus the Department of Electricity Development
+(DoED, hydropower licences) and the Ministry of Finance (MoF). Documents are often in Nepali and may be
 OCR output with errors. Base every statement on the document; do not invent facts."""
 
 

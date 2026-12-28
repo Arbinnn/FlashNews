@@ -22,8 +22,10 @@ SECTIONS: dict[str, dict[str, str]] = {
         "news": "news",
         "activities_action": "regulatory_publication",
     },
+    "doed": {"notices": "notice"},
+    "mof": {"press_releases": "press_release"},
 }
-SOURCE_NAMES = {"nepse": "NEPSE", "nrb": "NRB", "sebon": "SEBON"}
+SOURCE_NAMES = {"nepse": "NEPSE", "nrb": "NRB", "sebon": "SEBON", "doed": "DoED", "mof": "MoF"}
 
 # First match wins. Patterns run on the lower-cased title (English and Nepali keywords).
 DOCUMENT_TYPE_RULES: list[tuple[str, str]] = [

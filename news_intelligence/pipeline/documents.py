@@ -126,13 +126,13 @@ def nepse_documents(section: str) -> Iterator[dict]:
         yield _finish(doc, f"{title}\n{body}", extracted, reasons)
 
 
-# --- NRB ----------------------------------------------------------------------------
-def nrb_documents(section: str) -> Iterator[dict]:
-    d = RAW_DIR / "nrb" / section
+# --- NRB, DoED, MoF: one file per item --------------------------------------------
+def nrb_documents(section: str, source: str = "nrb") -> Iterator[dict]:
+    d = RAW_DIR / source / section
     for item in json.loads((d / "items.json").read_text(encoding="utf-8")):
-        doc = _base("nrb", section, item["page_url"], item["title"], item.get("date"),
+        doc = _base(source, section, item["page_url"], item["title"], item.get("date"),
                     item.get("file_url") or item["page_url"], item["page_url"],
-                    {"items_file": f"raw/nrb/{section}/items.json", "page_url": item["page_url"]})
+                    {"items_file": f"raw/{source}/{section}/items.json", "page_url": item["page_url"]})
         rel = item.get("file")
         if rel:
             doc["files"].append(rel)
@@ -166,7 +166,8 @@ def sebon_documents(section: str) -> Iterator[dict]:
         yield _finish(doc, item["title"] if item.get("type") != "news" else "", extracted, reasons)
 
 
-ADAPTERS = {"nepse": nepse_documents, "nrb": nrb_documents, "sebon": sebon_documents}
+ADAPTERS = {"nepse": nepse_documents, "nrb": nrb_documents, "sebon": sebon_documents,
+            "doed": lambda s: nrb_documents(s, "doed"), "mof": lambda s: nrb_documents(s, "mof")}
 
 
 def build_documents(source: str) -> Iterator[dict]:
